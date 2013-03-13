@@ -1,6 +1,6 @@
 ### What is first
 
-* This project uses [Prizms](https://github.com/timrdf/prizms)
+* This project uses [Prizms](https://github.com/timrdf/prizms) to retrieve, organize, and transform its data into Linked Data.
 
 ### What we will cover
 
