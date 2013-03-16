@@ -8,7 +8,7 @@ The hierarchy used:
 * 2 top level scenario categories "Visualizations" and "Data analysis process" (`page1`, `table3`), which group
     * 7 scenarios (`page1`, `table3`), which group
         * 17 tags (`table3` and [google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)), which group
-            * 361 publications ([google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)) -- the subset of ~800 papers from 4 venues that performed at least one evaluation.
+            * 361 publications ([google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)) -- the subset (of ~800 from 4 venues) that performed at least one evaluation.
 
 An example of the hierarchical inferences that we need to make, using the only two papers from 1995:
 
