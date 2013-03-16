@@ -1,3 +1,5 @@
+References:
+
 * "gdoc" appears in [gdoc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)
 * "table3" and "page1" are from the pdf: http://dx.doi.org/10.1109/TVCG.2011.279
 
