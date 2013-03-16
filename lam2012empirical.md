@@ -1,9 +1,13 @@
 * "gdoc" appears in [gdoc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)
 * "table3" and "page1" are from the pdf: http://dx.doi.org/10.1109/TVCG.2011.279
 
+The hierarchy used:
+
 * Publications are tagged (in the google doc).
 * Tags are grouped by scenarios.
 * Scenarios are grouped by categories "Visualizations" and "Data analysis process"
+
+An example of the hierarchical inferences that we need to make, using the only two papers from 1995:
 
 ```
 CarriBre's paper is tagged:
