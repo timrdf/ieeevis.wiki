@@ -5,9 +5,10 @@ Resources:
 
 The hierarchy used:
 
-* Publications are tagged in the [google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q).
-* Tags are grouped by scenarios.
-* Scenarios are grouped by categories "Visualizations" and "Data analysis process"
+* There are two top level scenario categories "Visualizations" and "Data analysis process", which group
+    * seven scenarios, which group
+        * 17 tags ([google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q) and `table3`), which group
+            * 361 publications [google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)
 
 An example of the hierarchical inferences that we need to make, using the only two papers from 1995:
 
