@@ -11,7 +11,7 @@ gdoc:"6 (Exp)" == gdoc:"Usability/effectiveness - user experience"
 ```
 
 ```
-Burton's paper is tagged
+Burton's paper is tagged:
 gdoc:8 == gdoc:"Perception and cognition" 
    -> table3:"UP" == page1:"Evaluating user performance" scenario 
       -> page1:"Visualization" category
