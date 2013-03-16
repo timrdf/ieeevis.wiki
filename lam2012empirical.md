@@ -1,6 +1,6 @@
 Resources:
 
-* Terms scoped by `gdoc` are from the [google doc].(https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q)
+* Terms scoped by `gdoc` are from the [google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q).
 * Terms scoped by `table3` and `page1` are from the pdf of http://dx.doi.org/10.1109/TVCG.2011.279.
 
 The hierarchy used:
