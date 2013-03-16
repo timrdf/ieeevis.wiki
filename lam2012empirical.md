@@ -5,8 +5,8 @@ Resources:
 
 The hierarchy used:
 
-* Two top level scenario categories "Visualizations" and "Data analysis process", which group
-    * Seven scenarios, which group
+* Two top level scenario categories "Visualizations" and "Data analysis process" (`page1`, `table3`), which group
+    * Seven scenarios (`page1`, `table3`), which group
         * 17 tags ([google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q) and `table3`), which group
             * 361 publications ([google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q))
 
