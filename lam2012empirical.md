@@ -5,7 +5,7 @@ Resources:
 
 The hierarchy used:
 
-* Publications are tagged (in the google doc).
+* Publications are tagged in the [google doc](https://docs.google.com/document/d/1uSius4qLHHAERhUtuMrfJ5nMyE-X9cot3ewUdZfR0lQ/edit?authkey=CIjs31Q).
 * Tags are grouped by scenarios.
 * Scenarios are grouped by categories "Visualizations" and "Data analysis process"
 
