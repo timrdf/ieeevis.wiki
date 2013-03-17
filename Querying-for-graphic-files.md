@@ -16,7 +16,7 @@ where {
 }
 ```
 
-and get [ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle) in the [results](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+nfo%3A+%3Chttp%3A%2F%2Fwww.semanticdesktop.org%2Fontologies%2Fnfo%2F%23%3E%0D%0Aprefix+vsr%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fvsr%23%3E%0D%0A%0D%0Aselect+distinct+%3Ffile%0D%0Awhere+%7B%0D%0A++%3Ffile+a+vsr%3AGraphic%2C+nfo%3AFileDataObject+.%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on).
+to get [ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle) in the [results](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+nfo%3A+%3Chttp%3A%2F%2Fwww.semanticdesktop.org%2Fontologies%2Fnfo%2F%23%3E%0D%0Aprefix+vsr%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fvsr%23%3E%0D%0A%0D%0Aselect+distinct+%3Ffile%0D%0Awhere+%7B%0D%0A++%3Ffile+a+vsr%3AGraphic%2C+nfo%3AFileDataObject+.%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on).
 
 which is published using `cr-ln-to-www-root.sh manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle ` from `source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08`.
 
