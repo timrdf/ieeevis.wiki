@@ -16,7 +16,7 @@ where {
 }
 ```
 
-which is published using `cr-ln-to-www-root.sh manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle ` from `source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08`.
+The document is published by running `cr-ln-to-www-root.sh manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle ` from `source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08`.
 
 `manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle.prov.ttl` should contain:
 
