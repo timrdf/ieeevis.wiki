@@ -28,12 +28,16 @@ http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/ver
 
 
 ```
-RAW RDF conversion (a void:Dataset):
+RAW RDF conversion (a void:Dataset with void:dataDump):
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/conversion/raw
 
-Enhanced RDF conversion(s) (void:Datasets):
+Enhanced RDF conversion(s) (void:Datasets with void:dataDump):
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/conversion/enhancement/1
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/conversion/enhancement/2
+
+Visualizations (dcat:Dataset with dcat:distribution[ dcat:downloadURL ])
+  http://base-uri.org/source/SSS/dataset/DDD/version/VVV/visualization/1
+  http://base-uri.org/source/SSS/dataset/DDD/version/VVV/visualization/2
 ```
 
 
