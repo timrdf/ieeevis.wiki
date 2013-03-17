@@ -1,7 +1,6 @@
 
-`source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08`
 
-[ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle)
+
 
 We want to execute the following query at http://ieeevis.tw.rpi.edu/sparql:
 
@@ -14,3 +13,7 @@ where {
   ?file a vsr:Graphic, nfo: FileDataObject .
 }
 ```
+
+and get [ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle)
+
+which is published using `cr-ln-to-www-root.sh manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graffle ` from `source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08`.
