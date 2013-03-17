@@ -35,7 +35,7 @@ Enhanced RDF conversion(s) (void:Datasets with void:dataDump):
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/conversion/enhancement/1
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/conversion/enhancement/2
 
-Visualizations (dcat:Dataset with dcat:distribution [ dcat:downloadURL ] )
+Visualizations (dcat:Dataset with dcat:distribution [ dcat:downloadURL ])
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/visualization/1
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/visualization/2
 ```
