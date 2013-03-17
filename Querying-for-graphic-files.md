@@ -1,4 +1,8 @@
+### What is first
 
+### What we will cover
+
+### Let's get to it!
 
 We want to execute the following query at http://ieeevis.tw.rpi.edu/sparql:
 
@@ -24,4 +28,6 @@ http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/ver
 .
 ```
 
+
+### What is next
 
