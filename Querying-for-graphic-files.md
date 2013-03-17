@@ -27,4 +27,20 @@ http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/ver
 ```
 
 
+```
+RAW RDF conversion:
+
+http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23/conversion/raw
+  (a void:Dataset)
+
+Enhanced RDF conversion(s):
+
+http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23//conversion/enhancement/1
+  (a void:Dataset)
+
+http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23//conversion/enhancement/2
+  (a void:Dataset)
+```
+
+
 ### What is next
