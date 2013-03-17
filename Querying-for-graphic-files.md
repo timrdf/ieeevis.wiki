@@ -1,7 +1,6 @@
 
 
 
-
 We want to execute the following query at http://ieeevis.tw.rpi.edu/sparql:
 
 ```
@@ -10,7 +9,7 @@ prefix vsr: <http://purl.org/twc/vocab/vsr#>
 
 select distinct ?file
 where {
-  ?file a vsr:Graphic, nfo: FileDataObject .
+  ?file a vsr:Graphic, nfo:FileDataObject .
 }
 ```
 
