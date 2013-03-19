@@ -37,7 +37,7 @@ gdoc:8 == gdoc:"Perception and cognition"
 199  200       201
   5678901234567890123
   -------++++*****  InfoVis
-         ++++*****+ EuroVis
+         ++++*****- EuroVis
              *****  VAST
-         ++++*****+ IVS
+         ++++*****  IVS
 ```
