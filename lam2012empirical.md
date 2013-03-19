@@ -34,7 +34,9 @@ gdoc:8 == gdoc:"Perception and cognition"
 + : one or more venues
 * : all four venues
 
-199  200       201
+  1    2         2
+  9    0         0
+  9    0         1
   5678901234567890123
   -------++++*****  InfoVis
          ++++*****- EuroVis
