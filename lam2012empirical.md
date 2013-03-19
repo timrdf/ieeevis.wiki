@@ -34,6 +34,8 @@ gdoc:8 == gdoc:"Perception and cognition"
 + : one or more venues
 * : all four venues
 
+  Year
+
   1    2         2
   9    0         0
   9    0         1
