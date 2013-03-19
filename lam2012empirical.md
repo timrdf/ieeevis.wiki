@@ -30,15 +30,11 @@ gdoc:8 == gdoc:"Perception and cognition"
 ```
 
 ```
-- : only one venue
-+ : one or more venues
-* : all four venues
-
   Year
 
-  1    2         2
-  9    0         0
-  9    0         1
+  1    2         2    - : only one venue
+  9    0         0    + : one or more venues
+  9    0         1    * : all four venues
   5678901234567890123
   -------++++*****   InfoVis
          ++++*****-  EuroVis
