@@ -28,3 +28,16 @@ gdoc:8 == gdoc:"Perception and cognition"
    -> table3:"UP" == page1:"Evaluating user performance" scenario 
       -> page1:"Visualization" category
 ```
+
+```
+- : only one venue
++ : one or more venues
+* : all four venues
+
+199  200       201
+  5678901234567890123
+  -------++++*****  InfoVis
+         ++++*****+ EuroVis
+             *****  VAST
+         ++++*****+ IVS
+```
