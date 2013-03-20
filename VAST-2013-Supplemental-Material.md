@@ -20,3 +20,4 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 #### Data transformations
 
 * [This XSL](https://github.com/timrdf/ieeevis/blob/master/data/source/datahub.io/vis-seven-scenarios-codings/src/grddl.xsl) transforms the XML paper codings into RDF/Turtle.
+* [vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/src/vsr2grf.sh) is the entry point for invoking VSR to apply a visual strategy to an RDF graph.
