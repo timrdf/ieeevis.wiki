@@ -13,3 +13,4 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 ### Source code
 
 * [ieeevis](https://github.com/timrdf/ieeevis) github repository contains the source code created for the prototypes and demonstrations in the paper.
+    * Specifically, [data/source/datahub.io/vis-seven-scenarios-codings](https://github.com/timrdf/ieeevis/tree/master/data/source/datahub.io/vis-seven-scenarios-codings)
