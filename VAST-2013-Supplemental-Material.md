@@ -6,6 +6,10 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
     * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories
     * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
 
+### Graphics
+
+* The [OmniGraffle file](https://github.com/timrdf/ieeevis/raw/master/data/source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) replication of Lam et al.'s Figure 1, which contains content-preserving metadata to enable ex-situ repurposing.
+
 ### Data
 
 * http://bit.ly/7-vis-scenarios is a flat text file by Heidi Lam et al. that categorizes 361 visualization publications into seven evaluation "scenarios". This dataset is [listed on the data hub](http://datahub.io/dataset/vis-seven-scenarios-codings).
