@@ -6,7 +6,7 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
     * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories
     * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
 
-### Context-Preserved Graphics
+### Context-Preserving Graphics
 
 * The [OmniGraffle file](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) ([version controlled](https://github.com/timrdf/ieeevis/raw/master/data/source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)) replication of Lam et al.'s Figure 1, which contains content-preserving metadata to enable ex-situ repurposing.
 
@@ -28,4 +28,4 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 * [This XSL](https://github.com/timrdf/ieeevis/blob/master/data/source/datahub.io/vis-seven-scenarios-codings/src/grddl.xsl) transforms the XML paper codings into RDF/Turtle.
 * [vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/src/vsr2grf.sh) is the entry point for invoking VSR to apply a visual strategy to an RDF graph.
 * We used [this visual strategy](https://github.com/timrdf/ieeevis/blob/master/data/source/datahub.io/vis-seven-scenarios-codings/src/qb-observations.vsr.xsl) and VSR's engine to [replicate Lam et al.'s Figure 1](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle).
-* [depicts.sh](https://github.com/timrdf/vsr/blob/master/src/depicts.sh) extracts the depiction links from a content-preserved graphic and dereferences all depicted resources to produce an RDF graph.
+* [depicts.sh](https://github.com/timrdf/vsr/blob/master/src/depicts.sh) extracts the depiction links from a content-preserving graphic and dereferences all depicted resources to produce an RDF graph.
