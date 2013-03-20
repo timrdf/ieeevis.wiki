@@ -1,5 +1,9 @@
 This page introduces the supplemental material for our VAST 2013 submission, "Context-Preserving Graphics".
 
+### Web site
+
+* http://ieeevis.tw.rpi.edu hosts the demonstrations described in the paper.
+
 ### Data
 
 * http://bit.ly/7-vis-scenarios is a flat text file by Heidi Lam et al. that categorizes 361 visualization publications into seven evaluation "scenarios". This dataset is [listed on the data hub](http://datahub.io/dataset/vis-seven-scenarios-codings).
