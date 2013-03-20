@@ -16,7 +16,7 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 
 * [ieeevis](https://github.com/timrdf/ieeevis) github repository contains the source code and metadata created for the prototypes and demonstrations in the paper.
     * Specifically, [data/source/datahub.io/vis-seven-scenarios-codings](https://github.com/timrdf/ieeevis/tree/master/data/source/datahub.io/vis-seven-scenarios-codings)
-* [vsr](https://github.com/timrdf/vsr) github repository contains the implementation for Visual Strategies for RDF, which applies declarative visual strategies to arbitrary RDF graphs to create graphics in SVG, GraphML, and OmniGraffle formats (in addition to the abstract RDF visual description within the provenance capture).
+* [vsr](https://github.com/timrdf/vsr) github repository contains the implementation for Visual Strategies for RDF, which applies declarative visual strategies to arbitrary RDF graphs to create graphics in SVG, GraphML, and OmniGraffle formats (in addition to the abstract RDF visual description within the provenance recording).
 * [Prizms](https://github.com/timrdf/prizms) github repository provides the software to drive the http://ieeevis.tw.rpi.edu data site (which includes retrieving, transforming, and publishing the data as Linked Data and human-web pages). 
 
 ##### Data transformations
