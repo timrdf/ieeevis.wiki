@@ -3,6 +3,8 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 ### Web site
 
 * http://ieeevis.tw.rpi.edu hosts the demonstrations described in the paper.
+    * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories
+    * http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
 
 ### Data
 
