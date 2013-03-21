@@ -7,7 +7,7 @@ This page outlines the supplemental material for our VAST 2013 submission, "Cont
 
 ### Context-Preserving Graphics
 
-The following content-preserving graphics enable *ex situ* repurposing, i.e. analysts can create new graphics to answer questions that may have been unanticipated by the original author -- even when the graphic is detached from its original creation environment (e.g., emailed, etc.).
+The following content-preserving graphics enable *ex situ* repurposing, i.e. analysts can create new graphics to answer questions that may not have been anticipated by the original author -- even when the graphic is detached from its original creation environment (e.g., emailed, etc.).
 
 
 Replicas of Lam *et al.*'s Figure 1:
