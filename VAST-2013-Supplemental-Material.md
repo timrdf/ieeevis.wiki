@@ -1,4 +1,4 @@
-This page introduces the supplemental material for our VAST 2013 submission, "Context-Preserving Graphics".
+This page outlines the supplemental material for our VAST 2013 submission, "Context-Preserving Graphics".
 
 ### Web site
 
