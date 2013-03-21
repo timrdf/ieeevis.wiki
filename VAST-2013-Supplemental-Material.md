@@ -2,7 +2,7 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 
 ### Web site
 
-* http://ieeevis.tw.rpi.edu hosts the demonstrations described in the paper.
+* http://ieeevis.tw.rpi.edu hosts the data and demonstrations described in the paper.
 
 
 ### Context-Preserving Graphics
