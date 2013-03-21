@@ -9,7 +9,7 @@ This page introduces the supplemental material for our VAST 2013 submission, "Co
 
 Lam et al.'s Figure 1
 * SVG (via d3.js) http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories
-* [OmniGraffle file](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) ([version controlled](https://github.com/timrdf/ieeevis/raw/master/data/source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)) replication of Lam et al.'s Figure 1, which contains content-preserving metadata to enable ex-situ repurposing.
+* OmniGraffle file (via VSR) [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) ([version controlled](https://github.com/timrdf/ieeevis/raw/master/data/source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)) replication of Lam et al.'s Figure 1, which contains content-preserving metadata to enable ex-situ repurposing.
 
 Lam et al.'s Figure 2
 * SVG (via d3.js) http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
