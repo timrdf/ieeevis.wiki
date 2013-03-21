@@ -7,7 +7,7 @@ This page outlines the supplemental material for our VAST 2013 submission, "Cont
 
 ### Context-Preserving Graphics
 
-The following graphics contain the content-preserving metadata, which enables *ex situ* repurposing.
+The following content-preserving graphics enable *ex situ* repurposing.
 
 
 Replicas of Lam *et al.*'s Figure 1:
