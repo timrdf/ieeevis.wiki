@@ -15,7 +15,7 @@ Replicas of Lam *et al.*'s Figure 1:
 * [OmniGraffle](http://www.omnigroup.com/applications/omnigraffle/) (via VSR): [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) ([version controlled](https://github.com/timrdf/ieeevis/raw/master/data/source/datahub.io/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)) 
 
 Replicas of Lam *et al.*'s Figure 2:
-* SVG (via d3.js) http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
+* SVG (via d3.js; crowbar-able) http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
 
 
 ### Data
