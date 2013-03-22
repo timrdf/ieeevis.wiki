@@ -27,7 +27,9 @@ Replicas of Lam *et al.*'s Figure 2:
     * is loaded in the graph named `http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08` in [this SPARQL endpoint](http://ieeevis.tw.rpi.edu/sparql) ([details](http://ieeevis.tw.rpi.edu/graph/http/ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08));
     * is also available as a [dump file](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/conversion/datahub.io-vis-seven-scenarios-codings-2013-Mar-08.ttl.gz).
 * The RDF created by augmenting the content of [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)
-    * is in the dataset http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/lam-2012-evaluations-2-categories/version/2013-Mar-20
+    * is in the dataset http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/lam-2012-evaluations-2-categories/version/2013-Mar-20` in [this SPARQL endpoint](http://ieeevis.tw.rpi.edu/sparql);
+    * is loaded in the graph named `http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/lam-2012-evaluations-2-categories/version/2013-Mar-20` [details](http://ieeevis.tw.rpi.edu/graph/http/ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/lam-2012-evaluations-2-categories/version/2013-Mar-20);
+    * is also available as a [dump file](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/lam-2012-evaluations-2-categories/version/2013-Mar-20/conversion/ieeevis-tw-rpi-edu-lam-2012-evaluations-2-categories-2013-Mar-20.ttl.gz)
 
 ### Source code
 
