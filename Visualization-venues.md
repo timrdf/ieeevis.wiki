@@ -5,4 +5,6 @@
 
 CHI, UIST, IUI
 
-IEEE Transactions on Visualization and Computer Graphics (TVCG) and other leading journals and conferences including IEEE VAST, IEEE InfoVis, IEEE SciVis, ACM SIGGRAPH, CHI, UIST, EuroVis, and IEEE PacificVis.
+IEEE Transactions on Visualization and Computer Graphics (TVCG) and other leading journals and conferences including IEEE VAST, IEEE InfoVis, IEEE SciVis, ACM SIGGRAPH, EuroVis, and IEEE PacificVis.
+
+Journal of Visual Languages and Computing
