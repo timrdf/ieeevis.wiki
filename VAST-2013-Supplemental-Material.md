@@ -17,6 +17,8 @@ Replicas of Lam *et al.*'s Figure 1:
 Replicas of Lam *et al.*'s Figure 2:
 * SVG (via d3.js; crowbar-able) http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
 
+Mixing Lam's catgorizations with Perer's:
+* SVG (via d3.js; crowbar-able) http://ieeevis.tw.rpi.edu/lam-2012-compared-to-perer-2009
 
 ### Data
 
