@@ -47,4 +47,7 @@ We want `ieeevis@ieeevis:~/prizms/ieeevis/data/source/ieeevis-tw-rpi-edu/lam-201
 basic-menu.svg svg-crowbar` with tie the graphic file to wasDerivedFrom the web page (saved into `lodspeakr-basic-menu.svg.pml.ttl`).
 * `a-graphic.sh source/lodspeakr-basic-menu.svg` asserts `<lodspeakr-basic-menu.svg> a vsr:Graphic .`
 
+Creating a new dataset by querying for all graphics, deref them:
+* `lebot@ieeevis:~/prizms/ieeevis/data/source$ vsr-semantic-graphic-search.sh cr:auto`
+
 ### What is next
