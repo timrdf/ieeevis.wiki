@@ -45,5 +45,6 @@ We want `ieeevis@ieeevis:~/prizms/ieeevis/data/source/ieeevis-tw-rpi-edu/lam-201
 * `cr-ln-to-www-root.sh source/lodspeakr-basic-menu.svg` will publish it, but not with enough metadata.
 * `justify.sh http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories source/lodspeakr-
 basic-menu.svg svg-crowbar` with tie the graphic file to wasDerivedFrom the web page (saved into `lodspeakr-basic-menu.svg.pml.ttl`).
+* `a-graphic.sh source/lodspeakr-basic-menu.svg` asserts `<lodspeakr-basic-menu.svg> a vsr:Graphic .`
 
 ### What is next
