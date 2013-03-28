@@ -40,5 +40,9 @@ Visualization(s) (dcat:Dataset with dcat:distribution [ dcat:downloadURL ])
   http://base-uri.org/source/SSS/dataset/DDD/version/VVV/visualization/2
 ```
 
+We want `ieeevis@ieeevis:~/prizms/ieeevis/data/source/ieeevis-tw-rpi-edu/lam-2012-evaluations-2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg` (which was svg-crow-bar'd from http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories) available at http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/lam-2012-evaluations-2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg and findable with the same query above.
+
+* `cr-ln-to-www-root.sh source/lodspeakr-basic-menu.svg` will publish it, but not with enough metadata.
+
 
 ### What is next
