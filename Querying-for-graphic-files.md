@@ -43,6 +43,7 @@ Visualization(s) (dcat:Dataset with dcat:distribution [ dcat:downloadURL ])
 We want `ieeevis@ieeevis:~/prizms/ieeevis/data/source/ieeevis-tw-rpi-edu/lam-2012-evaluations-2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg` (which was svg-crow-bar'd from http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories) available at http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/lam-2012-evaluations-2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg and findable with the same query above.
 
 * `cr-ln-to-www-root.sh source/lodspeakr-basic-menu.svg` will publish it, but not with enough metadata.
-
+* `justify.sh http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories source/lodspeakr-
+basic-menu.svg svg-crowbar` with tie the graphic file to wasDerivedFrom the web page.
 
 ### What is next
