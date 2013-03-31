@@ -51,3 +51,5 @@ Creating a new dataset by querying for all graphics, deref them:
 * `lebot@ieeevis:~/prizms/ieeevis/data/source$ vsr-semantic-graphic-search.sh cr:auto`
 
 ### What is next
+
+* Alvaro did [some stuff](http://opendatav.is/dataset/554341731136f5ccb4d38b6471a64233.html) a while ago.
