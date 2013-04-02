@@ -23,7 +23,7 @@ Mixing Lam's catgorizations with Perer's:
 * SVG (via d3.js; crowbar-able) http://ieeevis.tw.rpi.edu/lam-2012-compared-to-perer-2009
 
 Searching graphics according to the entities that they directly or indirectly depict:
-* http://ieeevis.tw.rpi.edu/search-graphics/v1
+* http://ieeevis.tw.rpi.edu/search-graphics/v1/munzner
 
 ### Data
 
