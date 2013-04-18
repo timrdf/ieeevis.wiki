@@ -10,7 +10,7 @@ We use the following parameters to the Prizms [install script](https://github.co
 
 ```
 lebot@ieeevis:~/opt$ pushd prizms/; git pull; popd
-lebot@ieeevis:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf@gmail.com --proj-user ieeevis --repos git@github.com:timrdf/ieeevis.git --upstream-ckan --our-base-uri http://ieeevis.tw.rpi.edu --our-source-id tw-rpi-edu --our-datahub-id twc-ieeevis
+lebot@ieeevis:~/opt$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf@gmail.com --proj-user ieeevis --repos git@github.com:timrdf/ieeevis.git --upstream-ckan --our-base-uri http://ieeevis.tw.rpi.edu --our-source-id ieeevis-tw-rpi-edu --our-datahub-id twc-ieeevis
 ```
 
 ### What is next
