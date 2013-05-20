@@ -3,4 +3,4 @@
 
 Describing applications:
 
-* http://www.eurecom.fr/publication/3964
+* [talk](http://videolectures.net/dataforum2013_atemezing_visualization_applications/) [paper](http://www.eurecom.fr/publication/3964)
