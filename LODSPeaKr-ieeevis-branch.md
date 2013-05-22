@@ -12,3 +12,5 @@ From git://github.com/alangrafu/lodspeakr
    bcd6169..84791d4  master     -> origin/master
 ...
 ```
+
+* `lebot@ieeevis:/var/www/lodspeakr$ sudo git merge master`
