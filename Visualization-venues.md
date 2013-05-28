@@ -12,6 +12,8 @@ IEEE Transactions on Visualization and Computer Graphics (TVCG) and other leadin
 
 http://www.beliv.org/wiki/BELIV2012
 
+http://eagereyes.org/acceptance-rates
+
 Journal of Visual Languages and Computing
 
 ### Work to cover
