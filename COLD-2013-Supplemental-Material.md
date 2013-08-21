@@ -1,9 +1,8 @@
-This page outlines the supplemental material for our VAST 2013 submission, "Context-Preserving Graphics".
+This page outlines the supplemental material for our [COLD 2013](http://db.uwaterloo.ca/cold2013/) submission, "Context-Preserving Graphics".
 
 ### Web site
 
 * http://ieeevis.tw.rpi.edu hosts the data and demos described in the paper.
-
 
 ### Context-Preserving Graphics
 
