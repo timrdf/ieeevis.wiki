@@ -1,5 +1,7 @@
 This page outlines the supplemental material for our [COLD 2013](http://db.uwaterloo.ca/cold2013/) submission, "Context-Preserving Graphics".
 
+The demo page is [here](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories).
+
 ### Web site
 
 * http://ieeevis.tw.rpi.edu hosts the data and demos described in the paper.
