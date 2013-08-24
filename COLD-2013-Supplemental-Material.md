@@ -74,6 +74,6 @@ Searching graphics according to the entities that they directly or indirectly de
 * OmniGraffle - A diagramming application, and its corresponding file format. vhttp://www.omnigroup.com/products/omnigraffle/
 * SIO -  Semanticscience Integrated Ontology https://code.google.com/p/semanticscience/wiki/SIO
 * VAST - A visualization venue, part of IEEE VIS http://ieeevis.org/year/2013/info/call-participation/vast-papers
-* VSR - Visual Strategies for RDF / Visual Strategies in RDF 
+* VSR - Visual Strategies for RDF / Visual Strategies in RDF. https://github.com/timrdf/vsr/wiki
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
 * YAGO - A huge semantic knowledge base. http://www.mpi-inf.mpg.de/yago-naga/yago/
