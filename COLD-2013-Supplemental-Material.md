@@ -68,7 +68,7 @@ Searching graphics according to the entities that they directly or indirectly de
 * IEEE - Institute of Electrical and Electronics Engineers. http://www.ieee.org/
 * RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
 * GRDDL - Gleaning Resource Descriptions from Dialects of Languages. http://www.w3.org/TR/grddl-primer/
-* MIME - http://en.wikipedia.org/wiki/Internet_media_type
+* MIME - Multipurpose Internet Mail Extensions. http://en.wikipedia.org/wiki/Internet_media_type
 * API - Application Programmers Interface. http://en.wikipedia.org/wiki/Application_programming_interface
 * PROV-O - The PROVenance interchange Ontology. http://www.w3.org/TR/prov-o/
 * OmniGraffle - A diagramming application, and its corresponding file format. vhttp://www.omnigroup.com/products/omnigraffle/
