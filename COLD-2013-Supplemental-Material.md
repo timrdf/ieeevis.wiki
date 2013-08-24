@@ -2,26 +2,6 @@ This page outlines the supplemental material for our [COLD 2013](http://db.uwate
 
 The demo page is [here](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories).
 
-### Glossary
-
-* XML
-* SVG
-* GraphML
-* URI
-* URL
-* HTTP
-* IEEE
-* RDF - Resource Description Framework
-* GRDDL is defined on first use (pg 5). Does 
-* MIME API
-* PROV-O is defined on first use (pg 8), 
-* OmniGraffle - A diagramming application, and its corresponding file format. vhttp://www.omnigroup.com/products/omnigraffle/
-* SIO -  Semanticscience Integrated Ontology https://code.google.com/p/semanticscience/wiki/SIO
-* VAST - A visualization venue, part of IEEE VIS http://ieeevis.org/year/2013/info/call-participation/vast-papers
-* VSR - Visual Strategies for RDF / Visual Strategies in RDF 
-* XSLT - XSL Transformations http://www.w3.org/TR/xslt
-* YAGO - A huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames. http://www.mpi-inf.mpg.de/yago-naga/yago/
-
 
 ### Web site
 
@@ -76,3 +56,24 @@ Searching graphics according to the entities that they directly or indirectly de
     * `depicts.sh -w -od manual source/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle 
 --start-to --follow sio:has-member dcterms:subject skos:broader skos:broader skos:broader`
 * [subject-broader.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/bibo/subject-broader.py#L82) materializes the dcterms:subject o skos:broader property chain.
+
+### Glossary
+
+* XML - eXtensible Markup Language. http://www.w3.org/XML/
+* SVG - Scalable Vector Graphics. http://www.w3.org/Graphics/SVG/
+* GraphML - GraphML is a comprehensive and easy-to-use file format for graphs. http://graphml.graphdrawing.org/
+* URI - Uniform Resource Identifier. http://en.wikipedia.org/wiki/Uniform_resource_identifier
+* URL - Uniform Resource Locator. http://en.wikipedia.org/wiki/Uniform_resource_locator
+* HTTP - Hypertext Transfer Protocol. http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
+* IEEE - Institute of Electrical and Electronics Engineers. http://www.ieee.org/
+* RDF - Resource Description Framework. http://www.w3.org/TR/REC-rdf-syntax/
+* GRDDL - Gleaning Resource Descriptions from Dialects of Languages. http://www.w3.org/TR/grddl-primer/
+* MIME - http://en.wikipedia.org/wiki/Internet_media_type
+* API - Application Programmers Interface. http://en.wikipedia.org/wiki/Application_programming_interface
+* PROV-O - The PROVenance interchange Ontology. http://www.w3.org/TR/prov-o/
+* OmniGraffle - A diagramming application, and its corresponding file format. vhttp://www.omnigroup.com/products/omnigraffle/
+* SIO -  Semanticscience Integrated Ontology https://code.google.com/p/semanticscience/wiki/SIO
+* VAST - A visualization venue, part of IEEE VIS http://ieeevis.org/year/2013/info/call-participation/vast-papers
+* VSR - Visual Strategies for RDF / Visual Strategies in RDF 
+* XSLT - XSL Transformations http://www.w3.org/TR/xslt
+* YAGO - A huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames. http://www.mpi-inf.mpg.de/yago-naga/yago/
