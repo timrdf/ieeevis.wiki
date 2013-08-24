@@ -76,4 +76,4 @@ Searching graphics according to the entities that they directly or indirectly de
 * VAST - A visualization venue, part of IEEE VIS http://ieeevis.org/year/2013/info/call-participation/vast-papers
 * VSR - Visual Strategies for RDF / Visual Strategies in RDF 
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
-* YAGO - A huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames. http://www.mpi-inf.mpg.de/yago-naga/yago/
+* YAGO - A huge semantic knowledge base. http://www.mpi-inf.mpg.de/yago-naga/yago/
