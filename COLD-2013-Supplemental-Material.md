@@ -2,6 +2,27 @@ This page outlines the supplemental material for our [COLD 2013](http://db.uwate
 
 The demo page is [here](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories).
 
+### Glossary
+
+* XML
+* SVG
+* GraphML
+* URI
+* URL
+* HTTP
+* IEEE
+* RDF - Resource Description Framework
+* GRDDL is defined on first use (pg 5). Does 
+* MIME API
+* PROV-O is defined on first use (pg 8), 
+* OmniGraffle - A diagramming application, and its corresponding file format. vhttp://www.omnigroup.com/products/omnigraffle/
+* SIO -  Semanticscience Integrated Ontology https://code.google.com/p/semanticscience/wiki/SIO
+* VAST - A visualization venue, part of IEEE VIS http://ieeevis.org/year/2013/info/call-participation/vast-papers
+* VSR - Visual Strategies for RDF / Visual Strategies in RDF 
+* XSLT - XSL Transformations http://www.w3.org/TR/xslt
+* YAGO - A huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames. http://www.mpi-inf.mpg.de/yago-naga/yago/
+
+
 ### Web site
 
 * http://ieeevis.tw.rpi.edu hosts the data and demos described in the paper.
