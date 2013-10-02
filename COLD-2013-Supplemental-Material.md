@@ -2,6 +2,7 @@ This page outlines the supplemental material for our [COLD 2013](http://db.uwate
 
 * The demo page is [here](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories).
 * The paper is [here](https://github.com/timrdf/prizms/raw/master/doc/papers/lebo2013content.pdf).
+* Talk slides are **coming**.
 
 ### Data site
 
