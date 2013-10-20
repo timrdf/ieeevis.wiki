@@ -57,6 +57,33 @@ Searching graphics according to the entities that they directly or indirectly de
 --start-to --follow sio:has-member dcterms:subject skos:broader skos:broader skos:broader`
 * [subject-broader.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/bibo/subject-broader.py#L82) materializes the dcterms:subject o skos:broader property chain.
 
+### Example
+
+1) Retrieve the two visualizations into ~/Downloads:
+
+* [crowbar](http://nytimes.github.com/svg-crowbar/)) the visualization at http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories to a file on your computer: `~/Downloads/lodspeakr-basic-menu.svg`
+* Download [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) to `~/Downloads/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle`
+
+2) GRDDL the two visualizations to get their abstract visual representation, and links back to the underlying data elements that each graphic depicts:
+
+* `grddl.sh ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle > ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl`
+* `grddl.sh lodspeakr-basic-menu.svg > lodspeakr-basic-menu.svg.ttl`
+
+Take a peek into each, so see that a new URI is created for each graphic element, and each graphic element 
+
+```
+<2544>
+   a graffle:ShapedGraphic, graffle:Rectangle;
+   <http://open.vocab.org/terms/originatingVisualArtifact> 
+      <http://logd.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08/visualization/1>;
+   <http://open.vocab.org/terms/originatingVisualForm> 
+      <http://logd.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08/visualization/1#visual_form_2269>;
+   <http://purl.org/twc/vocab/vsr#depicts> 
+      <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
+```
+
+
+
 ### Glossary
 
 * XML - eXtensible Markup Language. http://www.w3.org/XML/
