@@ -61,7 +61,7 @@ Searching graphics according to the entities that they directly or indirectly de
 
 1) Retrieve the two visualizations into ~/Downloads:
 
-* [crowbar](http://nytimes.github.com/svg-crowbar/)) the visualization at http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories to a file on your computer: `~/Downloads/lodspeakr-basic-menu.svg`
+* [crowbar](http://nytimes.github.com/svg-crowbar/) the visualization at http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories to a file on your computer: `~/Downloads/lodspeakr-basic-menu.svg`
 * Download [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) to `~/Downloads/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle`
 
 2) GRDDL the two visualizations to get their abstract visual representation, and links back to the underlying data elements that each graphic depicts:
