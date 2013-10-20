@@ -74,8 +74,6 @@ Take a peek into each (vsr:originatingVisualForm is a subproperty of prov:specia
 ```
 <2544>
    a graffle:ShapedGraphic, graffle:Rectangle;
-   <http://open.vocab.org/terms/originatingVisualForm> 
-      <http://logd.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08/visualization/1#visual_form_2269>;
    <http://purl.org/twc/vocab/vsr#depicts> 
       <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
 ```
