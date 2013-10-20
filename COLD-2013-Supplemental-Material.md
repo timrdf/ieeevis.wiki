@@ -69,17 +69,24 @@ Searching graphics according to the entities that they directly or indirectly de
 * `grddl.sh ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle > ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl`
 * `grddl.sh lodspeakr-basic-menu.svg > lodspeakr-basic-menu.svg.ttl`
 
-Take a peek into each, to see that a new URI is created for each graphic element, and each graphic element 
+Take a peek into each (vsr:originatingVisualForm is a subproperty of prov:specializationOf):
 
 ```
 <2544>
    a graffle:ShapedGraphic, graffle:Rectangle;
-   <http://open.vocab.org/terms/originatingVisualArtifact> 
-      <http://logd.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08/visualization/1>;
    <http://open.vocab.org/terms/originatingVisualForm> 
       <http://logd.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/version/2013-Mar-08/visualization/1#visual_form_2269>;
    <http://purl.org/twc/vocab/vsr#depicts> 
       <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
+```
+
+The SVG element also depicts the same underlying data element:
+
+```
+<graphic/48>
+   a vsr:Graphic, svg:rect;
+   <http://purl.org/twc/vocab/vsr#depicts> <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
+.
 ```
 
 
