@@ -69,7 +69,7 @@ Searching graphics according to the entities that they directly or indirectly de
 * `grddl.sh ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle > ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl`
 * `grddl.sh lodspeakr-basic-menu.svg > lodspeakr-basic-menu.svg.ttl`
 
-Take a peek into each, so see that a new URI is created for each graphic element, and each graphic element 
+Take a peek into each, to see that a new URI is created for each graphic element, and each graphic element 
 
 ```
 <2544>
