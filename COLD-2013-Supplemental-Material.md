@@ -64,7 +64,7 @@ Searching graphics according to the entities that they directly or indirectly de
 * Save the SVG in the page http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories to a file on your computer: `~/Downloads/lodspeakr-basic-menu.svg` (This can be done with [crowbar](http://nytimes.github.com/svg-crowbar/)) 
 * Download [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle) to `~/Downloads/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle`
 
-2) GRDDL the two visualizations to get their abstract visual representation and links back to the underlying data elements:
+2) [GRDDL](http://www.w3.org/TR/grddl-primer/) the two visualizations to get their abstract visual representation and links back to the underlying data elements. GRDDL looks into each file to find a link to an XSL file, and invokes the XSL with the original file as input. GRDDL returns RDF.
 
 * `grddl.sh ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle > ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl`
 * `grddl.sh lodspeakr-basic-menu.svg > lodspeakr-basic-menu.svg.ttl`
