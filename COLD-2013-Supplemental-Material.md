@@ -83,7 +83,8 @@ The SVG element also depicts the same underlying data element:
 ```
 <graphic/48>
    a vsr:Graphic, svg:rect;
-   <http://purl.org/twc/vocab/vsr#depicts> <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
+   <http://purl.org/twc/vocab/vsr#depicts> 
+      <http://ieeevis.tw.rpi.edu/source/datahub.io/dataset/vis-seven-scenarios-codings/count/2002/process>;
 .
 ```
 
