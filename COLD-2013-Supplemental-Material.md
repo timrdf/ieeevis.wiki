@@ -8,7 +8,7 @@ This page outlines the supplemental material for our [COLD 2013](http://db.uwate
 
 * http://ieeevis.tw.rpi.edu hosts the data and demos described in the paper.
 
-### Context-Preserving Graphics
+### Content-Preserving Graphics
 
 The following content-preserving graphics enable *ex situ* repurposing, i.e. analysts can create new graphics to answer questions that may not have been anticipated by the original author -- even when the graphic is detached from its original creation environment (e.g., emailed, etc.).
 
