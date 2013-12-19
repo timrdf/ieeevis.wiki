@@ -89,6 +89,17 @@ The SVG element also depicts the same underlying data element:
 ```
 
 
+### Questions at COLD
+
+Audience Q1: Why did you use GRDDL [and not something else]?
+* Because we need the graphic files to survive edits in their native format and applications. RDFa can’t survive these kinds of edits because of format-specific serialization libraries.
+
+Audience Q2: Why did you model Graphics as RDF?
+* So that we can apply semantic web techniques to study visualization as its own topic domain
+Because visualizations are an important source of data usage metadata, and it’s easiest to access that as Linked Data
+
+Audience Q3: Is the code available?
+* Yes. Github. Link in paper and on slides.
 
 ### Glossary
 
