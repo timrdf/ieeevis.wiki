@@ -31,6 +31,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2012.190
     * "Despite the availability of novel technologies such as satellite missions and sensor networks, which produce data with be- fore unknown spatio-temporal resolution and precision, the observ- ability of many processes of the Earth system remains limited. Here, scientists have to rely on sparse, unevenly distributed point sets with limited precision of values. This is especially true for geoprocesses in the past, as it is the case in the application at hand."
     * "The deformation process contributes a linear signal to a large number of geodetic observations. A prominent example for this is the interpretation of gravity data from the GRACE satellite mission, which was designed for the research of climate processes [31]."
+        * SEE http://en.wikipedia.org/wiki/Gravity_Recovery_and_Climate_Experiment (launch date, Plesetsk Cosmodrome, COSPAR)
 * http://dx.doi.org/10.1109/TVCG.2012.191
     * "The data represent sea-level anomalies of the Philippine Sea, obtained by a combination of satellite altimeters1. Sea-level anomalies are the deviation of the sea surface from a long-term mean. The time series comprises weekly sea-level records from October 1992 to July 2009 with 876 time steps in total. http://www.aviso.oceanobs.com/duacs/ [access date 2010-04-15]."
         * (leads to) http://www.aviso.altimetry.fr/en/missions.html which covers a handful of satellites.
