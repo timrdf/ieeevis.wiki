@@ -1,3 +1,5 @@
+## Actually use satellite data
+
 * http://dx.doi.org/10.1109/TVCG.2010.181 
     * "Visible satellite image of the “Superstorm” showing the geo- graphic extent of the weather event at 1993-03-12 00:00:00 UTC [52]."
     * "University of Illinois WW2010 Project. Visible satellite images for the
