@@ -41,9 +41,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2009.114 "Blenkinsop and Fisher [2] conducted a user study to evaluate uncertainty visualizations of fuzzy classification of satellite imagery"
 * http://dx.doi.org/10.1109/TVCG.2009.147 "A related system developed by Miller and Gavosto [30]; used sampling methods to render and visualize 4D slices of n-dimensional data such as fractals and satellite orbits."
 * http://dx.doi.org/10.1109/TVCG.2010.172 "To merge multispectral satellite images, Choi et al. [7] proposed a curvelet-based image fu- sion method which represents edges better than wavelets resulting in richer information in both the spatial and spectral domains. "
-* http://dx.doi.org/10.1109/VAST.2010.5652951
-    * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
-    * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
+
 
 
 ## Technique Metaphor
@@ -71,3 +69,6 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
 * http://dx.doi.org/10.1109/TVCG.2011.183 "Because we did not wish to limit our technique to a single sce- nario, we presented users with 16 different use case images for each technique. These images included scatterplot matrices, biochemical pathways, satellite images, and treemaps as well as multiple appli- cation windows containing text, images, and maps (Figure 10)."
 * http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery. Implements a web-based thin client GIS viewer.
+* http://dx.doi.org/10.1109/VAST.2010.5652951 offers a visual diff tool
+    * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
+    * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
