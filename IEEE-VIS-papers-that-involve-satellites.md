@@ -36,7 +36,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 
 
 
-* http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery. Implements a web-based thin client GIS viewer.
+
 
 * http://dx.doi.org/10.1109/TVCG.2009.114 "Blenkinsop and Fisher [2] conducted a user study to evaluate uncertainty visualizations of fuzzy classification of satellite imagery"
 * http://dx.doi.org/10.1109/TVCG.2009.147 "A related system developed by Miller and Gavosto [30]; used sampling methods to render and visualize 4D slices of n-dimensional data such as fractals and satellite orbits."
@@ -70,3 +70,4 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2011.162 "The next step is to apply this Guassian vortex method to other ve- locity data sets, such as satellite observations of the ocean and atmo- sphere, and to expand our vortex tracking to collect time-dependant statistics of other fields like temperature and salinity for each vortex."
 * http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
 * http://dx.doi.org/10.1109/TVCG.2011.183 "Because we did not wish to limit our technique to a single sce- nario, we presented users with 16 different use case images for each technique. These images included scatterplot matrices, biochemical pathways, satellite images, and treemaps as well as multiple appli- cation windows containing text, images, and maps (Figure 10)."
+* http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery. Implements a web-based thin client GIS viewer.
