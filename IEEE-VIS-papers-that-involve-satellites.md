@@ -33,6 +33,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
     * "The deformation process contributes a linear signal to a large number of geodetic observations. A prominent example for this is the interpretation of gravity data from the GRACE satellite mission, which was designed for the research of climate processes [31]."
 * http://dx.doi.org/10.1109/TVCG.2012.191
     * "The data represent sea-level anomalies of the Philippine Sea, obtained by a combination of satellite altimeters1. Sea-level anomalies are the deviation of the sea surface from a long-term mean. The time series comprises weekly sea-level records from October 1992 to July 2009 with 876 time steps in total. http://www.aviso.oceanobs.com/duacs/ [access date 2010-04-15]."
+        * (leads to) http://www.aviso.altimetry.fr/en/missions.html which covers a handful of satellites.
 * http://dx.doi.org/10.1109/VAST.2012.6400532 satellite halos, an astronomical feature.
 * http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
 
