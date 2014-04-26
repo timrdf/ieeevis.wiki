@@ -40,6 +40,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 
 * http://dx.doi.org/10.1109/TVCG.2009.114 "Blenkinsop and Fisher [2] conducted a user study to evaluate uncertainty visualizations of fuzzy classification of satellite imagery"
 * http://dx.doi.org/10.1109/TVCG.2009.147 "A related system developed by Miller and Gavosto [30]; used sampling methods to render and visualize 4D slices of n-dimensional data such as fractals and satellite orbits."
+
 * http://dx.doi.org/10.1109/TVCG.2010.172 "To merge multispectral satellite images, Choi et al. [7] proposed a curvelet-based image fu- sion method which represents edges better than wavelets resulting in richer information in both the spatial and spectral domains. "
 
 
@@ -72,3 +73,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/VAST.2010.5652951 offers a visual diff tool
     * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
     * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
+* http://dx.doi.org/10.1109/MCG.2004.1255812 are only using for M&S
+    * "Next, we visualize the stability of orbital trajec- tories of satellites launched between two planetary objects. We use a simple model, essentially a 10D object in which the satellite’s trajectory fits into one of several categories. "
+    * "Visualizing the stability of satellite orbits
+Our second example involves the study of paths that satellites follow when launched between two neigh- boring planetary bodies. The original motivation for this research was to study the paths that satellites would take when launched somewhere between the earth and the moon.14 Such satellites would travel in reasonable orbits for a while and deliver useful information. Even- tually, however, their trajectories would become more"
