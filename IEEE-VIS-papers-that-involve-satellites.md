@@ -1,4 +1,4 @@
-* http://dx.doi.org/10.1109/VAST.2006.261425 mentions satellite image analysis in common ground.\
+* http://dx.doi.org/10.1109/VAST.2006.261425 mentions satellite image analysis in common ground.
 * http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery.
 * http://dx.doi.org/10.1109/VAST.2007.4389005 "In recent years, many countries in the world gained access to advanced communication technology such as telecommunication satellites and broadband internet"
 * http://dx.doi.org/10.1109/VAST.2007.4389006 uses it as a metaphor.
@@ -18,3 +18,30 @@
     * "The magnitude of the earthquake is used to dual-code point size and color. Satellite im- ages are plotted and overlaid on the ground plane."
     * "The vertical lines indicate which satellite images are available since the MODIS data are sampled on a 16-day interval."
 * http://dx.doi.org/10.1109/TVCG.2010.150 "A block may contain one data value (e.g., temperature), or over a million pixels (e.g., in a satellite image). Visualizing a series of high resolution pixel blocks can benefit from a large power-wall display."
+* http://dx.doi.org/10.1109/TVCG.2010.181 
+    * "Visible satellite image of the “Superstorm” showing the geo- graphic extent of the weather event at 1993-03-12 00:00:00 UTC [52]."
+    * "University of Illinois WW2010 Project. Visible satellite images for the
+continental United States. http://ww2010.atmos.uiuc.edu/current March
+2010."
+* http://dx.doi.org/10.1109/TVCG.2010.172 "To merge multispectral satellite images, Choi et al. [7] proposed a curvelet-based image fu- sion method which represents edges better than wavelets resulting in richer information in both the spatial and spectral domains. "
+* http://dx.doi.org/10.1109/VAST.2010.5652450 
+    * "Galactic stellar halo dataset. This consists of 33 satellite galax- ies each of them represented by a collection of 105 particles. It has been assumed that the whole stellar halo is the superposition of several disrupted satellite galaxies which fell into the Milky Way about 1010 years ago. It is possible to isolate remnants of satellite galaxies since stars in galaxies harbour unique clues of the assem- bly history of galaxies. The dataset contains 33 satellites with three phase space parameters, i.e., energy E, total angular momentum L and the z-component of angular momentum Lz. These three pa- rameters are approximately conserved quantities that do not evolve much. Among them only Lz is fully conserved and thus should play the most important role in finding clusters. According to Helmi and de Zeeuw [18] most structure is visible in the 2-D subspace E − Lz . However, they argued that all 33 clusters could be found in the E − L − Lz space. With current approaches such as the friends of friends algorithm [15] only 50 percent of the clusters have been recovered so far."
+    * "A. Helmi and P. T. D. Zeeuw. Mapping the substructure in the galactic halo with the next generation of astrometric satellites. Mon. Not. R. Astron. Soc., 319(astro-ph/0007166):657, 2000."
+* http://dx.doi.org/10.1109/VAST.2010.5652951
+    * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
+    * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
+* http://dx.doi.org/10.1109/TVCG.2011.170 "In this work, we focus on the vi- sualization of asymmetric tensor fields defined on a two-dimensional manifold (plane, surfaces). 2D asymmetric tensor field visualization is useful for cases where only two-dimensional data is available, such as data taken by the Particle Imagery Velocimetry (PIV), satellite re- mote sensing data on the water surface, and earthquake data."
+* http://dx.doi.org/10.1109/TVCG.2011.162 "The next step is to apply this Guassian vortex method to other ve- locity data sets, such as satellite observations of the ocean and atmo- sphere, and to expand our vortex tracking to collect time-dependant statistics of other fields like temperature and salinity for each vortex."
+* http://dx.doi.org/10.1109/TVCG.2011.183 "Because we did not wish to limit our technique to a single sce- nario, we presented users with 16 different use case images for each technique. These images included scatterplot matrices, biochemical pathways, satellite images, and treemaps as well as multiple appli- cation windows containing text, images, and maps (Figure 10)."
+* http://dx.doi.org/10.1109/TVCG.2012.190
+    * "Despite the availability of novel technologies such as satellite missions and sensor networks, which produce data with be- fore unknown spatio-temporal resolution and precision, the observ- ability of many processes of the Earth system remains limited. Here, scientists have to rely on sparse, unevenly distributed point sets with limited precision of values. This is especially true for geoprocesses in the past, as it is the case in the application at hand."
+    * "The deformation process contributes a linear signal to a large number of geodetic observations. A prominent example for this is the interpretation of gravity data from the GRACE satellite mission, which was designed for the research of climate processes [31]."
+* http://dx.doi.org/10.1109/TVCG.2012.191
+    * "The data represent sea-level anomalies of the Philippine Sea, obtained by a combination of satellite altimeters1. Sea-level anomalies are the deviation of the sea surface from a long-term mean. The time series comprises weekly sea-level records from October 1992 to July 2009 with 876 time steps in total. http://www.aviso.oceanobs.com/duacs/ [access date 2010-04-15]."
+* http://dx.doi.org/10.1109/VAST.2012.6400532 satellite halos, an astronomical feature.
+* http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
+
+## Technique Metaphor
+
+* http://dx.doi.org/10.1109/VAST.2010.5652910 "Finally, firewall rules at each machine are represented as arcs that satellite the machine clusters."
+* http://dx.doi.org/10.1109/TVCG.2012.226 "Under each relation, the children can be either nucleus or satellite. With respect to the parent relation, the text associated with a nucleus branch is considered more prominent or important than the text associated with a satellite branch."
