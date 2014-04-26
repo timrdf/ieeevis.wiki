@@ -9,7 +9,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
             * GOES-Atlantic IR http://www.atmos.illinois.edu/weather/tree/viewer.pl?launch/satatlir
             * GOES-Composite Enhanced IR http://www.atmos.illinois.edu/weather/tree/viewer.pl?launch/satconusenhir
             * Infrared Satellite / Sea Level Pressure (mb) http://www.atmos.illinois.edu/weather/tree/viewer.pl?launch/irslp
-        * (leads to) a bunch of information about satellites http://ww2010.atmos.uiuc.edu/(Gh)/guides/rs/sat/home.rxml
+        * (leads to) a bunch of information about GOES and POES satellites http://ww2010.atmos.uiuc.edu/(Gh)/guides/rs/sat/home.rxml
 * http://dx.doi.org/10.1109/TVCG.2012.190
     * "Despite the availability of novel technologies such as satellite missions and sensor networks, which produce data with be- fore unknown spatio-temporal resolution and precision, the observ- ability of many processes of the Earth system remains limited. Here, scientists have to rely on sparse, unevenly distributed point sets with limited precision of values. This is especially true for geoprocesses in the past, as it is the case in the application at hand."
     * "The deformation process contributes a linear signal to a large number of geodetic observations. A prominent example for this is the interpretation of gravity data from the GRACE satellite mission, which was designed for the research of climate processes [31]."
