@@ -14,6 +14,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
     * "Despite the availability of novel technologies such as satellite missions and sensor networks, which produce data with be- fore unknown spatio-temporal resolution and precision, the observ- ability of many processes of the Earth system remains limited. Here, scientists have to rely on sparse, unevenly distributed point sets with limited precision of values. This is especially true for geoprocesses in the past, as it is the case in the application at hand."
     * "The deformation process contributes a linear signal to a large number of geodetic observations. A prominent example for this is the interpretation of gravity data from the GRACE satellite mission, which was designed for the research of climate processes [31]."
         * SEE http://en.wikipedia.org/wiki/Gravity_Recovery_and_Climate_Experiment (launch date, Plesetsk Cosmodrome, COSPAR)
+        * SEE http://www.csr.utexas.edu/grace/
 * http://dx.doi.org/10.1109/TVCG.2010.192
     * "Seismic and satellite-based observational data are visualized by our scalable multi-variate visualization system in a tiled display wall visualization environment with 32 LCD panels."
     * "we present a visual analytics system that enables explorative visualization of seismic data together with satellite-based observational data, and introduce a suite of visual analytical tools. Seismic and satellite data are integrated temporally and spatially."
