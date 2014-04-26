@@ -34,7 +34,10 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2012.191 offers a multi-scale quantity analysis method called Pinus.
     * "The data represent sea-level anomalies of the Philippine Sea, obtained by a combination of satellite altimeters1. Sea-level anomalies are the deviation of the sea surface from a long-term mean. The time series comprises weekly sea-level records from October 1992 to July 2009 with 876 time steps in total. http://www.aviso.oceanobs.com/duacs/ [access date 2010-04-15]."
         * (leads to) http://www.aviso.altimetry.fr/en/missions.html which covers a handful of satellites.
-
+            * GEOSAT (1985-1990), ERS-1 (1991-2000), TOPEX-POSEIDON (1992-2006), ERS-2 (1995-2011), GFO (1998-2008), JASON-1 (2001-2013), ENVISAT (2002-2012)
+            * JASON-2 (2008-), CRYOSAT (2010-), HY-2 (2011), SARAL (2013-)
+            * JASON-3 (2015), SENTINEL (2015), JASON-CS (2017), CFOSAT (2018), SWOT (2020)
+            
 ### Different meaning
 
 #### Different domain
