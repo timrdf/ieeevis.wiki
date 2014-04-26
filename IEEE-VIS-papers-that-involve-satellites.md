@@ -22,6 +22,8 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
     * "Data Integration: we are able to integrate seismic catalog data with observational satellite data."
     * "For example, earth observation satellite images can help rescue efforts by providing updated views of the landscape and infrastructure changes after a powerful earthquake [8]."
     * "Ideally, in this work we should study earthquake event datasets to- gether with satellite data dedicated for studying seismic events like data from NASA’s planned GESS system [25] or the newly proposed ESPERIA project [29]. Unfortunately neither project has been imple- mented yet. To proactively start our research, herein we chose to use NASA’s MODIS (Moderate Resolution Imaging Spectroradiometer) satellite dataset as the source of the observational data. From applied system development perspective, MODIS and GESS datasets are of similar sizes, complexity and resolutions."
+        * SEE http://solidearth.jpl.nasa.gov/gess2.html
+        * SEE http://modis.gsfc.nasa.gov/about/
     * "NASA MODIS data comes from sensors on NASA’s Earth Observing System (EOS) Aqua and Terra satellites. MODIS is able to view the entire Earth in two days and continuously collects data at up to 250- meter samplings. MODIS data are stored in 36 wavelength bands, and many variables (i.e. MODIS products) can be computed from com- binations of wavelength bands. Among the many to choose from, we used 6 computed variables that capture properties of ground vegetation and soil, which are widely studied and most likely related to earth- quake effects."
     * "Fig. 3. 3D Spatial-temporal Viewer. Seismic catalog dataset is displayed as 3D points, together with satellite images in a common temporal- geographical coordinates system."
     * "The magnitude of the earthquake is used to dual-code point size and color. Satellite im- ages are plotted and overlaid on the ground plane."
@@ -42,7 +44,7 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/VAST.2010.5652951
     * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
     * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
-* http://dx.doi.org/10.1109/TVCG.2011.183 "Because we did not wish to limit our technique to a single sce- nario, we presented users with 16 different use case images for each technique. These images included scatterplot matrices, biochemical pathways, satellite images, and treemaps as well as multiple appli- cation windows containing text, images, and maps (Figure 10)."
+
 
 ## Technique Metaphor
 
@@ -67,3 +69,4 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2011.170 "In this work, we focus on the vi- sualization of asymmetric tensor fields defined on a two-dimensional manifold (plane, surfaces). 2D asymmetric tensor field visualization is useful for cases where only two-dimensional data is available, such as data taken by the Particle Imagery Velocimetry (PIV), satellite re- mote sensing data on the water surface, and earthquake data."
 * http://dx.doi.org/10.1109/TVCG.2011.162 "The next step is to apply this Guassian vortex method to other ve- locity data sets, such as satellite observations of the ocean and atmo- sphere, and to expand our vortex tracking to collect time-dependant statistics of other fields like temperature and salinity for each vortex."
 * http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
+* http://dx.doi.org/10.1109/TVCG.2011.183 "Because we did not wish to limit our technique to a single sce- nario, we presented users with 16 different use case images for each technique. These images included scatterplot matrices, biochemical pathways, satellite images, and treemaps as well as multiple appli- cation windows containing text, images, and maps (Figure 10)."
