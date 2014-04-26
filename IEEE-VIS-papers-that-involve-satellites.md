@@ -24,9 +24,6 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
             * Infrared Satellite / Sea Level Pressure (mb) http://www.atmos.illinois.edu/weather/tree/viewer.pl?launch/irslp
         * (leads to) a bunch of information about satellites http://ww2010.atmos.uiuc.edu/(Gh)/guides/rs/sat/home.rxml
 * http://dx.doi.org/10.1109/TVCG.2010.172 "To merge multispectral satellite images, Choi et al. [7] proposed a curvelet-based image fu- sion method which represents edges better than wavelets resulting in richer information in both the spatial and spectral domains. "
-* http://dx.doi.org/10.1109/VAST.2010.5652450 
-    * "Galactic stellar halo dataset. This consists of 33 satellite galax- ies each of them represented by a collection of 105 particles. It has been assumed that the whole stellar halo is the superposition of several disrupted satellite galaxies which fell into the Milky Way about 1010 years ago. It is possible to isolate remnants of satellite galaxies since stars in galaxies harbour unique clues of the assem- bly history of galaxies. The dataset contains 33 satellites with three phase space parameters, i.e., energy E, total angular momentum L and the z-component of angular momentum Lz. These three pa- rameters are approximately conserved quantities that do not evolve much. Among them only Lz is fully conserved and thus should play the most important role in finding clusters. According to Helmi and de Zeeuw [18] most structure is visible in the 2-D subspace E − Lz . However, they argued that all 33 clusters could be found in the E − L − Lz space. With current approaches such as the friends of friends algorithm [15] only 50 percent of the clusters have been recovered so far."
-    * "A. Helmi and P. T. D. Zeeuw. Mapping the substructure in the galactic halo with the next generation of astrometric satellites. Mon. Not. R. Astron. Soc., 319(astro-ph/0007166):657, 2000."
 * http://dx.doi.org/10.1109/VAST.2010.5652951
     * "In either case, the data is layered over satellite imagery in order to provide users with spatial awareness of the data."
     * "The satellite imagery that makes up the background is darkened by placing a semi-transparent layer over top of it. "
@@ -49,6 +46,12 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/TVCG.2012.226 "Under each relation, the children can be either nucleus or satellite. With respect to the parent relation, the text associated with a nucleus branch is considered more prominent or important than the text associated with a satellite branch."
 * http://dx.doi.org/10.1109/VAST.2007.4389006 uses it as a metaphor.
 * http://dx.doi.org/10.1109/VAST.2008.4677379 uses it as a graph substructure term.
+
+## Different meaning
+
+* http://dx.doi.org/10.1109/VAST.2010.5652450 
+    * "Galactic stellar halo dataset. This consists of 33 satellite galax- ies each of them represented by a collection of 105 particles. It has been assumed that the whole stellar halo is the superposition of several disrupted satellite galaxies which fell into the Milky Way about 1010 years ago. It is possible to isolate remnants of satellite galaxies since stars in galaxies harbour unique clues of the assem- bly history of galaxies. The dataset contains 33 satellites with three phase space parameters, i.e., energy E, total angular momentum L and the z-component of angular momentum Lz. These three pa- rameters are approximately conserved quantities that do not evolve much. Among them only Lz is fully conserved and thus should play the most important role in finding clusters. According to Helmi and de Zeeuw [18] most structure is visible in the 2-D subspace E − Lz . However, they argued that all 33 clusters could be found in the E − L − Lz space. With current approaches such as the friends of friends algorithm [15] only 50 percent of the clusters have been recovered so far."
+    * "A. Helmi and P. T. D. Zeeuw. Mapping the substructure in the galactic halo with the next generation of astrometric satellites. Mon. Not. R. Astron. Soc., 319(astro-ph/0007166):657, 2000."
 
 ## Weak common ground references
 
