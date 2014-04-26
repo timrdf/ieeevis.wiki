@@ -1,11 +1,5 @@
-* http://dx.doi.org/10.1109/VAST.2006.261425 mentions satellite image analysis in common ground.
-* http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery.
-* http://dx.doi.org/10.1109/VAST.2007.4389005 "In recent years, many countries in the world gained access to advanced communication technology such as telecommunication satellites and broadband internet"
-* http://dx.doi.org/10.1109/VAST.2007.4389006 uses it as a metaphor.
-* http://dx.doi.org/10.1109/VAST.2008.4677379 uses it as a graph substructure term.
 * http://dx.doi.org/10.1109/TVCG.2009.114 "Blenkinsop and Fisher [2] conducted a user study to evaluate uncertainty visualizations of fuzzy classification of satellite imagery"
 * http://dx.doi.org/10.1109/TVCG.2009.147 "A related system developed by Miller and Gavosto [30]; used sampling methods to render and visualize 4D slices of n-dimensional data such as fractals and satellite orbits."
-* http://dx.doi.org/10.1109/VAST.2009.5332596 "The traditional means of accomplishing this outdoors - GPS satellites - is unavail- able indoors since buildings block the satellite signals."
 * http://dx.doi.org/10.1109/TVCG.2010.192
     * "Seismic and satellite-based observational data are visualized by our scalable multi-variate visualization system in a tiled display wall visualization environment with 32 LCD panels."
     * "we present a visual analytics system that enables explorative visualization of seismic data together with satellite-based observational data, and introduce a suite of visual analytical tools. Seismic and satellite data are integrated temporally and spatially."
@@ -17,7 +11,6 @@
     * "Fig. 3. 3D Spatial-temporal Viewer. Seismic catalog dataset is displayed as 3D points, together with satellite images in a common temporal- geographical coordinates system."
     * "The magnitude of the earthquake is used to dual-code point size and color. Satellite im- ages are plotted and overlaid on the ground plane."
     * "The vertical lines indicate which satellite images are available since the MODIS data are sampled on a 16-day interval."
-* http://dx.doi.org/10.1109/TVCG.2010.150 "A block may contain one data value (e.g., temperature), or over a million pixels (e.g., in a satellite image). Visualizing a series of high resolution pixel blocks can benefit from a large power-wall display."
 * http://dx.doi.org/10.1109/TVCG.2010.181 
     * "Visible satellite image of the “Superstorm” showing the geo- graphic extent of the weather event at 1993-03-12 00:00:00 UTC [52]."
     * "University of Illinois WW2010 Project. Visible satellite images for the
@@ -41,7 +34,18 @@ continental United States. http://ww2010.atmos.uiuc.edu/current March
 * http://dx.doi.org/10.1109/VAST.2012.6400532 satellite halos, an astronomical feature.
 * http://dx.doi.org/10.1109/VAST.2012.6400554 "from satellite images to social media posts,"
 
+* http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery. Implements a web-based thin client GIS viewer.
+
 ## Technique Metaphor
 
 * http://dx.doi.org/10.1109/VAST.2010.5652910 "Finally, firewall rules at each machine are represented as arcs that satellite the machine clusters."
 * http://dx.doi.org/10.1109/TVCG.2012.226 "Under each relation, the children can be either nucleus or satellite. With respect to the parent relation, the text associated with a nucleus branch is considered more prominent or important than the text associated with a satellite branch."
+* http://dx.doi.org/10.1109/VAST.2007.4389006 uses it as a metaphor.
+* http://dx.doi.org/10.1109/VAST.2008.4677379 uses it as a graph substructure term.
+
+## Weak common ground references
+
+* http://dx.doi.org/10.1109/VAST.2006.261425 mentions satellite image analysis in common ground. Presents image analysis tool.
+* http://dx.doi.org/10.1109/VAST.2007.4389005 "In recent years, many countries in the world gained access to advanced communication technology such as telecommunication satellites and broadband internet"
+* http://dx.doi.org/10.1109/VAST.2009.5332596 "The traditional means of accomplishing this outdoors - GPS satellites - is unavail- able indoors since buildings block the satellite signals."
+* http://dx.doi.org/10.1109/TVCG.2010.150 "A block may contain one data value (e.g., temperature), or over a million pixels (e.g., in a satellite image). Visualizing a series of high resolution pixel blocks can benefit from a large power-wall display."
