@@ -1,0 +1,20 @@
+* http://dx.doi.org/10.1109/VAST.2006.261425 mentions satellite image analysis in common ground.\
+* http://dx.doi.org/10.1109/VAST.2007.4388996 mentions satellite imagery.
+* http://dx.doi.org/10.1109/VAST.2007.4389005 "In recent years, many countries in the world gained access to advanced communication technology such as telecommunication satellites and broadband internet"
+* http://dx.doi.org/10.1109/VAST.2007.4389006 uses it as a metaphor.
+* http://dx.doi.org/10.1109/VAST.2008.4677379 uses it as a graph substructure term.
+* http://dx.doi.org/10.1109/TVCG.2009.114 "Blenkinsop and Fisher [2] conducted a user study to evaluate uncertainty visualizations of fuzzy classification of satellite imagery"
+* http://dx.doi.org/10.1109/TVCG.2009.147 "A related system developed by Miller and Gavosto [30]; used sampling methods to render and visualize 4D slices of n-dimensional data such as fractals and satellite orbits."
+* http://dx.doi.org/10.1109/VAST.2009.5332596 "The traditional means of accomplishing this outdoors - GPS satellites - is unavail- able indoors since buildings block the satellite signals."
+* http://dx.doi.org/10.1109/TVCG.2010.192
+    * "Seismic and satellite-based observational data are visualized by our scalable multi-variate visualization system in a tiled display wall visualization environment with 32 LCD panels."
+    * "we present a visual analytics system that enables explorative visualization of seismic data together with satellite-based observational data, and introduce a suite of visual analytical tools. Seismic and satellite data are integrated temporally and spatially."
+    * "More recently, scientists have begun to consider integrating obser- vational satellite data with seismic event data to find out more reli- able precursors to major earthquake strikes."
+    * "Data Integration: we are able to integrate seismic catalog data with observational satellite data."
+    * "For example, earth observation satellite images can help rescue efforts by providing updated views of the landscape and infrastructure changes after a powerful earthquake [8]."
+    * "Ideally, in this work we should study earthquake event datasets to- gether with satellite data dedicated for studying seismic events like data from NASA’s planned GESS system [25] or the newly proposed ESPERIA project [29]. Unfortunately neither project has been imple- mented yet. To proactively start our research, herein we chose to use NASA’s MODIS (Moderate Resolution Imaging Spectroradiometer) satellite dataset as the source of the observational data. From applied system development perspective, MODIS and GESS datasets are of similar sizes, complexity and resolutions."
+    * "NASA MODIS data comes from sensors on NASA’s Earth Observing System (EOS) Aqua and Terra satellites. MODIS is able to view the entire Earth in two days and continuously collects data at up to 250- meter samplings. MODIS data are stored in 36 wavelength bands, and many variables (i.e. MODIS products) can be computed from com- binations of wavelength bands. Among the many to choose from, we used 6 computed variables that capture properties of ground vegetation and soil, which are widely studied and most likely related to earth- quake effects."
+    * "Fig. 3. 3D Spatial-temporal Viewer. Seismic catalog dataset is displayed as 3D points, together with satellite images in a common temporal- geographical coordinates system."
+    * "The magnitude of the earthquake is used to dual-code point size and color. Satellite im- ages are plotted and overlaid on the ground plane."
+    * "The vertical lines indicate which satellite images are available since the MODIS data are sampled on a 16-day interval."
+* http://dx.doi.org/10.1109/TVCG.2010.150 "A block may contain one data value (e.g., temperature), or over a million pixels (e.g., in a satellite image). Visualizing a series of high resolution pixel blocks can benefit from a large power-wall display."
