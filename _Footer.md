@@ -1,0 +1,1 @@
+<img src="https://raw.github.com/timrdf/ieeevis/master/lodspeakr/components/static/img/logo.png" width="15%"/>
