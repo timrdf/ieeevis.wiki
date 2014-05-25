@@ -18,5 +18,5 @@ This page describes how to model that as Linked Data.
 
 ### Let's get to it
 
-* Searching "[tweet](http://lov.okfn.org/dataset/lov/search/#s=tweet)" on LOV leads us to FABIO's class `http://purl.org/spar/fabio/Tweet` ([documentation](http://www.essepuntato.it/lode/http://purl.org/spar/fabio#d4e5376))
+* Searching "[tweet](http://lov.okfn.org/dataset/lov/search/#s=tweet)" on LOV leads us to FABIO's class `http://purl.org/spar/fabio/Tweet` ([documentation](http://www.essepuntato.it/lode/http://purl.org/spar/fabio#d4e5376)), but we'll use the superclass `http://purl.org/spar/fabio/Micropost` because the challenge is intentionally agnostic to a particular brand.
 * Make sure the prefix is defined at http://prefix.cc/fabio; up-vote the "slash" namespace over the "hash" namespace b/c that's what's documented on the page.
