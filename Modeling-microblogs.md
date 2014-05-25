@@ -33,3 +33,7 @@ The creator:
 The creation date:
 
 * [DCTERMS created](http://dublincore.org/documents/dcmi-terms/#terms-created) is the best default for a creation date. It's range is [date](http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#date), which "may be used to express temporal information at any level of granularity. Recommended best practice is to use an encoding scheme, such as the W3CDTF profile of ISO 8601 [W3CDTF]."
+
+The message string:
+
+* [prov:value](http://www.w3.org/ns/prov#value) suits; see [documentation](http://www.w3.org/TR/prov-o/#value).
