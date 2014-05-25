@@ -5,3 +5,4 @@
 ### Let's get to it
 
 * http://lov.okfn.org/dataset/lov/search/#s=tweet leads us to FABIO's class `http://purl.org/spar/fabio/Tweet`, documented at http://www.essepuntato.it/lode/http://purl.org/spar/fabio#d4e5376
+* Make sure the prefix is defined at http://prefix.cc/fabio; upvote the "slash" namespace b/c that's what's documented on the page.
