@@ -1,6 +1,15 @@
 ### What is first
 
-* [[IEEE VAST Challenge 2011]] models tweets.
+### What we will cover
+
+[[IEEE VAST Challenge 2011]] models tweets with the following structure:
+
+```
+ID,Created_at,Location,text
+3,5/18/2011 13:26,42.22717 93.33772,this convention filled with technology could be better don't plan on leaving anytime soon
+```
+
+This page describes how to model that as Linked Data.
 
 ### Let's get to it
 
