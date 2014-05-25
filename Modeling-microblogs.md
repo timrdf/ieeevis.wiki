@@ -29,3 +29,7 @@ The creator:
 * The creator is a person, via an account intermediary. It's important to make this distinction. For example, when an account gets hacked and starts sending people links to spam sites.
     * "[user account](http://lov.okfn.org/dataset/lov/search/#s=user%20account)" on LOV leads to `http://rdfs.org/sioc/ns#UserAccount`, whose documentation is at http://rdfs.org/sioc/spec/#term_UserAccount.
     * sioc:UserAccount is defined as a subclass of foaf:OnlineAccount, so it's inferred.
+
+The creation date:
+
+* [DCTERMS created](http://dublincore.org/documents/dcmi-terms/#terms-created) is the best default for a creation date. It's range is [date](http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#date), which "may be used to express temporal information at any level of granularity. Recommended best practice is to use an encoding scheme, such as the W3CDTF profile of ISO 8601 [W3CDTF]."
