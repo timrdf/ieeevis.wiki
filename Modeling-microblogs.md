@@ -26,3 +26,6 @@ The tweet:
 The creator:
 
 * [DCTERMS creator](http://dublincore.org/documents/dcmi-terms/#terms-creator) is the best default for a creator.
+* The creator is a person, via an account intermediary. It's important to make this distinction. For example, when an account gets hacked and starts sending people links to spam sites.
+    * "[user account](http://lov.okfn.org/dataset/lov/search/#s=user%20account)" on LOV leads to `http://rdfs.org/sioc/ns#UserAccount`, whose documentation is at http://rdfs.org/sioc/spec/#term_UserAccount.
+    * sioc:UserAccount is defined as a subclass of foaf:OnlineAccount, so it's inferred. But we'll multi-type to make it explicit.
