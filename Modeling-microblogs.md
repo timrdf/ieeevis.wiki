@@ -4,6 +4,11 @@
 
 [[IEEE VAST Challenge 2011]] models tweets with the following structure:
 
+* ID – personal identifier of the individual posting the message
+* Created_at – date and time of the post
+* Location – latitude and longitude coordinates of the mobile device at the time of post
+* Text – the posted message
+
 ```
 ID,Created_at,Location,text
 3,5/18/2011 13:26,42.22717 93.33772,this convention filled with technology could be better don't plan on leaving anytime soon
