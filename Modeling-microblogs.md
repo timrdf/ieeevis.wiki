@@ -17,6 +17,11 @@ ID,Created_at,Location,text
 This page describes how to model that as Linked Data:
 
 ```
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix wgs: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
 <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30/microblog/2>
    a fabio:Micropost ;
    dcterms:creator <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30/user/3> ;
