@@ -25,7 +25,7 @@ This page describes how to model that as Linked Data:
    wgs:lat "42.22717"^^xsd:decimal ;
    prov:value "this convention filled with technology could be better don't plan on leaving anytime soon" ;
    dcterms:isReferencedBy IEEE-VAST-Challenge-2011-mini-1:microblogs ,
-<http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30> .
+        <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30> .
 ```
 
 
