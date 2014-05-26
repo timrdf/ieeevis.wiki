@@ -14,7 +14,20 @@ ID,Created_at,Location,text
 3,5/18/2011 13:26,42.22717 93.33772,this convention filled with technology could be better don't plan on leaving anytime soon
 ```
 
-This page describes how to model that as Linked Data.
+This page describes how to model that as Linked Data:
+
+```
+<http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30/microblog/2>
+   a fabio:Micropost ;
+   dcterms:creator <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30/user/3> ;
+   dcterms:created "2011-01-18T13:26:00-05:00"^^xsd:dateTime ;
+   wgs:long "93.33772"^^xsd:decimal ;
+   wgs:lat "42.22717"^^xsd:decimal ;
+   prov:value "this convention filled with technology could be better don't plan on leaving anytime soon" ;
+   dcterms:isReferencedBy IEEE-VAST-Challenge-2011-mini-1:microblogs ,
+<http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2011-mini-1/version/2011-Mar-30> .
+```
+
 
 ### Let's get to it
 
