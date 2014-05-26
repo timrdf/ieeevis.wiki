@@ -14,7 +14,7 @@ ID,Created_at,Location,text
 3,5/18/2011 13:26,42.22717 93.33772,this convention filled with technology could be better don't plan on leaving anytime soon
 ```
 
-This page describes how to model that as Linked Data:
+This page describes how to model that as Linked Data (10.3 million triples):
 
 ```
 @prefix fabio:   <http://purl.org/spar/fabio/> .
