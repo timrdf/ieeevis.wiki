@@ -14,7 +14,8 @@ The above two can be found from http://hcil.cs.umd.edu/localphp/hcil/vast10/inde
 
 The above three can be found from http://hcil.cs.umd.edu/localphp/hcil/vast/index.php/register
 
-
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC3%20-%20Cell%20Phone%20Calls/
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC4%20-%20Evacuation%20Traces/
+
+2008's can be found from http://www.cs.umd.edu/hcil/VASTchallenge08/register.html
