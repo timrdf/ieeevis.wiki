@@ -7,6 +7,7 @@ Most IEEE VAST challenges are part of the [[Visual Analytics Benchmark Repositor
 
 The above two can be found from http://hcil.cs.umd.edu/localphp/hcil/vast10/index.php
 
+
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/MC1%20-%20Badge%20and%20Network%20Traffic/
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/MC2%20-%20Social%20Network%20and%20Geospatial/
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/MC3%20-%20Video%20Analysis/
