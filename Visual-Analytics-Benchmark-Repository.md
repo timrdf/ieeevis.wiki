@@ -1,0 +1,1 @@
+HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php
