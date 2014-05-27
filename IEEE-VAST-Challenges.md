@@ -1,3 +1,5 @@
+Most IEEE VAST challenges are part of the [[Visual Analytics Benchmark Repository]].
+
 ### Pages with 403 data access
 
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202010/challenges/MC2%20-%20Characterization%20of%20Pandemic%20Spread/
