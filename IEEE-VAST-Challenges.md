@@ -36,3 +36,19 @@ WHERE {
   }
 }  
 ```
+
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+
+SELECT DISTINCT ?entry
+WHERE {
+  GRAPH <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/version/wget> { 
+    <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/infovis2006>
+    a <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/vocab/BenchmarkGroup>;
+    dcterms:hasPart ?benchmark .
+    ?benchmark prov:hadDerivation ?entry 
+  }
+}  
+```
