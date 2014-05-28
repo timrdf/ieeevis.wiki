@@ -20,6 +20,7 @@ The above three can be found from http://hcil.cs.umd.edu/localphp/hcil/vast/inde
 
 2008's can be found from http://www.cs.umd.edu/hcil/VASTchallenge08/register.html
 
+### Query dump
 
 ```
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -49,6 +50,22 @@ WHERE {
     a <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/vocab/BenchmarkGroup>;
     dcterms:hasPart ?benchmark .
     ?benchmark prov:hadDerivation ?entry 
+  }
+}  
+```
+
+
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+
+SELECT DISTINCT ?team
+WHERE {
+  GRAPH <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/version/wget> { 
+    <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/infovis2004>
+    a <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/vocab/BenchmarkGroup>;
+    dcterms:hasPart ?benchmark .
+    ?benchmark prov:wasAttributedTo ?team .
   }
 }  
 ```
