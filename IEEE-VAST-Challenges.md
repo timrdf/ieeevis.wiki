@@ -69,3 +69,14 @@ WHERE {
   }
 }  
 ```
+
+```
+prefix vabr: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/vocab/>
+
+SELECT DISTINCT ?group
+WHERE {
+  GRAPH <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/version/wget> { 
+    ?group a vabr:BenchmarkGroup
+  }
+}
+```
