@@ -2,6 +2,8 @@ HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/
 
 See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
 
+While it would be much nicer if the site followed Linked Data principles, doing so is often a tough sell. So, I stick to some simple tweaks to the existing system that would make it the content a little more accessible for machine interpretation.
+
 ### Some recommendations for the site
 
 #### Use meaningful @class styles
