@@ -1,10 +1,14 @@
+### What is first
+
 HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php. An earlier listing is at http://www.cs.umd.edu/hcil/semvast/.
+
+### What we will cover
 
 While it would be much nicer if the site followed Linked Data principles, since it avoids the costs to "scrape" the site for its information. Unfortunately, asking a publisher to adopt Linked Data is always a tough sell. So, I stick to some simple tweaks to the existing system that would make the content a little more accessible for machine interpretation and subsequent re-purposing.
 
-### Some recommendations for the site
+#### Some recommendations for the site
 
-#### Use meaningful @class styles
+##### Use meaningful @class styles
 
 Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php formats a "benchmark group" like the following. (They call benchmark groups "provenance", but we think that's a bit ambiguous)
 
@@ -25,24 +29,24 @@ Specifying style classes makes it much easier to focus scraping code. For exampl
 ```
 
 
-#### Assign IDs to each of the entities described
+##### Assign IDs to each of the entities described
 
 Assign ID to the benchmarks, in addition to the benchmark groups
 
-#### Using description lists
+##### Using description lists
 
 http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
 
-#### More structure in person attributions
+##### More structure in person attributions
 
 Avoid br on people, better @class to get them.
 
-#### Structured submission forms
+##### Structured submission forms
 
 Submission forms with structured people and organizations.
 
-## What is next
+### What is next
 
 * See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
