@@ -92,7 +92,7 @@ http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
 
-##### Recommendation 4: More structure in person attributions
+##### Recommendation 4: Structure contact information with typed spans
 
 The [tidy'ed](http://en.wikipedia.org/wiki/HTML_Tidy) contact information for [2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/) is currently formatted using `<br>` elements to delimit each "person[email] + affiliation" as shown below:
 
