@@ -152,7 +152,13 @@ If the email addresses weren't involved, then splitting by the `<br>` wouldn't b
 
 ##### Recommendation 5: Structured submission forms
 
-Submission forms with structured people and organizations.
+This last recommendation isn't about what the site currently offers, but how the submission form of future challenges can be tweaked to facilitate automated access to their structure.
+
+The submission form is part of the [current challenge instructions](http://vacommunity.org/VAST+Challenge+2014%3A+Submission+Instructions), and submitters must provide their names, affiliations, tools used, person hours spent. If those portions of the page had markup similar to those suggested above, the data could be automatically extracted. Ideally, it would be RDFa compliant, but that's a tall order especially since the current form is a Microsoft Word HTML flavored document.
+
+It might be that those attributes are consistently formatted in the HTML submission forms over the past years, but I'm not going to bet on it and can't afford to develop another scraper to find out.
+
+Perhaps future submissions can be done on a web site? easychair.org might be a reasonable option, and I think provides its metadata in reasonable export formats.
 
 ### What is next
 
