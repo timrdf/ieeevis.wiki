@@ -64,7 +64,7 @@ A benchmark (e.g. [VAST 2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepos
 <xsl:variable name="solution-link"     select="//html:div[.='Solution:']/following-sibling::html:div//html:a/@href"/>
 ```
 
-The XPaths above have to stab into the following structure:
+The XPaths above have to stab into the following structure. Look for "Provenance:" and "Title".
 
 ```
          <div id="text_all">
