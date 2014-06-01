@@ -6,7 +6,24 @@ See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
 
 #### Use meaningful @class styles
 
-@class that is meaningful, get styling out of HTML
+Currently, the page is formatted like:
+
+```
+            <div style="clear:both; width:100%;">
+               <div id="VAST2013" name="VAST2013"
+                    style="float:left; width:50%; height:100%; padding-bottom:20px;">
+                  <b style="font-size:16px;">VAST Challenge 2013</b>
+```
+
+Specifying style classes makes it much easier to focus scraping code, e.g.:
+
+```
+            <div style="clear:both; width:100%;">
+               <div id="VAST2013" name="VAST2013"
+                    class="benchmark-group">   <!-- we replaced the @style -->
+                  <b style="font-size:16px;">VAST Challenge 2013</b>
+```
+
 
 #### Assign IDs to each of the entities described
 
