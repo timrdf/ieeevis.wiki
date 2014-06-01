@@ -13,7 +13,7 @@ Although HCIL's [Visual Analytics Benchmark Repository](http://hcil2.cs.umd.edu/
 
 While it would be much nicer if the site followed [Linked Data principles](http://5stardata.info/) (it avoids "scraping"), asking a publisher to adopt Linked Data is always a tough sell. So, I stick to suggesting some simple tweaks to the existing system that would make the content a little more accessible for machine interpretation and subsequent re-purposing.
 
-#### Some recommendations for the site
+#### Five simple recommendations for the site
 
 ##### Recommendation 1: Use meaningful @class styles
 
