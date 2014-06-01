@@ -53,6 +53,12 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 ##### Recommendation 3: Using description lists
 
+http://www.w3schools.com/tags/tag_dl.asp
+
+Df and dt for attribute like description and data download
+
+##### Recommendation 4: More structure in person attributions
+
 The [tidy'ed](http://en.wikipedia.org/wiki/HTML_Tidy) contact information for [2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/) is currently formatted using `<br>` elements to delimit each "person[email] + affiliation" as shown below:
 
 ```
@@ -68,13 +74,36 @@ Mark Whiting, Pacific Northwest National Laboratory<br clear="none"/>
                   </div>
                </div>
 ```
-http://www.w3schools.com/tags/tag_dl.asp
 
-Df and dt for attribute like description and data download
+If the email addresses weren't involved, then splitting by the `<br>` wouldn't be too bad. But then, we have to parse out the person from the affiliation. Which isn't terrible, but are we willing to bet that we won't run into a "Last, First, Affiliation" record? If the server *knows* these values, it should pass that structure along to the client instead of forcing the client to reverse engineer it. The following is only a sketch of a format that would ease consumption:
 
-##### Recommendation 4: More structure in person attributions
+```
+               <div class="contacts"> <!-- Replaced style="width:100%; display:inline-block;" -->
+                  <div style="float:left; width:20%;">Contacts:</div>
 
-Avoid br on people, better @class to get them.
+                  <div class="contact">
+                     <a href="mailto:grinstein@cs.uml.edu" shape="rect">
+                       <span class="name">Georges Grinstein</span>
+                     </a>,
+                     <span class="affiliation">University of Massachusetts Lowell</span>
+                  </div>
+
+                  <div class="contact">
+                     <a href="mailto:plaisant@cs.umd.edu" shape="rect">Catherine Plaisant</a>, 
+                     <span class="affiliation">HCIL, University of Maryland</span>
+                  </div>
+
+                  <div class="contact">
+                      <span class="name">Jean Scholtz</span>, 
+                      <span class="affiliation">Pacific Northwest National Laboratory</span>
+                  </div>
+
+                  <div class="contact">
+                     <span class="name">Mark Whiting</span>, 
+                     <span class="affiliation">Pacific Northwest National Laboratory</span>
+                  </div>
+               </div>
+```
 
 ##### Recommendation 5: Structured submission forms
 
