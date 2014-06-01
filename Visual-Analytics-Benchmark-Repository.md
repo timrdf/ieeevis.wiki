@@ -75,7 +75,7 @@ Mark Whiting, Pacific Northwest National Laboratory<br clear="none"/>
                </div>
 ```
 
-If the email addresses weren't involved, then splitting by the `<br>` wouldn't be too bad. But then, we have to parse out the person from the affiliation. Which isn't terrible, but are we willing to bet that we won't run into a "Last, First, Affiliation" record? If the server *knows* these values, it should pass that structure along to the client instead of forcing the client to reverse engineer it. The following is only a sketch of a format that would ease consumption:
+If the email addresses weren't involved, then splitting by the `<br>` wouldn't be too bad. But then, we have to parse out the person from the affiliation. Which isn't terrible, but are we willing to bet that we won't run into a "Last, First, Affiliation" record where the comma is ambiguous? If the server *knows* these values, it should pass that structure along to the client instead of forcing the client to reverse engineer it. The following is only a sketch of a format that would ease consumption:
 
 ```
                <div class="contacts"> <!-- Replaced style="width:100%; display:inline-block;" -->
