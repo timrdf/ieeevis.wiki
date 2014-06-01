@@ -55,6 +55,17 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 A benchmark has attributes "Provenance" (which we consider a "group"), title, description, data access URL, solution access URL, and a list of contacts. All of these are a bit unwieldy to extract from the page. 
 
+```
+<xsl:variable name="group-id"          select="substring-after(//html:a[contains(preceding-sibling::text()[1],'Provenance:')]/@href,'#')"/>
+<xsl:variable name="title"             select="normalize-space(//html:b[contains(preceding-sibling::text()[1],'Title:')]/text())"/>
+<xsl:variable name="description"       select="html:text(//html:div[.='Description:']/following-sibling::html:div)"/>
+<xsl:variable name="description-links" select="html:anchor-hrefs(//html:div[.='Description:']/following-sibling::html:div//html:a,'')"/>
+<xsl:variable name="dataset-link"      select="//html:div[.='Dataset available at:']/following-sibling::html:div//html:a/@href"/>
+<xsl:variable name="solution-link"     select="//html:div[.='Solution:']/following-sibling::html:div//html:a/@href"/>
+```
+
+While we discuss contacts [in the next Recommendation](https://github.com/timrdf/ieeevis/wiki/Visual-Analytics-Benchmark-Repository#recommendation-4-more-structure-in-person-attributions).
+
 http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
