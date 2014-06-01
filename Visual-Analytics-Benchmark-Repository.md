@@ -53,7 +53,7 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 ##### Recommendation 3: Using description lists
 
-The contact information for [2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/) is currently formatted as:
+The [tidy'ed](http://en.wikipedia.org/wiki/HTML_Tidy) contact information for [2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/) is currently formatted as:
 
 ```
                <div style="width:100%; display:inline-block;">
