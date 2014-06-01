@@ -38,6 +38,16 @@ Specifying style classes makes it much easier to reliably focus scraping code. F
 
 ##### Assign IDs to each of the entities described
 
+It was nice to see that the benchmark groups already had `@id`s, but unfortunately it stopped there. No `@id`s for benchmarks themselves, nor for the submissions to those benchmarks ("uses of" in their terminology), nor for the people responsible for the benchmarks or the submissions.
+
+Without `@id`s, it's hard to reliably reference these entities across pages. For example, the [main page](http://hcil2.cs.umd.edu/newvarepository/benchmarks.php) groups the [mc1 benchmark](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202013/challenges/MC1%20-%20Box%20Office%20VAST%20-%20Predictive%20Visual%20Analytics/) into "VAST2013", and the mc1 benchmark page lists its submissions. But, how do we reliably reference "vast 2013's mc1 benchmark" from each of these pages? Without the server telling us, each client has to make a best guess -- and those guesses will differ. It's better if the server just tells us how to refer to "vast 2013's mc1 benchmark".
+
+```
+            <div style="clear:both; width:100%;">
+               <div id="VAST2013" name="VAST2013"
+                    style="float:left; width:50%; height:100%; padding-bottom:20px;">
+                  <b style="font-size:16px;">VAST Challenge 2013</b>
+```
 Assign ID to the benchmarks, in addition to the benchmark groups
 
 ##### Using description lists
