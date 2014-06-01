@@ -38,7 +38,7 @@ Specifying style classes makes it much easier to reliably focus scraping code. F
 
 ##### Assign IDs to each of the entities described
 
-It was nice to see that the benchmark groups already had `@id`s:
+It was nice to see that the benchmark groups already had `@id`s,  e.g. "VAST2013" in:
 
 ```
             <div style="clear:both; width:100%;">
