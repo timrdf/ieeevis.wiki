@@ -3,7 +3,7 @@
 HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php. An earlier listing is at http://www.cs.umd.edu/hcil/semvast/.
 
 Standard ways to make it easier for clients to access the data hiding behind and within your site:
-* [Content negotiation](http://www.w3.org/TR/cooluris/#conneg) allows clients to request different representations when requesting a URL instead of the "usual default" HTML. The client can request -- and hopefully the server will oblige -- a data-friendly format (JSON, RDF, CSV, etc.) directly and bypass the HTML clutter.
+* [Content negotiation](http://www.w3.org/TR/cooluris/#conneg) allows clients to request different representations of a URL request, instead of the "usual default" HTML. The client can request -- and hopefully the server will oblige -- a data-friendly format (JSON, RDF, CSV, etc.) directly and bypass the HTML clutter.
 * If the server ignores this request and returns HTML anyway, the server could use [RDFa](http://www.w3.org/TR/xhtml-rdfa-primer/) as a way to sneak the data into HTML. A client passes the HTML+RDFa through an RDFa parser to get at the data hidden in the HTML.
 * If the server doesn't want to bother changing its HTML generation, it can alternatively use the [HTML link @rel="alternate"](http://www.w3schools.com/tags/tag_link.asp) markup to point clients to a "pure data" version of the content on the page.
 
