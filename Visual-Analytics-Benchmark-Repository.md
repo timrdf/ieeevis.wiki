@@ -124,7 +124,9 @@ If the email addresses weren't involved, then splitting by the `<br>` wouldn't b
    </div>         
 
    <div class="contact">
-      <a href="mailto:plaisant@cs.umd.edu" shape="rect">Catherine Plaisant</a>,  
+      <a href="mailto:plaisant@cs.umd.edu" shape="rect">
+         <span class="name">Catherine Plaisant</span>
+      </a>,  
       <span class="affiliation">HCIL, University of Maryland</span>
    </div>         
 
