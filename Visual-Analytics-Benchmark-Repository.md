@@ -15,7 +15,7 @@ While it would be much nicer if the site followed [Linked Data principles](http:
 
 #### Some recommendations for the site
 
-##### Use meaningful @class styles
+##### Recommendation 1: Use meaningful @class styles
 
 Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php formats a "benchmark group" like the following. (They call benchmark groups "provenance", but we think that's a bit ambiguous)
 
@@ -36,7 +36,7 @@ Specifying style classes makes it much easier to reliably focus scraping code. F
 ```
 
 
-##### Assign IDs to each of the entities described
+##### Recommendation 2: Assign IDs to each of the entities described
 
 It was nice to see that the benchmark groups already had `@id`s,  e.g. "VAST2013" in:
 
@@ -51,17 +51,17 @@ Unfortunately it stopped there. No `@id`s for benchmarks themselves, nor for the
 
 Without `@id`s, it's hard to reliably reference these entities across pages. For example, the [main page](http://hcil2.cs.umd.edu/newvarepository/benchmarks.php) groups the [mc1 benchmark](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202013/challenges/MC1%20-%20Box%20Office%20VAST%20-%20Predictive%20Visual%20Analytics/) into "VAST2013", and the mc1 benchmark page lists its submissions. To get a complete picture, we need to combine these views. But, how do we, as scraping clients, reliably reference "vast 2013's mc1 benchmark" from each of these pages? Without the server telling us, each client has to make a best guess -- and those guesses will differ (we chose "[/vast2013/mc1_-_box_office_vast_-_predictive_visual_analytics](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/visual-analytics-benchmark-repository/vast2013/mc1_-_box_office_vast_-_predictive_visual_analytics)"). It's better if the server just tells us how to refer to "vast 2013's mc1 benchmark".
 
-##### Using description lists
+##### Recommendation 3: Using description lists
 
 http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
 
-##### More structure in person attributions
+##### Recommendation 4: More structure in person attributions
 
 Avoid br on people, better @class to get them.
 
-##### Structured submission forms
+##### Recommendation 5: Structured submission forms
 
 Submission forms with structured people and organizations.
 
