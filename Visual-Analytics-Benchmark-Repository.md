@@ -85,12 +85,19 @@ Title: <b>MC3 - Video Analysis</b>
             </div>
 ```
 
+A [description list](http://www.w3schools.com/tags/tag_dl.asp) would make this much easier to grab each of the attributes, with XPaths such as `//html:dt[.='Provenance']/following-sibling::html:dd[1]`:
 
-While we discuss contacts [in the next Recommendation](https://github.com/timrdf/ieeevis/wiki/Visual-Analytics-Benchmark-Repository#recommendation-4-more-structure-in-person-attributions).
+```
+<dl>
+  <dt>Provenance</dt>
+  <dd>
+      <a href="/newvarepository/benchmarks.php#VAST2009" shape="rect">VAST Challenge 2009</a>
+  </dd>
 
-http://www.w3schools.com/tags/tag_dl.asp
-
-Df and dt for attribute like description and data download
+  <dt>Title</dt>
+  <dd>MC3 - Video Analysis</dd>
+</dl>
+```
 
 ##### Recommendation 4: Structure contact information with typed spans
 
