@@ -53,6 +53,8 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 ##### Recommendation 3: Using description lists
 
+A benchmark has attributes "Provenance" (which we consider a "group"), title, description, data access URL, solution access URL, and a list of contacts. All of these are a bit unwieldy to extract from the page. 
+
 http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
