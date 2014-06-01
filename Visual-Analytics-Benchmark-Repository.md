@@ -15,7 +15,7 @@ Currently, the page is formatted like:
                   <b style="font-size:16px;">VAST Challenge 2013</b>
 ```
 
-Specifying style classes makes it much easier to focus scraping code, e.g.:
+Specifying style classes makes it much easier to focus scraping code. For example, the class `benchmark-group` would make it much easier and reliable to get the list at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php with an XPath such as `//html:div[@class='benchmark-group']`:
 
 ```
             <div style="clear:both; width:100%;">
