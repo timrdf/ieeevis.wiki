@@ -64,6 +64,28 @@ A benchmark (e.g. [VAST 2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepos
 <xsl:variable name="solution-link"     select="//html:div[.='Solution:']/following-sibling::html:div//html:a/@href"/>
 ```
 
+The XPaths above have to stab into the following structure:
+
+```
+         <div id="text_all">
+            <div id="local">Benchmark Details</div>
+            <br style="clear:both;" clear="none"/>
+            <br style="clear:both;" clear="none"/>
+
+            <div style="width:100%; display:inline-block;">
+               <div style="width:100%; font-size:18px; text-align:left; clear:both;">
+Provenance: <a href="/newvarepository/benchmarks.php#VAST2009" shape="rect">VAST
+Challenge 2009</a>
+                  <br clear="none"/>
+               </div>
+               <div style="width:100%; font-size:18px; text-align:left; clear:both;">
+Title: <b>MC3 - Video Analysis</b>
+                  <br clear="none"/>
+               </div>
+            </div>
+```
+
+
 While we discuss contacts [in the next Recommendation](https://github.com/timrdf/ieeevis/wiki/Visual-Analytics-Benchmark-Repository#recommendation-4-more-structure-in-person-attributions).
 
 http://www.w3schools.com/tags/tag_dl.asp
