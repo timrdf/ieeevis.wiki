@@ -6,7 +6,7 @@ While it would be much nicer if the site followed Linked Data principles, asking
 
 #### Use meaningful @class styles
 
-Currently, the page is formatted like:
+Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php is formatted like:
 
 ```
             <div style="clear:both; width:100%;">
@@ -15,7 +15,7 @@ Currently, the page is formatted like:
                   <b style="font-size:16px;">VAST Challenge 2013</b>
 ```
 
-Specifying style classes makes it much easier to focus scraping code. For example, the class `benchmark-group` would make it much easier and reliable to get the list at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php with an XPath such as `//html:div[@class='benchmark-group']`:
+Specifying style classes makes it much easier to focus scraping code. For example, the class `benchmark-group` would make it much easier and reliable to get the list with an XPath such as `//html:div[@class='benchmark-group']`:
 
 ```
             <div style="clear:both; width:100%;">
