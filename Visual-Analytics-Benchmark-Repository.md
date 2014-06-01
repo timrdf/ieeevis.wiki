@@ -4,7 +4,9 @@ HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/
 
 ### What we will cover
 
-While it would be much nicer if the site followed Linked Data principles, since it avoids the costs to "scrape" the site for its information. Unfortunately, asking a publisher to adopt Linked Data is always a tough sell. So, I stick to some simple tweaks to the existing system that would make the content a little more accessible for machine interpretation and subsequent re-purposing.
+Although the site provides a nice organization of the history of Infovis and VAST challenges, and looks forward to gathering more types of "benchmarks", the site does not make the information easily accessible for machine interpretation and subsequent re-purposing. As it stands, everyone interested in re-purposing the information must individually "scrape" the site so that they can process it into other views.
+
+While it would be much nicer if the site followed Linked Data principles (it avoids "scraping"), asking a publisher to adopt Linked Data is always a tough sell. So, I stick to some simple tweaks to the existing system that would make the content a little more accessible for machine interpretation and subsequent re-purposing.
 
 #### Some recommendations for the site
 
