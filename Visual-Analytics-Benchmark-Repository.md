@@ -53,7 +53,7 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 ##### Recommendation 3: Using description lists
 
-A benchmark (e.g. [VAST 2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/)) has attributes "Provenance" (which we consider a "group"), title, description, data access URL, solution access URL, and a list of contacts. All of these are a bit unwieldy to extract from the page. 
+A benchmark (e.g. [VAST 2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/)) has attributes "Provenance" (which we consider a "group"), title, description, data access URL, solution access URL, a list of contacts, and a list of "uses" i.e. submissions. All of these are a bit unwieldy to extract from the page. 
 
 ```
 <xsl:variable name="group-id"          select="substring-after(//html:a[contains(preceding-sibling::text()[1],'Provenance:')]/@href,'#')"/>
