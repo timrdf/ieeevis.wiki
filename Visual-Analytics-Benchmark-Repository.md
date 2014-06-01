@@ -26,13 +26,13 @@ Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php formats a "ben
                   <b style="font-size:16px;">VAST Challenge 2013</b>
 ```
 
-Specifying style classes makes it much easier to reliably focus scraping code. For example, the class `benchmark-group` would make it much easier and reliable to get the list with an XPath such as `//html:div[@class='benchmark-group']`:
+Specifying style classes makes it much easier to reliably focus scraping code. For example, the class `benchmark-group` would make it much easier and reliable to get the list with an XPath such as `//html:div[@class='benchmark-group']`, their identifiers with `//html:div[@class='benchmark-group']/@id`, and their titles with `//html:div[@class='benchmark-group']/html:b[@class='title']`:
 
 ```
             <div style="clear:both; width:100%;">
                <div id="VAST2013" name="VAST2013"
                     class="benchmark-group">   <!-- we replaced the @style -->
-                  <b style="font-size:16px;">VAST Challenge 2013</b>
+                  <b class="title">VAST Challenge 2013</b> <!-- we replaced style="font-size:16px;" -->
 ```
 
 
