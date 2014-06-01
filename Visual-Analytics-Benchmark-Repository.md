@@ -53,6 +53,21 @@ Without `@id`s, it's hard to reliably reference these entities across pages. For
 
 ##### Recommendation 3: Using description lists
 
+The contact information for [2009 Grand Challenge](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202009/challenges/Grand%20Challenge%202009/) is currently formatted as:
+
+```
+               <div style="width:100%; display:inline-block;">
+                  <div style="float:left; width:20%;">Contacts:</div>
+                  <div style="float:left; width:80%;">
+                     <a href="mailto:grinstein@cs.uml.edu" shape="rect">Georges Grinstein</a>,
+University of Massachusetts Lowell<br clear="none"/>
+                     <a href="mailto:plaisant@cs.umd.edu" shape="rect">Catherine Plaisant</a>, HCIL,
+University of Maryland<br clear="none"/>
+Jean Scholtz, Pacific Northwest National Laboratory<br clear="none"/>
+Mark Whiting, Pacific Northwest National Laboratory<br clear="none"/>
+                  </div>
+               </div>
+```
 http://www.w3schools.com/tags/tag_dl.asp
 
 Df and dt for attribute like description and data download
