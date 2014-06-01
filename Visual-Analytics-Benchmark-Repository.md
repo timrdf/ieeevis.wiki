@@ -6,7 +6,7 @@ While it would be much nicer if the site followed Linked Data principles, asking
 
 #### Use meaningful @class styles
 
-Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php is formatted like:
+Currently, http://hcil2.cs.umd.edu/newvarepository/benchmarks.php formats a "benchmark group" like:
 
 ```
             <div style="clear:both; width:100%;">
