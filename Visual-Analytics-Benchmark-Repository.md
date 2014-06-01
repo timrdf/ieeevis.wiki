@@ -3,6 +3,7 @@
 HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php. An earlier listing is at http://www.cs.umd.edu/hcil/semvast/.
 * [RDFa](http://www.w3.org/TR/xhtml-rdfa-primer/) is a way to sneak data into HTML. One pass through an RDFa parser and you get data.
 * [HTML link @rel="alternate"](http://www.w3schools.com/tags/tag_link.asp) avoids the need to change your HTML, since you can simply point the client to a pure-data version of the content on the page.
+* (Content negotiation](http://www.w3.org/TR/cooluris/#conneg) allows clients to avoid an HTML representation when requesting a URI, and instead request a data-friendly format (JSON, RDF, CSV, etc.) directly.
 
 ### What we will cover
 
