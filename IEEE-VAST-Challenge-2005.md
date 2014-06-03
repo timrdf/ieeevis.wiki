@@ -10,7 +10,7 @@ This page investigates how to reproduce any of the analyses performed during the
 
 #### Information model
 
-What information model did the analyses work with? Since we don't have the data, we have to sleuth around.
+What information model did the analysts work with? Since we don't have the data, we have to sleuth around.
 
 From [entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html):
 ```
