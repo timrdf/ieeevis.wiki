@@ -15,7 +15,7 @@ What information model did the analysts work with? Since we don't have the data,
 87,659 Technology companies ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * year founded ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * founded location (city, state, zip) ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
-* sales
+* sales in millions
     * in each year 1989-2003, ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * employment in each year 1989-2003, ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * primary industry (from NAICS), ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
