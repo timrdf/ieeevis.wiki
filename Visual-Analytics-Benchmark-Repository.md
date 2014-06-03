@@ -184,6 +184,9 @@ The above three can be found from http://hcil.cs.umd.edu/localphp/hcil/vast/inde
 
 2008's can be found from http://www.cs.umd.edu/hcil/VASTchallenge08/register.html
 
+403 submissions:
+* http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202007/challenges/Grand%20Challenge%202007/entries/NCSA,%20University%20of%20Illinois%20Urbana%20Champaign
+
 ### What is next
 
 * See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
