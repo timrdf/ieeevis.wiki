@@ -29,6 +29,7 @@ Region
 
 #### Alternative sources
 
+* http://www.census.gov/cgi-bin/sssd/naics/naicsrch?chart=2012 only has the identifiers and their titles.
 * http://datahub.io/dataset?q=NAICS lists 5 datasets.
 * http://catalog.data.gov/dataset?q=NAICS&sort=score+desc%2C+name+asc lists 1,725 datasets.
 
