@@ -169,7 +169,7 @@ Perhaps future submissions can be done on a web site? easychair.org might be a r
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202011/challenges/Grand%20Challenge%202011/entries/Pennsylvania%20State%20University/ 403s.
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202011/challenges/Grand%20Challenge%202011/entries/UNCC/ 403s.
 * http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202011/challenges/Grand%20Challenge%202011/entries/University%20of%20Konstanz/ 403s
-* 
+* http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202010/challenges/MC2%20-%20Characterization%20of%20Pandemic%20Spread/entries/DMWS-MTA%20SZTAKI 403s
 
 
 #### Pages with 403 data access
