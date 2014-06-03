@@ -160,6 +160,10 @@ It might be that those attributes are consistently formatted in the HTML submiss
 
 Perhaps future submissions can be done on a web site? easychair.org might be a reasonable option, and I think provides its metadata in reasonable export formats.
 
+### Bugs on the site
+
+* http://hcil2.cs.umd.edu/newvarepository/InfoVis%20Contest%202007/challenges/InfoVis%20Goes%20to%20the%20Movies/ lists all of the VAST 2007 submissions, not the InfoVis submissions (about movies).
+
 ### What is next
 
 * See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
