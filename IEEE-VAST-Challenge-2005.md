@@ -12,7 +12,7 @@ This page investigates how to reproduce any of the analyses performed during the
 
 What information model did the analysts work with? Since we don't have the data, we have to sleuth around.
 
-Technology companies ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
+87,659 Technology companies ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * year founded ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * founded location (city, state, zip) ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
 * sales in a year, ([entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html))
