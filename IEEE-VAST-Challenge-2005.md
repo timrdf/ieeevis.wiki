@@ -8,4 +8,13 @@ This page investigates how to reproduce any of the analyses performed during the
 
 ### Let's get to it
 
+#### Information model
+
+What information model did the analyses work with? Since we don't have the data, we have to sleuth around.
+
+From [entry page](http://hcil2.cs.umd.edu/newvarepository/InfoVis%20Contest%202005/challenges/Technology%20Trends%20in%20the%20United%20States/):
+```
+The data provided represents technology companies organized by year and year founded with location (city, state, zip), sales, employment, primary industry, and product types. The industry and product type classifications come from the North American Industry Classification System (NAICS).
+```
+
 ### What is next
