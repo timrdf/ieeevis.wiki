@@ -162,7 +162,7 @@ Perhaps future submissions can be done on a web site? easychair.org might be a r
 
 ### Bugs on the site
 
-* http://hcil2.cs.umd.edu/newvarepository/InfoVis%20Contest%202007/challenges/InfoVis%20Goes%20to%20the%20Movies/ lists all of the VAST 2007 submissions, not the InfoVis submissions (about movies).
+* http://hcil2.cs.umd.edu/newvarepository/InfoVis%20Contest%202007/challenges/InfoVis%20Goes%20to%20the%20Movies/ lists all of the VAST 2007 submissions (about Global Ways plots), not the InfoVis submissions (about movies).
 
 #### Pages with 403 data access
 
