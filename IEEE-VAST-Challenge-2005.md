@@ -23,4 +23,9 @@ In addition, a comma delimited data file (zipdata.csv) containing
 5-digit zip codes and lat/longs is provided.
 ```
 
+#### Alternative sources
+
+* http://datahub.io/dataset?q=NAICS lists 5 datasets.
+* http://catalog.data.gov/dataset?q=NAICS&sort=score+desc%2C+name+asc lists 1,725 datasets.
+
 ### What is next
