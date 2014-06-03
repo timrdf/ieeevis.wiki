@@ -32,4 +32,8 @@ Region
 * http://datahub.io/dataset?q=NAICS lists 5 datasets.
 * http://catalog.data.gov/dataset?q=NAICS&sort=score+desc%2C+name+asc lists 1,725 datasets.
 
+#### Discussions
+
+* https://github.com/dobtco/NAICS/issues/1
+
 ### What is next
