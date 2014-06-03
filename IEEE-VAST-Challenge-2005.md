@@ -14,9 +14,13 @@ What information model did the analyses work with? Since we don't have the data,
 
 From [entry page](http://www.cs.umd.edu/hcil/InfovisRepository/contest-2005/info.html):
 ```
-The data provided represents technology companies organized by year and year founded with location (city, state, zip), sales, employment, primary industry, and product types. The industry and product type classifications come from the North American Industry Classification System (NAICS).
+The data provided represents technology companies organized by year and 
+year founded with location (city, state, zip), sales, employment, primary industry, 
+and product types. The industry and product type classifications come from 
+the North American Industry Classification System (NAICS).
 ...
-In addition, a comma delimited data file (zipdata.csv) containing 5-digit zip codes and lat/longs is provided.
+In addition, a comma delimited data file (zipdata.csv) containing 
+5-digit zip codes and lat/longs is provided.
 ```
 
 ### What is next
