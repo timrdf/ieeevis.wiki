@@ -58,6 +58,26 @@ where {
 }
 ```
 
+[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) points to VictoriaV and Rm99 as the lead contenders.
+
+VSTI's claims of "Two of the principal editors, VictoriaV and Rm99, had a large count of reversions to each other." can be shown with the following query.
+
+```
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+prefix user: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/>
+
+select ?time ?user ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit rdfs:comment ?comment; prov:wasAssociatedWith ?user; prov:endedAtTime ?time .
+   filter(?user = user:VictoriaV || ?user = user:Rm99)
+  }
+}
+order by ?time
+```
+
 ### Most 
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) points out that "Among 387 users, most users only made one edit."
