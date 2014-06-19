@@ -20,18 +20,18 @@ order by ?user
 
 ```
 We focus on 2 kinds of sentence structures:
-the first kind is �revert sb1 to sb2�;
-the second kind is �undo sb1�. 
+the first kind is 'revert sb1 to sb2';
+the second kind is 'undo sb1'. 
 
 By the first sentence structure, we can know that the contributor is against sb1 and supports sb2.
 By the second sentence structure, we can know that the contributor is against sb1. 
 
-There are some synonyms and abbreviations for the keywords �revert� and �undo�. 
+There are some synonyms and abbreviations for the keywords 'revert' and 'undo'. 
 
-The synonyms and abbreviations of the keyword �revert� in the Wikipedia�s Paraiso page are:
-�reverted�, �rv�, �rv.�, �rv/v� and �rvv�. 
+The synonyms and abbreviations of the keyword 'revert' in the Wikipedia's Paraiso page are:
+'reverted', 'rv', 'rv.', 'rv/v' and 'rvv'. 
 
-The synonyms and abbreviations of the keyword �undo� in the Wikipedia�s Paraiso page are: �undid�.
+The synonyms and abbreviations of the keyword 'undo' in the Wikipedia's Paraiso page are: 'undid'.
 ```
 
 ```
