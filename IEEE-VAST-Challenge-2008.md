@@ -70,7 +70,6 @@ select ?user (count(distinct(?commit)) as ?c)
 where {
   graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
     ?commit prov:wasAssociatedWith ?user .
-    ?user ?p ?o 
   }
 }
 group by ?user
