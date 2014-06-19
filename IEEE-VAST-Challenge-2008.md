@@ -83,7 +83,7 @@ where {
 order by ?time
 ```
 
-### Most 
+### Edit count long tail
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) points out that "Among 387 users, most users only made one edit."
 
