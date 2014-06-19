@@ -16,7 +16,7 @@ order by ?user
 
 ### Reverts
 
-[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) looked at a 
+[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "disagree" and BLUE edges are "agree".
 
 ```
 We focus on 2 kinds of sentence structures:
