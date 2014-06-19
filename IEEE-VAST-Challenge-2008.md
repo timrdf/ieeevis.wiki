@@ -57,3 +57,22 @@ where {
   }
 }
 ```
+
+### Most 
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) points out that "Among 387 users, most users only made one edit."
+
+```
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?user (count(distinct(?commit)) as ?c)
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit prov:wasAssociatedWith ?user .
+    ?user ?p ?o 
+  }
+}
+group by ?user
+order by desc(?c)
+```
