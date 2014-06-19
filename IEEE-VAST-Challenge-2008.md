@@ -1,5 +1,7 @@
 at http://ieeevis.tw.rpi.edu/sparql
 
+### List of editors
+
 ```
 prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
 
@@ -10,4 +12,27 @@ where {
   }
 }
 order by ?user
+```
+
+### Reverts
+
+[Beijing](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) looked at a 
+
+```
+We focus on 2 kinds of sentence structures:
+the first kind is �revert sb1 to sb2�;
+the second kind is �undo sb1�. 
+
+By the first sentence structure, we can know that the contributor is against sb1 and supports sb2.
+By the second sentence structure, we can know that the contributor is against sb1. 
+
+There are some synonyms and abbreviations for the keywords �revert� and �undo�. 
+
+The synonyms and abbreviations of the keyword �revert� in the Wikipedia�s Paraiso page are:
+�reverted�, �rv�, �rv.�, �rv/v� and �rvv�. 
+
+The synonyms and abbreviations of the keyword �undo� in the Wikipedia�s Paraiso page are: �undid�.
+```
+
+```
 ```
