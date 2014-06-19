@@ -94,3 +94,20 @@ where {
 }
 order by ?time
 ```
+
+What other topics are there? They're indicated with a "?" at the beginning of the comment.
+
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?time ?user ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit rdfs:comment ?comment; prov:wasAssociatedWith ?user; prov:endedAtTime ?time
+    filter(regex(?comment,'^\\?'))
+  }
+}
+order by ?comment
+```
