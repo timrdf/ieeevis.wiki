@@ -34,6 +34,8 @@ The synonyms and abbreviations of the keyword 'revert' in the Wikipedia's Parais
 The synonyms and abbreviations of the keyword 'undo' in the Wikipedia's Paraiso page are: 'undid'.
 ```
 
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/index.files/image001.png"/>
+
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
