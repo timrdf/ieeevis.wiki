@@ -75,3 +75,22 @@ where {
 group by ?user
 order by desc(?c)
 ```
+
+### Edit topics
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) points out that edits can center around a particular topic, e.g. "?Controversy and criticism" in [his video @0:55](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/Wiki.htm)
+
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?time ?user ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit rdfs:comment ?comment; prov:wasAssociatedWith ?user; prov:endedAtTime ?time
+    filter(regex(?comment,'Controversy'))
+  }
+}
+order by desc(?time)
+```
