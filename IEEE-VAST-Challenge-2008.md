@@ -35,4 +35,21 @@ The synonyms and abbreviations of the keyword 'undo' in the Wikipedia's Paraiso 
 ```
 
 ```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select distinct ?time ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit a vocab:Commit; rdfs:comment ?comment .
+    optional { ?commit prov:endedAtTime ?time }
+    filter(regex(?comment,'revert')||
+           regex(?comment,'rv ')   ||
+           regex(?comment,'rv. ')  ||
+           regex(?comment,'rv.v')  ||
+           regex(?comment,'rvv')
+    )
+  }
+}
 ```
