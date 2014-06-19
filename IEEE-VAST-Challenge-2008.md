@@ -89,8 +89,8 @@ select ?time ?user ?comment
 where {
   graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
     ?commit rdfs:comment ?comment; prov:wasAssociatedWith ?user; prov:endedAtTime ?time
-    filter(regex(?comment,'Controversy'))
+    filter(regex(?comment,'^\\?Controversy and criticism'))
   }
 }
-order by desc(?time)
+order by ?time
 ```
