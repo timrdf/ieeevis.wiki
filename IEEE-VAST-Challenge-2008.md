@@ -1,4 +1,4 @@
-at http://ieeevis.tw.rpi.edu/sparql
+All of the queries on this page may be submitted to http://ieeevis.tw.rpi.edu/sparql.
 
 ### List of editors
 
