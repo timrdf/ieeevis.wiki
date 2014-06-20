@@ -191,6 +191,8 @@ order by ?time
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/): "The content of the article, the discussion page, and the edits are all non-violent. There are no threats, no single person or people are consistently doing vandalism, and the most heated debates have only been about references and point of view. There are clearly some factions of people, and some of them are more vocal than others, but none have said anything about violence."
 
+[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/): "We discovered one allegation that the movement had killed several health professionals, but most of the comments held little more than name-calling."
+
 ### Pro/Con Paraiso
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) "measure net claims on the X axis (net claims = net unchallenged edits (supports) – net challenged edits (refutes)) and sentiment towards the Paraiso movement (+Y = For Paraiso, -Y = Against Paraiso, Y=0 Neutral/Indifferent) on the Y axis. All editors start at point (0,0) on the GT Config Spaces graph and drift in the 3D editor sentiment space based on their editing comments."
