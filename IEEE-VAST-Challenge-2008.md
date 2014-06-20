@@ -262,4 +262,6 @@ order by ?time
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) a lot of records were (xxx,xxx bytes) with no other useful content, so I added a filter to hide them.
 
-[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/) "We decided to zoom in on these segments of the discussion and disregard the more quiet segments"
+[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/)
+* "We decided to zoom in on these segments of the discussion and disregard the more quiet segments"
+* "The majority of talk page entries were tied to minor players in the discussion and were discarded."
