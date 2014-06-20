@@ -130,7 +130,13 @@ where {
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) did not make a disagreement graph.
 
-[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)'s claims of "Two of the principal editors, [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), had a large count of reversions to each other." can be shown with the following query.
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
+* "First, we created a social graph using those edits which reverted a previous edit. This usually signified either a vandalism reversion, or a contentious discussion."
+* "This process created a number of disjoint networks which we could examine in detail. We added color coding to identify vandals (red), normal editors (blue), and contentious editors (purple). We defined a contentious editor as one who had some edits that were identified as vandalism by a member of an opposing faction, but those edits made up less than 50% of their total edits. The reversion types were identified as either a simple reversion, a Good Faith reversion (or correction), or an Undoing of a Reversion. Each of these reversion types could be included or excluded from the display."
+* "by parsing common phrases, particularly for reversions, we were able to glean a reasonable amount of information. "
+* "Two of the principal editors, [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), had a large count of reversions to each other." can be shown with the following query.
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/Discussion.jpg"/>
 
 ```
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -183,7 +189,9 @@ order by ?comment
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "After filtering the record for editing wars the term “controversy and criticism” kept reappearing along with country names and obscenities."
 
-[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) points out that edits can center around a particular topic, e.g. "?Controversy and criticism" in [his video @0:55](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/Wiki.htm)
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
+* "Certain topics, such as Controversy and Criticism, provided insight into various Paraiso activities."
+* points out that edits can center around a particular topic, e.g. "?Controversy and criticism" in [his video @0:55](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/Wiki.htm)
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -199,6 +207,10 @@ where {
 }
 order by ?time
 ```
+
+### General Topics
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
 
 #### Health care
 
@@ -414,3 +426,5 @@ order by ?comment
 * "The majority of talk page entries were tied to minor players in the discussion and were discarded."
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "for analyzing the reverting graph, we only select users who made more than 3 edits. "
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "We also added the capability to filter out the editors based upon a minimum number of edits. This allowed us to ignore those editors who contributed little to the actual discussion. It also filtered out the vandals, who typically only vandalized the wiki page once or twice. Using this feature, we could see the major contributors to the article."
