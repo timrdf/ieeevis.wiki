@@ -36,6 +36,10 @@ group by ?user
 order by desc(?c)
 ```
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Looking at the histogram of number of changes per user (Link), those most active, but not already identified as protestors nor critics, do not show any explicit signs of support or criticism of Paraiso."
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/images/users.bmp"/>
+
 ### Disagreement Graph
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "against" and BLUE edges are "support".
