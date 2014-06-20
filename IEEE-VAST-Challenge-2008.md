@@ -69,6 +69,15 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/index_files/image002.gif"/>
 
+
+[National University of Singapore](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/) generates their disagreement graph using:
+* first we find the word frequency of edits
+* Among the high frequency words we found words expressing the refutation
+* *"Using the list of refutation words and editors name we wrote perl program to find the refutation link between editors if edit contains the refutation word and name of person against whom some action is taken by editor of the current edit."
+* Doing these processing of data we filter out 1009 records to 89 unique records and out of total 387 editors we got down to focus on 90 editors.
+* we use inference rule like if A refutes B and B refutes C then A&C is possibly in same group (group of friends).
+* We can make red-black tree like graph of refutation links. Where we consider the red color nodes representing the group of people supporting Paraiso movement and green color nodes ( instead of black) representing group of people opposing Paraiso movement.
+
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) points to VictoriaV and Rm99 as the lead contenders.
 
 VSTI's claims of "Two of the principal editors, VictoriaV and Rm99, had a large count of reversions to each other." can be shown with the following query.
