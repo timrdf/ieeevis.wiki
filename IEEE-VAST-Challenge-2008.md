@@ -278,7 +278,7 @@ order by ?comment
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; Edemir; RyogaNica; Sara;"
 
-But, "education" is only mentioned in two comments, as an image name (so how can they be discussing it?):
+But, "education" is only mentioned in two comments, as an image name (so how can they be discussing it? Answer: by mentioning '[school](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+vocab%3A+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Fdataset%2FIEEE-VAST-Challenge-2008-mc2%2Fvocab%2F%3E%0D%0A%0D%0Aselect+%3Fcommit+%3Ftime+%3Fuser+%3Fcomment%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Fdataset%2FIEEE-VAST-Challenge-2008-mc2%2Fversion%2F2008-Mar-15%3E+%7B+%0D%0A++++%3Fcommit+rdfs%3Acomment+%3Fcomment%3B+prov%3AwasAssociatedWith+%3Fuser%3B+prov%3AendedAtTime+%3Ftime%0D%0A++++filter%28regex%28%3Fcomment%2C%27school%27%2C%27i%27%29%29%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fcomment&format=text%2Fhtml&timeout=0&debug=on)'):
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
