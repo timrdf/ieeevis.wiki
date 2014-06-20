@@ -270,11 +270,7 @@ where {
 order by ?comment
 ```
 
-### General Topics
-
-[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
-
-#### Education
+#### Section: Home schooling for girls
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; Edemir; RyogaNica; Sara;"
 
@@ -296,6 +292,12 @@ order by ?comment
 ```
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
+
+
+### General Topics
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
+
 
 #### Religion
 
