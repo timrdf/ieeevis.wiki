@@ -109,7 +109,7 @@ where {
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) does not make a disagreement graph.
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) 
-* "We then used the Browser view to examine the details of each post in order to identify potential factions. Although these were sometimes readily determinable based on the contents of the post, often the flame wars consisted of little more than an initial comment and multiple people posting `rv [revert] vandalism` in an attempt to restore their favored version of the text (figure 5)."
+* "We then used the Browser view to examine the details of each post in order to identify potential factions. Although these were sometimes readily determinable based on the contents of the post, often the flame wars consisted of little more than an initial comment and multiple people posting `rv [revert] vandalism` in an attempt to restore their favored version of the text (Figure 5: A revert war from the original file of edits)."
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/5-backforth.jpg"/>
 
