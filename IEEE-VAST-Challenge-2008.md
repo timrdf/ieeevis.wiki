@@ -200,8 +200,6 @@ order by ?time
 * "Notice [Savanna](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Savanna) and [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) share a strong agreement." (Fig 3 caption)
 * "VictoriaV is evaluated as being Pro Paraiso"
 
-[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) "There are other contributors whose edits were accepted, but their presence was so short, and the data available about the content of their edits so limited, that ultimately they could not be associated with any faction."
-
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/): "[VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) doesn't make changes after [Savanna](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Savanna) or [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado) or [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica), and reverts edits back to their versions. So I would put those four together."
 
 #### Opposers
@@ -220,7 +218,9 @@ order by ?time
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): *"two types of spammers-general spammers like [Sevilla](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sevilla) and drastic spammers like [Molotover](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Molotover) (refer to the wiki edits for bots vs moderators above). The former spam the page with minor edits, POV, page defacing which are rectified by the moderators. The latter are responsible for more drastic changes to the webpage  like page replacement  and are generally tackled by bots."*
 
-[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/)  "all edits by users that have IP addresses were removed later as vandalism, so I added filters to hide anything where the user was *.x or where the edit contained *.x"
+[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/)
+* "all edits by users that have IP addresses were removed later as vandalism, so I added filters to hide anything where the user was *.x or where the edit contained *.x"
+* "There are other contributors whose edits were accepted, but their presence was so short, and the data available about the content of their edits so limited, that ultimately they could not be associated with any faction."
 
 #### Drastic Spammers
 
