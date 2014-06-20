@@ -80,6 +80,8 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/images/WikiGroupVisualization.bmp"/>
 
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/)
+
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) points to VictoriaV and Rm99 as the lead contenders.
 
 VSTI's claims of "Two of the principal editors, VictoriaV and Rm99, had a large count of reversions to each other." can be shown with the following query.
@@ -107,6 +109,8 @@ order by ?time
 ### Supporters
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): VictoriaV and RyogaNica
+
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/):  VictoriaV and Savanna  ([video @0:25](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/wiki_video/c1.htm))
 
 ### Opposers
 
