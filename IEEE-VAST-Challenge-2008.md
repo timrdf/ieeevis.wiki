@@ -44,7 +44,7 @@ order by desc(?c)
 
 ### Disagreement Graph
 
-Of the 12 submissions, 6 made a disagreement graph and 5 did not (Carnegie Mellon 404s and is thus unknown).
+Of the 12 submissions, 6 made a disagreement graph and 5 did not (Carnegie Mellon 404s and is thus unknown). One of the 5 that did not make a disagreement graph appears to depend heavily on recognizing reverting edits, while the remaining 4 did not indicate any automated ability to recognize reverting edits.
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "against" and BLUE edges are "support".
 
