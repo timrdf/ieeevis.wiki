@@ -192,6 +192,14 @@ where {
 order by ?time
 ```
 
+#### Health care
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses health care issues: Edemir; RyogaNica; Sara;"
+
+#### Education
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; Edemir; RyogaNica; Sara;"
+
 ### Timelines
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/) "The time centric team noticed periodic spikes of activity, probably representing controversial edits of a certain segment or �flame wars� (figure 3)."
