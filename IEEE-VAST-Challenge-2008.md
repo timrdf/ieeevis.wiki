@@ -245,17 +245,34 @@ where {
 order by ?time
 ```
 
-### General Topics
-
-[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
-
-#### Health care
+#### Section: Home Health Care
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
 * "Who discusses health care issues: Edemir; RyogaNica; Sara;"
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
 * "We used the same tool to find keywords such as "health-care" to plot the locations and produce a list of editors."
+
+The only six times "health" is mentioned is as the name of the section:
+
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?commit ?time ?user ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit rdfs:comment ?comment; prov:wasAssociatedWith ?user; prov:endedAtTime ?time
+    filter(regex(?comment,'health','i'))
+  }
+}
+order by ?comment
+```
+
+### General Topics
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
 
 #### Education
 
