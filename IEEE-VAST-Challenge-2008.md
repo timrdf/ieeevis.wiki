@@ -80,7 +80,7 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/images/WikiGroupVisualization.bmp"/>
 
-[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) creates a disagreement graph and an agreement graph, shown below. They also create a scalar measurement for pro/con.
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) creates a disagreement graph and an agreement graph, shown below. They also create a scalar measurement for pro/con; see [below](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-pairso).
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure2.jpg" alt="oculus disagreement graph"/>
 
