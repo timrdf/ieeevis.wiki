@@ -126,7 +126,7 @@ where {
 order by ?time
 ```
 
-#### Editing Norms
+#### Wiki Community Norms and Procedures
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) "leading to freezing of the page and violations of the three revert rule. "
 
