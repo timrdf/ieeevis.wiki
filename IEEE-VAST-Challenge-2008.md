@@ -260,6 +260,10 @@ order by ?time
     * Indicates: How people conduct themselves in discussion and in making edits
     * Useful: Can be used to uncover hidden agendas and expose fake neutrality, as well as simply to indicate vandals
 
+These three dimensions led to a dendrogram:
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/media/1%20figure%206.jpg"/>
+
 #### Supporters
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) didn't identify Paraiso supporters.
