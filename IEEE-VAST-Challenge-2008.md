@@ -127,7 +127,7 @@ order by ?time
 
 ### Wiki Page Section Edits
 
-What other topics are there? They're indicated with a "?" at the beginning of the comment.
+Edit comments containing a pattern "^?<section-title> ?-?" e.g. `?Free Zone links -` indicate that a particular section was edited. What other sections were edited?
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
