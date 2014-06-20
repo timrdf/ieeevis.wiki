@@ -215,6 +215,7 @@ where {
   }
 }
 group by (year(?time) as ?year)   (month(?time) as ?month)   (day(?time) as ?day)
+order by ?year ?month ?day
 ```
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/):
