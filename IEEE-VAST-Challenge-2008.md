@@ -293,15 +293,13 @@ order by ?comment
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
 
+#### Section: Paraiso and other religions and Section: Paraiso as a state-recognized religion
+
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
 
 ### General Topics
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
-
-
-#### Religion
-
-[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
 
 ### Timelines
 
