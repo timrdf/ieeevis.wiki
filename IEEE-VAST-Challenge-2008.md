@@ -250,7 +250,7 @@ order by ?time
 * "We discovered one allegation that the movement had killed several health professionals, but most of the comments held little more than name-calling."
 * "The evidence suggesting that the Paraiso movement is tied to violence is neither very reliable nor conclusive, but there are grounds for suspicion. The first hint is founder Ferdinando Catalano's list of intellectual influences: Trotsky, Guevara, Jose Marti, and Pancho Villa. All of these individuals advocated the use of force to secure their own viewpoints, and it is hard to believe Catalano has overlooked this lesson. Moreover, several Wikipedia edits (which were quickly censored) imply criminal activities ('Belgium prosecuting') or outright violence ('GUNNED DOWN'). Finally, the Wikipedia discussion page suggests harsh treatment of dissent as well ('Getting angry over criticism of a leader...'; 'This is a group bent on... creating a theocracy in the US....'; '[Women] get... locked away if they refuse the males'...'). Since anyone can edit Wikipedia and the rest of our evidence is circumstantial, however, we can only conclude that the group may be violent."
 
-[Penn State]():
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/):
 * `# (cur) (last) 03:16, 19 September 2006 Alphanzo (Talk | contribs) m (moved Paraiso to GUNNED DOWN SIX DOCTORS AND NURSES IN COLD BLOOD)`
 * "In order to identify violent activities, we extract the words used by users in the wiki edit history. Our hypothesis is that violent activities could be recognized with some cue words. By remove stop words and applying stemming algorithm, we obtained 1279 unique words. We further applied natural language processing tools on the comments in the wiki edit history and assigned part of speech tags for the 1279 words. By inspecting those 1279 words, we manually assign a real value between -1.0 and 1.0 to selected words (the default value for every word is 0.0). A negative value indicates that a word has higher possibility to be used to describe violent activities (such as hate and attack). A positive value indicates that a word has higher possibility to be used to describe non-violent activities (such as good and agree). By selecting users and words of interest from the table view of authors and words, the graph view becomes an author-word graph which provides an intuitive way to visualize who use what words in the wiki edit history (Figure 4). By analyzing the author-word graph and the summary of wiki edit history with the steps to identify groups of people, we found the edit which may link the Paraiso movement to violent activities."
 * "Figure 4. Author-word graph for visualization of who use what words in the wiki edit history."
@@ -258,7 +258,7 @@ order by ?time
 [University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/): "This Wiki edit data does not provide any evidence of violent activities by Paraiso supporters. To reach this conclusion, we ran keyword searches in the Wiki edits, looking for hints of violent activities. Keywords:
 "violent/violence kill death beat protest attack"
 
-[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)  "those talking about ethics show that there was some suspicion about questionable acitvities and a possible crime."
 * [# (cur) (last) 03:16, 19 September 2006 Alphanzo (Talk | contribs) m (moved Paraiso to GUNNED DOWN SIX DOCTORS AND NURSES IN COLD BLOOD)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/498)
 * [# (cur) (last) 11:58, 18 November 2006 Amado (Talk | contribs) (114,196 bytes) (Deleted false statement. A person can only be declared afther it has been proven in a Justicia Juicio that he commited a high crime. Intro to C. Ethics 1998 is no longer used refer to 2006 edition only)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/207)
 * [# (cur) (last) 11:38, 18 November 2006 Amado (Talk | contribs) (114,411 bytes) (?Ethics in Paraiso - Created subsection for Criticisms of Paraiso Ethics)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/209)
@@ -363,8 +363,6 @@ e.g., [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
 * "Paraiso protestors: Absalon; Alejandrosanchez; Alejo; Honoratas; Molotover; Rosamaria
 * "Paraiso critics: DailosTamanca; Rm99"
-
-
 
 ### Spammers
 
