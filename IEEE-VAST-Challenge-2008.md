@@ -63,7 +63,7 @@ where {
 }
 ```
 
-[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) skips over how the disagreement graph is generated: *"We began our investigation by parsing the wikipedia edit logs and importing the generated disagreement graph into GraphViz and Tulip."* The disagreement graph is *"The nodes in the graph correspond to the list of wikipedia editors while the edges correspond to the number of times the two editors disagreed over a point of view in the edit logs."* It is shown here:
+[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) skips over how the disagreement graph is generated: *"We began our investigation by parsing the wikipedia edit logs and importing the generated disagreement graph into GraphViz and Tulip."* The disagreement graph is *"The nodes in the graph correspond to the list of wikipedia editors while the edges correspond to the number of times the two editors disagreed over a point of view in the edit logs."* It is shown below. They FILTERED "[only] considered editors with valid usernames rather than just IP addresses" and FILTERED "bots and moderators from the data. Bots and moderators mostly formed a cluster centered around themselves"
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/index_files/image002.gif"/>
 
