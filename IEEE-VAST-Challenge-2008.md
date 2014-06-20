@@ -122,6 +122,7 @@ where {
     * Both 'revert' and 'undo' patterns indicate that the authors edited the page disagreed the changes made by author2."
 * "The third type of revert patterns is 'revertTo'. Unlike the other two types of patterns, a 'revertTo' edit might indicate that the authors edited the page think the changes made by author2 could be better than the current versions. Sometimes, a 'revertTo' pattern may appear with a 'revert' pattern. For example, in a summary contains the pattern `reverting possible vandalism by [author2] to last good revision by [author3]`, we could obtain two triples (author, revert, author2) and (author, revertTo, author3). By extracting the patterns, we can create a reverting graph by creating nodes as authors and linking nodes with the three types of patterns extracted from wiki history."
 
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)'s claims of "Two of the principal editors, [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), had a large count of reversions to each other." can be shown with the following query.
 
@@ -201,6 +202,10 @@ order by ?time
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/index_files/image006.png"/>
 
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
+* "Figure 1 shows a scatter plot with date shown across the x-axis with time shown across the y-axis. Overlaid on the scatter plot is a line graph showing the page size."
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/index_files/image012.jpg"/>
 
 ### Violent Terms
 
