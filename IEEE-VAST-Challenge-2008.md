@@ -288,6 +288,7 @@ These three dimensions led to a dendrogram:
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Following more active users, it was noticed that some of them make edits which are often identified as "POV pushing". They have a negative opinion of Paraiso, but express it more subtly. Their changes aren't big, but reading comments following them, it is apparent they are constantly expressing their opinion."
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Reading their edits, it was noticed that they not only make the most changes, but also add a lot of content and sources, which makes it look like they're very familiar with the subject matter, especially when invoking Catalano's speeches and Manifesto's content ("F did mention his influences in plenty of times, specialy during the Miami lectures", "Home schooling for girls - details added, there is clear rationale stated in the Manifesto")."
 
 #### Supporters
 
