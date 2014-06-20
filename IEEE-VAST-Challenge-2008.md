@@ -202,7 +202,7 @@ order by ?comment
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/3-timeline.jpg"/>
 
-We can try to reproduce the "total number of edits per day" graph using the following query:
+We can try to reproduce the "total number of edits per day" graph using the following query, which isn't working on ieeevis.tw, but is on [opendap.tw](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prov%3A++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+vocab%3A+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Fdataset%2FIEEE-VAST-Challenge-2008-mc2%2Fvocab%2F%3E%0D%0A%0D%0Aselect+%3Fyear+%3Fmonth+%3Fday+%28count%28distinct+%3Fcommit%29+as+%3Ftotal%29%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Ffile%2FIEEE-VAST-Challenge-2008-mc2%2Fversion%2F2008-Mar-15%2Fconversion%2Fhcil-cs-umd-edu-IEEE-VAST-Challenge-2008-mc2-2008-Mar-15.ttl.gz%3E+%7B+%0D%0A++++%3Fcommit+prov%3AendedAtTime+%3Ftime%0D%0A++%7D%0D%0A%7D%0D%0Agroup+by+%28year%28%3Ftime%29+as+%3Fyear%29+++%28month%28%3Ftime%29+as+%3Fmonth%29+++%28day%28%3Ftime%29+as+%3Fday%29%0D%0Aorder+by+%3Fyear+%3Fmonth+%3Fday&format=text%2Fhtml&timeout=0&debug=on):
 
 ```
 prefix prov:  <http://www.w3.org/ns/prov#>
