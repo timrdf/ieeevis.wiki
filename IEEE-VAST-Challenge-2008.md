@@ -285,3 +285,5 @@ order by ?time
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/)
 * "We decided to zoom in on these segments of the discussion and disregard the more quiet segments"
 * "The majority of talk page entries were tied to minor players in the discussion and were discarded."
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "for analyzing the reverting graph, we only select users who made more than 3 edits. "
