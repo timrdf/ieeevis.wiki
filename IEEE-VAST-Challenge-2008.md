@@ -106,13 +106,16 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/images/WikiGroupVisualization.bmp"/>
 
+
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) creates a disagreement graph and an agreement graph, shown below. They also create a scalar measurement for pro/con; see [below](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-pairso).
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure2.jpg" alt="oculus disagreement graph"/>
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure3.jpg" alt="oculus agreement graph"/>
 
+
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) does not make a disagreement graph.
+
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) 
 * Palantir did not make a disagreement graph; instead they looked at alternating edits within a high-activity interval of time.
@@ -128,7 +131,8 @@ where {
     * Both 'revert' and 'undo' patterns indicate that the authors edited the page disagreed the changes made by author2."
 * "The third type of revert patterns is 'revertTo'. Unlike the other two types of patterns, a 'revertTo' edit might indicate that the authors edited the page think the changes made by author2 could be better than the current versions. Sometimes, a 'revertTo' pattern may appear with a 'revert' pattern. For example, in a summary contains the pattern `reverting possible vandalism by [author2] to last good revision by [author3]`, we could obtain two triples (author, revert, author2) and (author, revertTo, author3). By extracting the patterns, we can create a reverting graph by creating nodes as authors and linking nodes with the three types of patterns extracted from wiki history."
 
-[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
+
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) does not make a disagreement graph, but depends heavily on knowing which edits are reversions.
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) did not make a disagreement graph.
 
@@ -216,7 +220,11 @@ order by ?time
 
 #### Health care
 
-[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses health care issues: Edemir; RyogaNica; Sara;"
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
+* "Who discusses health care issues: Edemir; RyogaNica; Sara;"
+
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
+* "We used the same tool to find keywords such as "health-care" to plot the locations and produce a list of editors."
 
 #### Education
 
