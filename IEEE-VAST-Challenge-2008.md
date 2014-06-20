@@ -114,6 +114,15 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/5-backforth.jpg"/>
 
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
+* "In the first step, we created a set of rules to extract the revert patterns in the summary field. We classified the revert patterns in to three types."
+* "The first type is 'revert'. For these patterns, the authors of those edits undid others' work and returned the page to previous versions. For example, if the pattern `Reverted 1 edit by [author2]` appears, we can obtain a triple (author, revert, author2)."
+* "The second type of patterns is 'undo'. The difference between undo and revert is that by doing undo, users can revert a single edit without simultaneously undoing all constructive changes that have been made since. An example of an 'undo' pattern is `Undid revision xxxxxxxxx by [author2]`. 
+    * Both 'revert' and 'undo' patterns indicate that the authors edited the page disagreed the changes made by author2."
+* "The third type of revert patterns is 'revertTo'. Unlike the other two types of patterns, a 'revertTo' edit might indicate that the authors edited the page think the changes made by author2 could be better than the current versions. Sometimes, a 'revertTo' pattern may appear with a 'revert' pattern. For example, in a summary contains the pattern `reverting possible vandalism by [author2] to last good revision by [author3]`, we could obtain two triples (author, revert, author2) and (author, revertTo, author3). By extracting the patterns, we can create a reverting graph by creating nodes as authors and linking nodes with the three types of patterns extracted from wiki history."
+
+
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)'s claims of "Two of the principal editors, [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), had a large count of reversions to each other." can be shown with the following query.
 
 ```
