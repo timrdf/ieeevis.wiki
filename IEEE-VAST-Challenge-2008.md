@@ -329,6 +329,9 @@ e.g., [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
 * "Paraiso apologists: RyogaNica; VictoriaV; Amado; Sara; Agustin"
 
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
+* "Paraiso Supporters: Amado, Estirabot, Savanna, Socorro, VictoriaV"
+
 #### Opposers
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/): 
@@ -363,6 +366,10 @@ e.g., [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
 * "Paraiso protestors: Absalon; Alejandrosanchez; Alejo; Honoratas; Molotover; Rosamaria
 * "Paraiso critics: DailosTamanca; Rm99"
+
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
+* "Paraiso Supporters: Amado, Estirabot, Savanna, Socorro, VictoriaV"
+* "Paraiso Opponents: 66.66.125.x, Agustin, DailosTamanca, DavidMoron, Ricarda, Rm99"
 
 ### Spammers
 
