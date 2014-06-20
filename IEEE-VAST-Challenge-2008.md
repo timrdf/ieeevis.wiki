@@ -565,3 +565,7 @@ order by ?comment
 ### Edit minority
 
 [edits.rq.sparql.insight-1.graffle](https://github.com/timrdf/ieeevis/blob/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/edits.rq.sparql.insight-1.graffle) shows that a user either ALWAYS marks their edits as minor, or NEVER. No user has ever marked one of her edits as minor, and another as not minor.
+
+### Comment Categories
+
+[20 Jun 2014 edits.rq.sparql.graffle](https://github.com/timrdf/ieeevis/blob/e553a98ac837aa623505c6ebe9f27dc875f84a52/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/edits.rq.sparql.graffle) categorizes comments by Wiki page section and reversion.
