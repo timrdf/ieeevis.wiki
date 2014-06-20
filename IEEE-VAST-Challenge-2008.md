@@ -307,7 +307,7 @@ order by ?time
 #### Section: Home Health Care
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
-* "Who discusses health care issues: Edemir; RyogaNica; Sara;"
+* "Who discusses health care issues: [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir); [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica); [Sara](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sara);"
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
 * "We used the same tool to find keywords such as "health-care" to plot the locations and produce a list of editors."
@@ -331,7 +331,7 @@ order by ?comment
 
 #### Section: Home schooling for girls
 
-[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; Edemir; RyogaNica; Sara;"
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir); [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica); [Sara](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sara);"
 
 But, "education" is only mentioned in two comments, as an image name (so how can they be discussing it? Answer: by mentioning '[school](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+vocab%3A+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Fdataset%2FIEEE-VAST-Challenge-2008-mc2%2Fvocab%2F%3E%0D%0A%0D%0Aselect+%3Fcommit+%3Ftime+%3Fuser+%3Fcomment%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fhcil-cs-umd-edu%2Fdataset%2FIEEE-VAST-Challenge-2008-mc2%2Fversion%2F2008-Mar-15%3E+%7B+%0D%0A++++%3Fcommit+rdfs%3Acomment+%3Fcomment%3B+prov%3AwasAssociatedWith+%3Fuser%3B+prov%3AendedAtTime+%3Ftime%0D%0A++++filter%28regex%28%3Fcomment%2C%27school%27%2C%27i%27%29%29%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fcomment&format=text%2Fhtml&timeout=0&debug=on)' NOTE: having a topic model for the keyword search would have helped here):
 
@@ -383,7 +383,7 @@ order by ?comment
 * [# (cur) (last) 11:58, 18 November 2006 Amado (Talk | contribs) (114,196 bytes) (Deleted false statement. A person can only be declared afther it has been proven in a Justicia Juicio that he commited a high crime. Intro to C. Ethics 1998 is no longer used refer to 2006 edition only)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/207)
 * [# (cur) (last) 11:38, 18 November 2006 Amado (Talk | contribs) (114,411 bytes) (?Ethics in Paraiso - Created subsection for Criticisms of Paraiso Ethics)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/209)
 
-[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "In addition, Edemir, a generally neutral editor, referred to a confrontation between Paraiso and the Dept. of Health. Shortly afterward, Alphanzo vandalized the page with assertions about violent activity. While this was vandalism, the temporal coincidence is suspect."
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "In addition, [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir), a generally neutral editor, referred to a confrontation between Paraiso and the Dept. of Health. Shortly afterward, Alphanzo vandalized the page with assertions about violent activity. While this was vandalism, the temporal coincidence is suspect."
 
 ### Pro/Con Paraiso
 
@@ -438,7 +438,7 @@ These three dimensions led to a dendrogram:
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
 * "Supporters: [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV), [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica), [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado)"
-* "If we find two users revert/undo each other several times (the width of edges indicate number of revision occurred), we put them into different groups. On the other hand, if we see revertTo link between two users, we tag them as the same group. By doing this, we found two more users in the supporters group, RyogaNica and Amado. Based on the reverting graph, we found that RyogaNica made several revisions on Rm99's, DailosTamanca's, and Edmir's edits (they are identified as challengers).  Amado made lots of edits and VictoriaV made a revertTo revision to Amado's edit. By reading Amado's comments on the table view of wiki edit (Figure 2). We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
+* "If we find two users revert/undo each other several times (the width of edges indicate number of revision occurred), we put them into different groups. On the other hand, if we see revertTo link between two users, we tag them as the same group. By doing this, we found two more users in the supporters group, [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica) and Amado. Based on the reverting graph, we found that [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica) made several revisions on Rm99's, DailosTamanca's, and Edmir's edits (they are identified as challengers).  Amado made lots of edits and VictoriaV made a revertTo revision to Amado's edit. By reading Amado's comments on the table view of wiki edit (Figure 2). We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
 * "Paraiso supporters: [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado); [Sara](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sara); [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir); [Agustin](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Agustin); [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica); [Adriano](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Adriano); [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99); [DailosTamanca](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/DailosTamanca); [Socorro](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Socorro); [Ricarda](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Ricarda);"
@@ -446,10 +446,10 @@ These three dimensions led to a dendrogram:
 [University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/)
 * "Strong supporters with scientific attitude (support movement; want wiki page to be credible)
 e.g., [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV), [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado), 66.66.125.x"
-* "Devotees (support movement; don’t care about credibility of wiki page) e.g., RyogaNica"
+* "Devotees (support movement; don’t care about credibility of wiki page) e.g., [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica)"
 
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
-* "Paraiso apologists: RyogaNica; VictoriaV; Amado; Sara; Agustin"
+* "Paraiso apologists: [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica); VictoriaV; Amado; [Sara](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sara); [Agustin](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Agustin)"
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
 * "Paraiso Supporters: Amado, Estirabot, Savanna, Socorro, VictoriaV"
@@ -491,7 +491,7 @@ e.g., [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
 * "Paraiso Supporters: Amado, Estirabot, Savanna, Socorro, VictoriaV"
-* "Paraiso Opponents: 66.66.125.x, Agustin, DailosTamanca, DavidMoron, Ricarda, Rm99"
+* "Paraiso Opponents: 66.66.125.x, [Agustin](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Agustin), DailosTamanca, DavidMoron, Ricarda, Rm99"
 
 ### Spammers
 
