@@ -114,11 +114,11 @@ where {
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure3.jpg" alt="oculus agreement graph"/>
 
 
-[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) does not make a disagreement graph.
+[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) **does not** make a disagreement graph.
 
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) 
-* Palantir did not make a disagreement graph; instead they looked at alternating edits within a high-activity interval of time.
+* Palantir **did not** make a disagreement graph; instead they looked at alternating edits within a high-activity interval of time.
 * "We then used the Browser view to examine the details of each post in order to identify potential factions. Although these were sometimes readily determinable based on the contents of the post, often the flame wars consisted of little more than an initial comment and multiple people posting `rv [revert] vandalism` in an attempt to restore their favored version of the text (Figure 5: A revert war from the original file of edits)."
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/5-backforth.jpg"/>
@@ -132,11 +132,11 @@ where {
 * "The third type of revert patterns is 'revertTo'. Unlike the other two types of patterns, a 'revertTo' edit might indicate that the authors edited the page think the changes made by author2 could be better than the current versions. Sometimes, a 'revertTo' pattern may appear with a 'revert' pattern. For example, in a summary contains the pattern `reverting possible vandalism by [author2] to last good revision by [author3]`, we could obtain two triples (author, revert, author2) and (author, revertTo, author3). By extracting the patterns, we can create a reverting graph by creating nodes as authors and linking nodes with the three types of patterns extracted from wiki history."
 
 
-[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) does not make a disagreement graph, but depends heavily on knowing which edits are reversions.
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) **does not** make a disagreement graph, but depends heavily on knowing which edits are reversions.
 
-[University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/index.html) does not make a disagreement graph, and does not seem to have automated ability to recognize which edits are reversions. They used manually-coded colors, which may have indicated reversions but it is not reported.
+[University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/index.html) **does not** make a disagreement graph, and does not seem to have automated ability to recognize which edits are reversions. They used manually-coded colors, which may have indicated reversions but it is not reported.
 
-[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) did not make a disagreement graph.
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) **did not** make a disagreement graph.
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
 * "First, we created a social graph using those edits which reverted a previous edit. This usually signified either a vandalism reversion, or a contentious discussion."
