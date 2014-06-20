@@ -242,6 +242,20 @@ order by ?time
 * "By skimming the edits, I was able to tell whether they were objective editors who didn't make many substantive changes but made grammar corrections, contributors who did a lot of work to the content, or just short-term single-edit users who were often vandals."
 * "I originally had [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica) and [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir) as a third faction, but in looking over their relationship with each other and the other factions, changed my mind."
 
+[University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/) did a manual coding of the editors based on:
+* Political Stance
+    * FOR / AGAINST movement (“for” is +2)
+    * Indicates: How players feel about the Paraiso movement
+    * Useful: Sets up the most basic dichotomy
+* Objectivity
+    * OBJECTIVE / BIASED presentation of self (“objective” is +2)
+    * Indicates: How players handle the Wikipedia page and the importance of upholding the Wikipedia standards
+    * Useful: Shows how important the quality/reliability of the article and a general scientific attitude (e.g., promoting referencing) are to the players
+* Self-Presentation
+    * EASYGOING / BELLIGERENT in how he/she discusses/edits (“easygoing” is +2)
+    * Indicates: How people conduct themselves in discussion and in making edits
+    * Useful: Can be used to uncover hidden agendas and expose fake neutrality, as well as simply to indicate vandals
+
 #### Supporters
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) didn't identify Paraiso supporters.
