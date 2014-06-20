@@ -124,6 +124,8 @@ where {
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/)
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
+
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)'s claims of "Two of the principal editors, [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), had a large count of reversions to each other." can be shown with the following query.
 
 ```
@@ -221,6 +223,10 @@ order by ?time
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/media/1%20figure%207.jpg"/>
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)  page size change through time:
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/images/size_change.bmp"/>
+
 ### Violent Terms
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "A parser was used to do a key word search on violent terms creating a column called Potential Violence. If a key word appeared in the description field , then the associated Potential Violence Column was marked TRUE ."
@@ -298,6 +304,9 @@ These three dimensions led to a dendrogram:
 e.g., [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV), [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado), 66.66.125.x"
 * "Devotees (support movement; don’t care about credibility of wiki page) e.g., RyogaNica"
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
+* "Paraiso apologists: RyogaNica; VictoriaV; Amado; Sara; Agustin"
+
 #### Opposers
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/): 
@@ -328,6 +337,12 @@ e.g., [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-
 * "Strong opposers with scientific attitude (oppose movement; want wiki page to be credible)
 e.g., [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99), [Agustin](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Agustin)"
 * "Denouncers (oppose movement; vandalize/maliciously attack/destroy wiki page; don’t want page/discussion to stabilize or become credible): e.g., Alejo, DavidMorÛn, other people/IPs that vandalize"
+
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)
+* "Paraiso protestors: Absalon; Alejandrosanchez; Alejo; Honoratas; Molotover; Rosamaria
+* "Paraiso critics: DailosTamanca; Rm99"
+
+
 
 ### Spammers
 
