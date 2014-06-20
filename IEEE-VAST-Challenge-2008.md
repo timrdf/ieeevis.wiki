@@ -1,6 +1,6 @@
 All of the queries on this page may be submitted to http://ieeevis.tw.rpi.edu/sparql.
 
-## MC1 - Wiki Edits
+## MC1 - Wiki Editors
 
 ### List of editors
 
