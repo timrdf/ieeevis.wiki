@@ -2,7 +2,7 @@ All of the queries on this page may be submitted to http://ieeevis.tw.rpi.edu/sp
 
 ## MC1 - Wiki Editors
 
-### List of editors
+### Editors
 
 ```
 prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
@@ -14,6 +14,24 @@ where {
   }
 }
 order by ?user
+```
+
+#### Edit count long tail
+
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) points out that "Among 387 users, most users only made one edit."
+
+```
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?user (count(distinct(?commit)) as ?c)
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit prov:wasAssociatedWith ?user .
+  }
+}
+group by ?user
+order by desc(?c)
 ```
 
 ### Disagreement Graph
@@ -189,24 +207,6 @@ where {
   }
 }
 order by ?time
-```
-
-### Edit count long tail
-
-[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) points out that "Among 387 users, most users only made one edit."
-
-```
-PREFIX prov: <http://www.w3.org/ns/prov#>
-prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
-
-select ?user (count(distinct(?commit)) as ?c)
-where {
-  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
-    ?commit prov:wasAssociatedWith ?user .
-  }
-}
-group by ?user
-order by desc(?c)
 ```
 
 ### Violent Terms
