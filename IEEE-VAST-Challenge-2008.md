@@ -191,7 +191,9 @@ order by ?time
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/): "The content of the article, the discussion page, and the edits are all non-violent. There are no threats, no single person or people are consistently doing vandalism, and the most heated debates have only been about references and point of view. There are clearly some factions of people, and some of them are more vocal than others, but none have said anything about violence."
 
-[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/): "We discovered one allegation that the movement had killed several health professionals, but most of the comments held little more than name-calling."
+[Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/):
+* "We discovered one allegation that the movement had killed several health professionals, but most of the comments held little more than name-calling."
+* "The evidence suggesting that the Paraiso movement is tied to violence is neither very reliable nor conclusive, but there are grounds for suspicion. The first hint is founder Ferdinando Catalano's list of intellectual influences: Trotsky, Guevara, Jose Marti, and Pancho Villa. All of these individuals advocated the use of force to secure their own viewpoints, and it is hard to believe Catalano has overlooked this lesson. Moreover, several Wikipedia edits (which were quickly censored) imply criminal activities ('Belgium prosecuting') or outright violence ('GUNNED DOWN'). Finally, the Wikipedia discussion page suggests harsh treatment of dissent as well ('Getting angry over criticism of a leader...'; 'This is a group bent on... creating a theocracy in the US....'; '[Women] get... locked away if they refuse the males'...'). Since anyone can edit Wikipedia and the rest of our evidence is circumstantial, however, we can only conclude that the group may be violent."
 
 ### Pro/Con Paraiso
 
