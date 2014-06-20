@@ -202,6 +202,21 @@ order by ?comment
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/3-timeline.jpg"/>
 
+We can try to reproduce the "total number of edits per day" graph using the following query:
+
+```
+prefix prov:  <http://www.w3.org/ns/prov#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select ?year ?month ?day (count(distinct ?commit) as ?total)
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit prov:endedAtTime ?time
+  }
+}
+group by (year(?time) as ?year)   (month(?time) as ?month)   (day(?time) as ?day)
+```
+
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/):
 * "Time series view of the page size (the time series on the bottom) indicates the maximum, minimum, and average page size for everyday."
 * "About every two weeks, there is a mass amount of edits"
