@@ -561,3 +561,7 @@ order by ?comment
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "for analyzing the reverting graph, we only select users who made more than 3 edits. "
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "We also added the capability to filter out the editors based upon a minimum number of edits. This allowed us to ignore those editors who contributed little to the actual discussion. It also filtered out the vandals, who typically only vandalized the wiki page once or twice. Using this feature, we could see the major contributors to the article."
+
+### Edit minority
+
+[edits.rq.sparql.insight-1.graffle](https://github.com/timrdf/ieeevis/blob/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/edits.rq.sparql.insight-1.graffle) shows that a user either ALWAYS marks their edits as minor, or NEVER. No user has ever marked one of her edits as minor, and another as not minor.
