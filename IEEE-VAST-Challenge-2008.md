@@ -166,7 +166,7 @@ order by ?comment
 
 ### Controversy and criticism
 
-[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/):: "After filtering the record for editing wars the term “controversy and criticism” kept reappearing along with country names and obscenities."
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "After filtering the record for editing wars the term “controversy and criticism” kept reappearing along with country names and obscenities."
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) points out that edits can center around a particular topic, e.g. "?Controversy and criticism" in [his video @0:55](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/Wiki.htm)
 
@@ -202,3 +202,7 @@ where {
 group by ?user
 order by desc(?c)
 ```
+
+### Violent Terms
+
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "A parser was used to do a key word search on violent terms creating a column called Potential Violence. If a key word appeared in the description field , then the associated Potential Violence Column was marked TRUE ."
