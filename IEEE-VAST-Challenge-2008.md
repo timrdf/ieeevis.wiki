@@ -109,7 +109,14 @@ where {
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/images/WikiGroupVisualization.bmp"/>
 
 
-[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) creates a disagreement graph and an agreement graph, shown below. They also create a scalar measurement for pro/con; see [below](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-pairso).
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/)
+* "The second pattern was of subsequent offsetting changes in file size and are indicative of editing wars. These two patterns in the file showed differences of opinion; an editor either supported another editor’s claims or refuted them. The relationships between editors were recorded in a spreadsheet in two columns (Refutes, Supports) based on two scenarios:
+    * If A opposes G, then A refutes G
+    * If P restores E’s prior version, then P supports E."
+* "In order to view factions between editors who supported and refuted each other"
+* creates a disagreement graph and an agreement graph, shown below.
+* "Although these two diagrams are useful for focusing on disagreement between individuals, another diagram outlines members and their factions."
+* They also create a scalar measurement for pro/con; see [below](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-pairso).
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure2.jpg" alt="oculus disagreement graph"/>
 
