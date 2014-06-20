@@ -218,6 +218,8 @@ group by (year(?time) as ?year)   (month(?time) as ?month)   (day(?time) as ?day
 order by ?year ?month ?day
 ```
 
+Palantir's and Penn States timelines autocorrelate well. Our reproduction does not seem to match Palantir's values exactly. Penn States' is too fuzzy to compare specific values.
+
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/):
 * "Time series view of the page size (the time series on the bottom) indicates the maximum, minimum, and average page size for everyday."
 * "About every two weeks, there is a mass amount of edits"
