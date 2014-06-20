@@ -135,9 +135,15 @@ order by ?time
 
 ### Spammers
 
+#### General Spammers
+
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): *"two types of spammers-general spammers like [Sevilla](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sevilla) and drastic spammers like [Molotover](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Molotover) (refer to the wiki edits for bots vs moderators above). The former spam the page with minor edits, POV, page defacing which are rectified by the moderators. The latter are responsible for more drastic changes to the webpage  like page replacement  and are generally tackled by bots."*
 
-### Bots and Moderators
+#### Drastic Spammers
+
+[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): *"two types of spammers-general spammers like [Sevilla](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Sevilla) and drastic spammers like [Molotover](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Molotover) (refer to the wiki edits for bots vs moderators above). The former spam the page with minor edits, POV, page defacing which are rectified by the moderators. The latter are responsible for more drastic changes to the webpage  like page replacement  and are generally tackled by bots."*
+
+### Moderators and Bots
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) FILTERED "[only] considered editors with valid usernames rather than just IP addresses" and FILTERED "bots and moderators from the data. Bots and moderators mostly formed a cluster centered around themselves". They classify [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir) as a moderator and [BakBOT](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/BakBOT) as a bot that was against more drastic spammers (like page replacement).
 
