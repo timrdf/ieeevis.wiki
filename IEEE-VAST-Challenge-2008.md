@@ -168,6 +168,8 @@ order by ?comment
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/)
 
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "In addition, based on the conversation in the Civility section of the discussion page, we suspect that Rm99 sometimes entered the wiki page with IP address 81.96.243.x."
+
 #### Section: Controversy and criticism
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "After filtering the record for editing wars the term “controversy and criticism” kept reappearing along with country names and obscenities."
@@ -236,6 +238,7 @@ order by ?time
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/)
 * "Supporters: [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV), [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica), [Amado](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Amado)"
+* "If we find two users revert/undo each other several times (the width of edges indicate number of revision occurred), we put them into different groups. On the other hand, if we see revertTo link between two users, we tag them as the same group. By doing this, we found two more users in the supporters group, RyogaNica and Amado. Based on the reverting graph, we found that RyogaNica made several revisions on Rm99's, DailosTamanca's, and Edmir's edits (they are identified as challengers).  Amado made lots of edits and VictoriaV made a revertTo revision to Amado's edit. By reading Amado's comments on the table view of wiki edit (Figure 2). We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
 
 #### Opposers
 
