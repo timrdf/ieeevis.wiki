@@ -127,6 +127,10 @@ where {
 order by ?time
 ```
 
+#### Editing Norms
+
+[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) "leading to freezing of the page and violations of the three revert rule. "
+
 ### Wiki Page Section Edits
 
 Edit comments containing a pattern "^\?SECTION-TITLE ?-?" e.g. `?Free Zone links -` indicate that a particular section was edited. What other sections were edited? Comments beginning with e.g. `?Replaced page with 'CULT!'` seem to be an exception to this "edited section" rule.
