@@ -63,6 +63,8 @@ where {
 }
 ```
 
+[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) skips over how the disagreement graph is generated: *We began our investigation by parsing the wikipedia edit logs and importing the generated disagreement graph into GraphViz and Tulip.*
+
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) points to VictoriaV and Rm99 as the lead contenders.
 
 VSTI's claims of "Two of the principal editors, VictoriaV and Rm99, had a large count of reversions to each other." can be shown with the following query.
