@@ -166,11 +166,11 @@ where {
 order by ?comment
 ```
 
-#### Civility Section
+#### Section: Civility
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/)
 
-### Controversy and criticism
+#### Section: Controversy and criticism
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "After filtering the record for editing wars the term “controversy and criticism” kept reappearing along with country names and obscenities."
 
