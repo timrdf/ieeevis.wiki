@@ -14,9 +14,9 @@ where {
 order by ?user
 ```
 
-### Reverts
+### vandalism and repair pattern
 
-[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "disagree" and BLUE edges are "agree".
+[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "against" and BLUE edges are "support".
 
 ```
 We focus on 2 kinds of sentence structures:
@@ -39,7 +39,7 @@ The synonyms and abbreviations of the keyword 'undo'
     'undid'.
 ```
 
-They offer the following pro/con network among editors:
+[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) offers the following pro/con network among editors:
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/index.files/image001.png"/>
 
