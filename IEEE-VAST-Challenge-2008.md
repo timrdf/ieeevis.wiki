@@ -206,7 +206,9 @@ order by ?time
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/3-timeline.jpg"/>
 
-[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Time series view of the page size (the time series on the bottom) indicates the maximum, minimum, and average page size for everyday."
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/):
+* "Time series view of the page size (the time series on the bottom) indicates the maximum, minimum, and average page size for everyday."
+* "About every two weeks, there is a mass amount of edits"
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/index_files/image006.png"/>
 
