@@ -181,7 +181,9 @@ order by ?time
 
 [Oculus Fig 5a](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure5a.jpg) shows how an edit by [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) ~22:56:48 challenges [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99)'s edit, pushing her positively in x and y, and his negatively in x and y. Let's look at that edit to see how they figured that out.
 
-[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/)  "By skimming the edits, I was able to tell whether they were objective editors who didn't make many substantive changes but made grammar corrections, contributors who did a lot of work to the content, or just short-term single-edit users who were often vandals."
+[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) 
+* "By skimming the edits, I was able to tell whether they were objective editors who didn't make many substantive changes but made grammar corrections, contributors who did a lot of work to the content, or just short-term single-edit users who were often vandals."
+* "I originally had [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica) and [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir) as a third faction, but in looking over their relationship with each other and the other factions, changed my mind."
 
 #### Supporters
 
