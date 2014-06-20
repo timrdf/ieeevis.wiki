@@ -134,6 +134,8 @@ where {
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) does not make a disagreement graph, but depends heavily on knowing which edits are reversions.
 
+[University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/index.html) does not make a disagreement graph, and does not seem to have automated ability to recognize which edits are reversions. They used manually-coded colors, which may have indicated reversions but it is not reported.
+
 [University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) did not make a disagreement graph.
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/)
