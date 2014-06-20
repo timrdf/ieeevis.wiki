@@ -148,6 +148,8 @@ order by ?time
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) "leading to freezing of the page and violations of the three revert rule. "
 
+
+
 ### Wiki Page Section Edits
 
 Edit comments containing a pattern "^\?SECTION-TITLE ?-?" e.g. `?Free Zone links -` indicate that a particular section was edited. What other sections were edited? Comments beginning with e.g. `?Replaced page with 'CULT!'` seem to be an exception to this "edited section" rule.
@@ -202,6 +204,12 @@ order by ?time
 
 [Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/): "Who discusses education issues: 71.68.15.x; Alonso; Cortez; Edemir; RyogaNica; Sara;"
 
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
+
+#### Religion
+
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Heavily edited topics are mostly regarding home-schooling for girls, and recognizing Paraiso as a religion."
+
 ### Timelines
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/) "The time centric team noticed periodic spikes of activity, probably representing controversial edits of a certain segment or �flame wars� (figure 3)."
@@ -223,9 +231,10 @@ order by ?time
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/media/1%20figure%207.jpg"/>
 
-[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/)  page size change through time:
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "page size change through time. We could see there were periods of drastic reduction in page size, followed by return to the state before the change."
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/images/size_change.bmp"/>
+
 
 ### Violent Terms
 
@@ -272,6 +281,9 @@ order by ?time
 These three dimensions led to a dendrogram:
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/media/1%20figure%206.jpg"/>
+
+[University of Zagreb](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) "Following more active users, it was noticed that some of them make edits which are often identified as "POV pushing". They have a negative opinion of Paraiso, but express it more subtly. Their changes aren't big, but reading comments following them, it is apparent they are constantly expressing their opinion."
+
 
 #### Supporters
 
