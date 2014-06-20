@@ -80,7 +80,12 @@ where {
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/National%20University%20of%20Singapore%20-%20VASu/images/WikiGroupVisualization.bmp"/>
 
-[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) "measure net claims on the X axis (net claims = net unchallenged edits (supports) – net challenged edits (refutes)) and sentiment towards the Paraiso movement (+Y = For Paraiso, -Y = Against Paraiso, Y=0 Neutral/Indifferent) on the Y axis. All editors start at point (0,0) on the GT Config Spaces graph and drift in the 3D editor sentiment space based on their editing comments."
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) creates a disagreement graph and an agreement graph, shown below. They also create a scalar measurement for pro/con.
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure2.jpg" alt="oculus disagreement graph"/>
+
+<img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure3.jpg" alt="oculus agreement graph"/>
+
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies) points to [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99) as the lead contenders.
 
@@ -103,6 +108,8 @@ order by ?time
 ```
 
 ### Pro/Con Pairso
+
+[Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) "measure net claims on the X axis (net claims = net unchallenged edits (supports) – net challenged edits (refutes)) and sentiment towards the Paraiso movement (+Y = For Paraiso, -Y = Against Paraiso, Y=0 Neutral/Indifferent) on the Y axis. All editors start at point (0,0) on the GT Config Spaces graph and drift in the 3D editor sentiment space based on their editing comments."
 
 [Oculus Fig 5a](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/large_images/Figure5a.jpg) shows how an edit by [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) ~22:56:48 challenges [Rm99](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Rm99)'s edit, pushing her positively in x and y, and his negatively in x and y. Let's look at that edit to see how they figured that out.
 
