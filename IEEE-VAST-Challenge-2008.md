@@ -1,5 +1,28 @@
 All of the queries on this page may be submitted to http://ieeevis.tw.rpi.edu/sparql. The RDF in that SPARQL endpoint was converted from [this csv](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/manual/paraiso-edits.csv) using [these eparams](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/version/paraiso-edits.csv.e1.params.ttl). The CSV, in turn, was transformed from [this text file](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/manual/paraiso-edits.txt) using [this awk script](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/src/paraiso-edits.awk). See [prepare.sh](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/prepare.sh).
 
+The following query provides the equivalent to the [CSV](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/manual/paraiso-edits.csv):
+
+```
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix prov:  <http://www.w3.org/ns/prov#>
+prefix nfo:   <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
+prefix vocab: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/>
+
+select distinct ?commit ?time ?user ?minor ?size ?comment
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> { 
+    ?commit a vocab:Commit .
+    optional { ?commit rdfs:comment           ?comment }
+    optional { ?commit prov:endedAtTime       ?time    }
+    optional { ?commit prov:wasAssociatedWith ?user    }
+    optional { ?commit a ?minor. filter(?minor = vocab:Minor) }
+    optional { ?commit prov:generated [ nfo:byteSize ?size ] }
+  }
+}
+order by ?time
+```
+
+
 ## MC1 - Wiki Editors
 
 ### Editors
