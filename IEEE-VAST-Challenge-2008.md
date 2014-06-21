@@ -603,7 +603,7 @@ Mock up:
     rdfs:comment "Reverted to revision xxxxxxxxx by Honoria; vandalism.";
 .
 
-# Reverts that don't mention being against of for an editor
+# Reverts that don't mention being against nor for an editor
 <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/423>
     rdfs:comment "revert vandalism";
 .
