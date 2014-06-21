@@ -620,3 +620,5 @@ Mock up:
     social:supports TODO;
 .
 ```
+
+social:against and social:supports are subproperties of prov:used.
