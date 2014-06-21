@@ -599,8 +599,9 @@ Mock up:
 .
 
 # Reverts for another editor (but not against one)
-<http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/337>
-    rdfs:comment "revert myself back to Amado's version";
+<http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/54>
+    rdfs:comment "Reverted to revision xxxxxxxxx by Honoria; vandalism.
+endedAtTime : 2006-12-14T15:42:00Z";
 .
 
 # Reverts that don't mention being against of for an editor
