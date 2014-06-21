@@ -604,20 +604,20 @@ Mock up:
 # Reverts against an editor (but not for another)
 <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/712>
     rdfs:comment "Reverting vandalism by Special:Contributions/162.129.251.x.";
-    social:against TODO;
+    social:against user:162_129_251_x;
 .
 
 # Reverts for another editor (but not against one)
 <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/54>
     rdfs:comment "Reverted to revision xxxxxxxxx by Honoria; vandalism.";
-    social:supports TODO;
+    social:supports user:Honoria;
 .
 
 # Reverts both against an editor AND for another
 <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/640>
     rdfs:comment "Reverted 1 edit by 82.152.249.x identified as vandalism to last revision by Genoveva.";
-    social:against TODO;
-    social:supports TODO;
+    social:against  user:82_152_249_x;
+    social:supports user:Genoveva;
 .
 ```
 
