@@ -570,7 +570,7 @@ order by ?comment
 
 [20 Jun 2014 edits.rq.sparql.graffle](https://github.com/timrdf/ieeevis/blob/e553a98ac837aa623505c6ebe9f27dc875f84a52/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/edits.rq.sparql.graffle) categorizes comments by Wiki page section and reversion.
 
-[reverts.graffle.ttl.tdb.ttl](https://github.com/timrdf/ieeevis/blob/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/reverts.graffle.ttl.tdb.ttl) types them to `revert:Revert`.
+[reverts.graffle.ttl.tdb.ttl](https://github.com/timrdf/ieeevis/blob/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20/manual/reverts.graffle.ttl.tdb.ttl) types them to [revert:Rever](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts/vocab/Revert)`.
 
 The following query will list the manually-classified reverts:
 
