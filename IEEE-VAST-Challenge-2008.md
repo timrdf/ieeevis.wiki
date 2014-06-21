@@ -585,7 +585,7 @@ where {
 }
 ```
 
-Mock up:
+Mock up of how we'll model each of the 4 kinds of reversions, which against and/or support a user.
 
 ```
 @prefix user: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/>.
