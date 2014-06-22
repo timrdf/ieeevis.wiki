@@ -625,4 +625,41 @@ social:against and social:supports are subproperties of prov:used.
 
 [IEEE-VAST-Challenge-2008-mc2-reverts-social](https://github.com/timrdf/ieeevis/tree/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts-social) implements the social:against/social:supports mockup above.
 
-Next, [IEEE-VAST-Challenge-2008-mc2-reverts-social-tally](https://github.com/timrdf/ieeevis/tree/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts-social-tally) performs the [Content Preserving Group By](https://github.com/timrdf/vsr/wiki/Content-Preserving-Group-By).
+Next, [IEEE-VAST-Challenge-2008-mc2-reverts-social-tally](https://github.com/timrdf/ieeevis/tree/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts-social-tally) performs the [Content Preserving Group By](https://github.com/timrdf/vsr/wiki/Content-Preserving-Group-By). Here are its results with a lot of extraneous self-documentation to show how it ties back to the previous datasets:
+
+```
+prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+prefix prov:    <http://www.w3.org/ns/prov#>
+PREFIX sio:     <http://semanticscience.org/resource/>
+prefix user:    <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/>
+prefix reverts: <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts/vocab/>
+prefix social:  <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts-social/vocab/>
+prefix tally:   <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts-social-tally/vocab/>
+
+select distinct ?reverter ?qType ?entity ?count
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15> {
+     ?revert prov:wasAssociatedWith ?reverter;
+             rdfs:comment ?comment .
+  }
+  graph <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts/version/2014-Jun-20> { 
+    ?revert a reverts:Revert
+  }
+  graph <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts-social/version/2014-Jun-21> {
+    { ?revert social:supports ?supports }
+    union 
+    { ?revert social:against  ?against  }
+  }
+  graph <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc2-reverts-social-tally/version/2014-Jun-22> {
+    {?reverter tally:qualifiedAgainst  ?q }
+    union
+    {?reverter tally:qualifiedSupports ?q }
+    ?q a ?qType;
+       sio:count ?count;
+       prov:entity ?entity .
+    filter(?qType = tally:Against || ?qType = tally:Supports)
+  }
+}
+group by ?reverter ?supports ?against
+order by desc(?revert)
+```
