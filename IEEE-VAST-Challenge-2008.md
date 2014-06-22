@@ -622,3 +622,7 @@ Mock up of how we'll model each of the 4 kinds of reversions, which against and/
 ```
 
 social:against and social:supports are subproperties of prov:used.
+
+[IEEE-VAST-Challenge-2008-mc2-reverts-social](https://github.com/timrdf/ieeevis/tree/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts-social) implements the social:against/social:supports mockup above.
+
+Next, [IEEE-VAST-Challenge-2008-mc2-reverts-social-tally](https://github.com/timrdf/ieeevis/tree/master/data/source/ieeevis-tw-rpi-edu/IEEE-VAST-Challenge-2008-mc2-reverts-social-tally) performs the [Content Preserving Group By](https://github.com/timrdf/vsr/wiki/Content-Preserving-Group-By).
