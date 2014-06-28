@@ -35,3 +35,20 @@ where {
 group by ?tool ?type
 order by desc(?count)
 ```
+
+Number of tools that each submission used ([results](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prov%3A++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+usage%3A+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fieeevis-tw-rpi-edu%2Fdataset%2Fhcil-va-benchmark-tool-usage%2Fvocab%2F%3E%0D%0A%0D%0Aselect+%3Fsubmission+%28count%28%3Ftool%29+as+%3Fcount%29%0D%0Awhere+%7B%0D%0A++graph+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fieeevis-tw-rpi-edu%2Fdataset%2Fhcil-va-benchmark-tool-usage%2Fversion%2F2014-Jun-27%3E+%7B+%0D%0A++++%3Fsubmission+prov%3AwasDerivedFrom+%3Ftool+.%0D%0A++++%3Ftool+a+usage%3ATool+.%0D%0A++%7D%0D%0A%7D%0D%0Agroup+by+%3Fsubmission%0D%0Aorder+by+desc%28%3Fcount%29&format=text%2Fhtml&timeout=0&debug=on)):
+
+```
+prefix prov:  <http://www.w3.org/ns/prov#>
+prefix usage: <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/hcil-va-benchmark-tool-usage/vocab/>
+
+select ?submission (count(?tool) as ?count)
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/hcil-va-benchmark-tool-usage/version/2014-Jun-27> { 
+    ?submission prov:wasDerivedFrom ?tool .
+    ?tool a usage:Tool .
+  }
+}
+group by ?submission
+order by desc(?count)
+```
