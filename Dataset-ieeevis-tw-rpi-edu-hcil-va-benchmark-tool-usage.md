@@ -52,3 +52,28 @@ where {
 group by ?submission
 order by desc(?count)
 ```
+
+For only the MC1 and pre-MC submissions:
+
+```
+prefix prov:  <http://www.w3.org/ns/prov#>
+prefix usage: <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/hcil-va-benchmark-tool-usage/vocab/>
+
+select ?submission (count(?tool) as ?count)
+where {
+  graph <http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/hcil-va-benchmark-tool-usage/version/2014-Jun-27> { 
+    ?submission a ?type;
+       prov:wasDerivedFrom ?tool .
+    filter(# InfoVisSubmission
+           # Grand_ChallengeSubmission
+           ?type = usage:MiniChallenge1Submission || 
+           ?type = usage:MiniChallenge2Submission ||
+           ?type = usage:MiniChallenge3Submission || 
+           ?type = usage:MiniChallenge4Submission ||
+           ?type = usage:VASTSubmission)
+    ?tool a usage:Tool .
+  }
+}
+group by ?submission
+order by desc(?count)
+```
