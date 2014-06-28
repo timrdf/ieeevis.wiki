@@ -15,3 +15,5 @@ WHERE {
 }
 order by ?submission ?error
 ```
+
+[434](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+prov%3A++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0Aprefix+usage%3A+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fieeevis-tw-rpi-edu%2Fdataset%2Fhcil-va-benchmark-tool-usage%2Fvocab%2F%3E%0D%0A%0D%0Aselect+count%28distinct+%3Ftool%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsource%2Fieeevis-tw-rpi-edu%2Fdataset%2Fhcil-va-benchmark-tool-usage%2Fversion%2F2014-Jun-27%3E+%7B+%0D%0A++++%3Fsubmission+prov%3AwasDerivedFrom+%3Ftool+.%0D%0A++++%3Ftool+a+usage%3ATool+.%0D%0A++%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) tools used.
