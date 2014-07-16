@@ -198,3 +198,4 @@ The above three can be found from http://hcil.cs.umd.edu/localphp/hcil/vast/inde
 ### What is next
 
 * See the BELIV workshop CFP: http://beliv.cs.univie.ac.at/call.php
+* We analyzed the Wiki Editor analysis from [[IEEE VAST Challenge 2008]].
