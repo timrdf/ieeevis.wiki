@@ -1,6 +1,6 @@
 ### What is first
 
-This challenge is part of the [[Visual Analytics Benchmark Repository]]
+This challenge is part of the [[Visual Analytics Benchmark Repository]].
 
 ### Let's get to it
 
