@@ -1,7 +1,7 @@
 ### What is first
 
 * HCIL maintains a list of Visual Analytics benchmarks at http://hcil2.cs.umd.edu/newvarepository/benchmarks.php ([situated](https://github.com/timrdf/ieeevis/tree/master/data/source/hcil-cs-umd-edu/visual-analytics-benchmark-repository)).
-* An earlier listing is at http://www.cs.umd.edu/hcil/semvast/ ([situated](https://github.com/timrdf/ieeevis/tree/master/data/source/hcil-cs-umd-edu/semvast).
+* An earlier listing is at http://www.cs.umd.edu/hcil/semvast/ ([situated](https://github.com/timrdf/ieeevis/tree/master/data/source/hcil-cs-umd-edu/semvast)).
 
 ### What we will cover
 
