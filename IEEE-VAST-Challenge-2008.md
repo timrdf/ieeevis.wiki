@@ -247,6 +247,8 @@ order by ?comment
 
 ### Timelines
 
+[CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) does not seem to do a timeline.
+
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/) *"The time centric team noticed periodic spikes of activity, probably representing controversial edits of a certain segment or 'lame wars' (figure 3)."* It's not clear how the magnitudes in the following timeline are determined. Is it total number of edits per day (since `cursor` is on `Fri22`)?
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/Final%20Pics/3-timeline.jpg"/>
