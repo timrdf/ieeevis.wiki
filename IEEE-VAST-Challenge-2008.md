@@ -47,6 +47,14 @@ order by ?user
 
 #### Edit count long tail
 
+[CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) 
+    * "The second graph, Figure 2, shows the number of edits each editor made. The 
+graph shows a few very active editors (large circles) and many editors which only made one or 
+two edits (tiny dots). Additionally we can see from the colors that the majority of edits made by 
+the active editors were good edits since these editors appear as green. Conversely infrequent 
+editors are much more likely to have their edits removed; many of the small dots are colored 
+bright orange indicating that 100% of their edits were removed. "
+
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) **did not** discuss the frequency distribution of editors' edits.
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) **did not** discuss the frequency distribution of editors' edits.
@@ -79,7 +87,19 @@ order by desc(?c)
 
 ### Disagreement Graph
 
-Of the 12 submissions, 6 made a disagreement graph and 5 did not (Carnegie Mellon 404s and is thus unknown). One of the 5 that did not make a disagreement graph appears to depend heavily on recognizing reverting edits, while the remaining 4 did not indicate any automated ability to recognize reverting edits.
+Of the 12 submissions, 7 made a disagreement graph and 5 did not. One of the 5 that did not make a disagreement graph appears to depend heavily on recognizing reverting edits, while the remaining 4 did not indicate any automated ability to recognize reverting edits.
+
+[CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) "We used hand coded heristics to identify edits that reverted a previous edit and visualized this data to find the social networks amungst the wiki editors."
+    * "we chose to begin our exploration by looking at the relations between editors based on their 
+removal of each other’s posts. We wrote several interpreters which used several heuristics to 
+determine which editor had removed the post of what other editor producing a list of pairs of 
+editors and removed editors. We also did an analysis of word frequency and identified common 
+words used to indicate post reverts due to spelling, grammar and typos. "
+    * " The first is graph of all the removers and 
+removed editor pairs can be seen in Figure 1. The graph shows a set of highly connected editors 
+in the center which are interconnected and responsible for removing quite a few other people's 
+posts. It also shows a large number of editors around the border which are connected in groups 
+of two or three. "
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) created a social network graph where RED edges are "against" and BLUE edges are "support".
 
