@@ -38,8 +38,7 @@ order by ?time
 * [Section edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#page-section-edits)
 * [Violent terms](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#violent-terms)
 * [Pro/Con Paraiso measures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-paraiso-measures)
-* [Paraiso Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters)
-* [Paraiso Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers)
+* Paraiso [Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters) / [Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers)
 * [Spammers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#spammers)
 * [Moderators and bots](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#moderators-and-bots)
 
