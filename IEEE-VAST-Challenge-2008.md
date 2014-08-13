@@ -485,7 +485,11 @@ These three dimensions led to a dendrogram:
 
 #### Supporters
 
-[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) didn't identify Paraiso supporters.
+[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) didn't identify Paraiso supporters in their top-level table, but...
+* "we can find VictoriaV strongly support the Paraiso movement by reading the discussing page and wiki edits page."
+* "We can find that the most controversial contributor may be VictoriaV, as there are a lot strong against edges link to him. His main opponents are Edemir, Rm99, Agustin, DailosTamanca, Sara et al."
+* "We can also get that BakBOT, Edemir, Seina are friends.'
+* "DailosTamanca, Genoveva and Mercenario97 are friends, while 82.152.249.x is an opponent to all of them."
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): 
 * "Ardent Supporters for Paraiso movement: [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica)"
