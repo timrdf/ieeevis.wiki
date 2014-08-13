@@ -36,6 +36,7 @@ Visualization types:
 * [Disagreement Graph](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#disagreement-graph)
 * [Timelines](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#timelines)
 * [Excluded data](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#exclusions)
+* [Novel investigations](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#participants-novel-analyses)
 
 Edit comment topics:
 * [Community Norms and Procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
