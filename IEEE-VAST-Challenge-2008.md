@@ -444,7 +444,7 @@ order by ?comment
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "In addition, [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir), a generally neutral editor, referred to a confrontation between Paraiso and the Dept. of Health. Shortly afterward, [Alphanzo](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Alphanzo) vandalized the page with assertions about violent activity. While this was vandalism, the temporal coincidence is suspect."
 
-### Pro/Con Paraiso
+### Pro/Con Paraiso Measures
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/) "measure net claims on the X axis (net claims = net unchallenged edits (supports) – net challenged edits (refutes)) and sentiment towards the Paraiso movement (+Y = For Paraiso, -Y = Against Paraiso, Y=0 Neutral/Indifferent) on the Y axis. All editors start at point (0,0) on the GT Config Spaces graph and drift in the 3D editor sentiment space based on their editing comments."
 
