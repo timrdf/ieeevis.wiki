@@ -497,6 +497,7 @@ These three dimensions led to a dendrogram:
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/): 
 * "Ardent Supporters for Paraiso movement: [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [RyogaNica](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/RyogaNica)"
+* "We determined that VictoriaV and RyogaNica are supporters of the movement who post frequently"
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/):
 * [VictoriaV](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/VictoriaV) and [Savanna](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Savanna)  ([video @0:25](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/wiki_video/c1.htm))
@@ -603,6 +604,7 @@ order by ?comment
 ### Moderators and Bots
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) FILTERED "[only] considered editors with valid usernames rather than just IP addresses" and FILTERED "bots and moderators from the data. Bots and moderators mostly formed a cluster centered around themselves". They classify [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir) as a moderator and [BakBOT](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/BakBOT) as a bot that was against more drastic spammers (like page replacement).
+* "Typical edits from [Edemir](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/Edemir) (a moderator) were like..."
 
 ### Exclusions
 
