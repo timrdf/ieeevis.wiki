@@ -335,6 +335,11 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 * "their views ... are viewed as unreasonable by the wikipedia community"
 * "although they speak against Paraiso their criticism seems to be accepted"
 
+[PNNL](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/)
+* "all edits by users that have IP addresses were removed later as vandalism"
+* "there are other contributors whose edits were accepted"
+* "VictoriaV doesn't make changes after Savanna or Amado or RyogaNica, and reverts edits back to their versions".
+
 #### Classifying bots, moderators, and spammers
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) provides a toplogical pattern to find bots and moderators, and distinguish between spammers-general and drastic spammers.
@@ -345,6 +350,19 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 * used an ill-defined pro/con metric and displaced users into 2 dimensions over time. They provide an almost-concrete example.
 * claims "Users who delete the record seem to only do so once and are corrected by BackBot only once'
 
+#### Users hiding behind IPs / fake bots
+
+[NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) "We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
+
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) speculate that a BakBOT edit is fake b/c it is missing a reference number.
+
+#### Sentiment rating of all words
+
+[NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) assign a -1 to 1 rating for all words used.
+
+#### Temporal patterns
+
+[NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) claim a 2 week pattern for flood of edits, though it doesn't seem obvious in the view they show.
 
 ### Page Section Edits
 
