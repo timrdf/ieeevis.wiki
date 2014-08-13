@@ -328,6 +328,8 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) looked at ratio of support and opposition reverts.
 
+[VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) breaks networks down by the wiki page sections that editors were involved with.
+
 #### Acceptance of edits
 
 [CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) looked at the percentage of posts which were removed by another user.
