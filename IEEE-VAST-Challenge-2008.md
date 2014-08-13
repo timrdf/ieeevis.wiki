@@ -33,8 +33,8 @@ order by ?time
 
 * [Edit counts](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#edit-count-long-tail)
 * [Disagreement Graph](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#disagreement-graph)
-* [community-norms-and-procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
-* [timelines](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#timelines)
+* [Community Norms and Procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
+* [Timelines](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#timelines)
 * [Section edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#page-section-edits)
 * [Violent terms](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#violent-terms)
 * Paraiso [Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters) / [Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers) ([Pro/Con Paraiso measures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-paraiso-measures))
