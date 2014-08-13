@@ -40,6 +40,7 @@ Visualization types:
 Edit comment topics:
 * [Community Norms and Procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
 * [Section edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#page-section-edits)
+* [Miami Lectures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#miami-lectures)
 * [Violent terms](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#violent-terms)
 
 Social network analysis results:
