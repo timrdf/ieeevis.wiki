@@ -39,6 +39,7 @@ order by ?time
 * [Violent terms](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#violent-terms)
 * [Pro/Con Paraiso measures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-paraiso-measures)
 * [Paraiso Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters)
+* [Paraiso Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers)
 
 ### Editors
 
