@@ -345,6 +345,8 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 
 [INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) provides a toplogical pattern to find bots and moderators, and distinguish between spammers-general and drastic spammers.
 
+[VRVis](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) discuss a group of "most active but not already identified as protestors nor critics" that "not only make the most changes, but also add a lot of content and sources, which makes it look like they're very familiar with the subject matter". Who are these people?
+
 #### Polarity displacement
 
 [Oculus](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/)
