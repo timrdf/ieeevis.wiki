@@ -385,6 +385,20 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 select distinct * where {?s a <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/vocab/Minor>; rdfs:comment ?comment} order by ?comment
 ```
 
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+prefix user: <http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/user/>
+
+select distinct *
+where {
+  ?s prov:wasAssociatedWith user:BakBOT;
+  rdfs:comment ?comment
+}
+order by ?comment
+```
+
 #### Sentiment rating of all words
 
 [NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) assign a -1 to 1 rating for all words used.
