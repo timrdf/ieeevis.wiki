@@ -351,6 +351,8 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 * used an ill-defined pro/con metric and displaced users into 2 dimensions over time. They provide an almost-concrete example.
 * claims "Users who delete the record seem to only do so once and are corrected by BackBot only once'
 
+[U of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/links/wiki-1.html) manually coded 3 dimensions: political stance, objectivity, and self-presentation.
+
 #### Users hiding behind IPs / fake bots
 
 [NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) "We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
