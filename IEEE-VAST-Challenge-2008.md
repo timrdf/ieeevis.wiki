@@ -31,12 +31,17 @@ order by ?time
 
 ## MC1 - Wiki Editors
 
+Visualization types:
 * [Edit counts](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#edit-count-long-tail)
 * [Disagreement Graph](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#disagreement-graph)
-* [Community Norms and Procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
 * [Timelines](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#timelines)
+
+Edit comment topics:
+* [Community Norms and Procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
 * [Section edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#page-section-edits)
 * [Violent terms](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#violent-terms)
+
+Social network analysis results:
 * Paraiso [Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters) / [Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers) ([Pro/Con Paraiso measures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-paraiso-measures))
 * [Spammers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#spammers)
 * [Moderators and bots](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#moderators-and-bots)
