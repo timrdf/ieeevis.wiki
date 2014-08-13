@@ -41,7 +41,7 @@ order by ?time
 * [Paraiso Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters)
 * [Paraiso Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers)
 * [Spammers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#spammers)
-* [Editors and bots](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#editors-and-bots)
+* [Moderators and bots](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#moderators-and-bots)
 
 ### Editors
 
