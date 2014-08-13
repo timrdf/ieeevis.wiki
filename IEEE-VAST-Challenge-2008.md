@@ -359,7 +359,7 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 
 #### Users hiding behind IPs / fake bots
 
-[NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) "We suspect that Amado is a supporter of the Paraiso movement and tried to maintain the wiki page."
+[Penn State](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) "based on the conversation in the Civility section of the discussion page, we suspect that Rm99 sometimes entered the wiki page with IP address 81.96.243.x."
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) speculate that a BakBOT edit is fake b/c it is missing a reference number.
 
