@@ -363,7 +363,7 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 
 [NCSA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Illinois%20National%20Center%20for%20Superc/) speculate that a BakBOT edit is fake b/c it is missing a reference number.
 
-* `# (cur) (last) 03:30, 19 September 2006 BakBOT (Talk | contribs) (97,765 bytes) (Reverting possible vandalism by Special:Contributions/Alphanzo (see here). If this is a mistake, report it. Thanks, BakBOT. (Bot))`
+* [# (cur) (last) 03:30, 19 September 2006 BakBOT (Talk | contribs) (97,765 bytes) (Reverting possible vandalism by Special:Contributions/Alphanzo (see here). If this is a mistake, report it. Thanks, BakBOT. (Bot))](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/497)
 * [# (cur) (last) 03:16, 19 September 2006 Alphanzo (Talk | contribs) m (moved Paraiso to GUNNED DOWN SIX DOCTORS AND NURSES IN COLD BLOOD)](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/498)
 * `# (CUR) (LAST) 03:09, 19 SEPTEMBER 2006 EDEMIR (TALK | CONTRIBS) (97,530 BYTES) (?HOME HEALTH CARE - ADDED CONFRONTATION OF PARAISO MEMBERS AND DEPT OF HEALTH)`
  
