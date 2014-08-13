@@ -35,7 +35,7 @@ order by ?time
 * [Disagreement Graph](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#disagreement-graph)
 * [community-norms-and-procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
 * [timelines](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#timelines)
-* [page-section-edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#page-section-edits)
+* [wiki page-section-edits](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#wiki-page-section-edits)
 
 ### Editors
 
