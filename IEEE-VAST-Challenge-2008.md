@@ -612,7 +612,9 @@ order by ?comment
 * "We considered editors with valid usernames rather than just IP addresses as most of the IP addresses recorded just 1 edit, thereby we believe that such anonymous edits were mostly aimed at spam."
 * "First we filtered out bots and moderators from the data. Bots and moderators mostly formed a cluster centered around themselves"
 
-[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) a lot of records were (xxx,xxx bytes) with no other useful content, so I added a filter to hide them.
+[PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) 
+* "a lot of records were (xxx,xxx bytes) with no other useful content, so I added a filter to hide them."
+* "I noticed that all edits by users that have IP addresses were removed later as vandalism, so I added filters to hide anything where the user was *.x or where the edit contained *.x."
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/)
 * "We decided to zoom in on these segments of the discussion and disregard the more quiet segments"
