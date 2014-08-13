@@ -31,7 +31,7 @@ order by ?time
 
 ## MC1 - Wiki Editors
 
-* [[#edit-count-long-tail]]
+* [#edit-count-long-tail]
 
 ### Editors
 
