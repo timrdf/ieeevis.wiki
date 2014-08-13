@@ -313,7 +313,7 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/images/size_change.bmp"/>
 
 
-### Wiki Page Section Edits
+### Page Section Edits
 
 Edit comments containing a pattern "^\?SECTION-TITLE ?-?" e.g. `?Free Zone links -` indicate that a particular section was edited. What other sections were edited? Comments beginning with e.g. `?Replaced page with 'CULT!'` seem to be an exception to this "edited section" rule.
 
