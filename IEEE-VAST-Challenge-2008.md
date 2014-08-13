@@ -33,6 +33,7 @@ order by ?time
 
 * [Edit counts](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#edit-count-long-tail)
 * [Disagreement Graph](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#disagreement-graph)
+* [community-norms-and-procedures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#community-norms-and-procedures)
 
 ### Editors
 
