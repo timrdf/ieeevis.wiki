@@ -427,6 +427,15 @@ order by ?comment
 
 [VSTI](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Vision%20Systems%20and%20Technology%20-%20Prajna%20Project/) "To correctly identify topics, we matched the various topic names to each other using a word-distance algorithm. This removed simple typing errors or differences in capitalization."
 
+### Maimi Lectures
+
+[University of Washington](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/University%20of%20Washington%20-%20PARVAC%20Team/links/wiki-2.html) point out Miami Lectures.
+
+[VRVis](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/) point out Miami Lectures
+
+
+
+
 ### Violent Terms
 
 [Oculus Info](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/): "A parser was used to do a key word search on violent terms creating a column called Potential Violence. If a key word appeared in the description field , then the associated Potential Violence Column was marked TRUE ."
