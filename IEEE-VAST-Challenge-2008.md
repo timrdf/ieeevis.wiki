@@ -40,6 +40,8 @@ order by ?time
 * [Pro/Con Paraiso measures](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#procon-paraiso-measures)
 * [Paraiso Supporters](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#supporters)
 * [Paraiso Opposers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#opposers)
+* [Spammers](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#spammers)
+* [Editors and bots](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008#editors-and-bots)
 
 ### Editors
 
