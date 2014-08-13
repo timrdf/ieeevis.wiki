@@ -606,6 +606,8 @@ order by ?comment
 
 ### Exclusions
 
+[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) "We considered editors with valid usernames rather than just IP addresses as most of the IP addresses recorded just 1 edit, thereby we believe that such anonymous edits were mostly aimed at spam."
+
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) a lot of records were (xxx,xxx bytes) with no other useful content, so I added a filter to hide them.
 
 [Palantir](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Palantir%20Technologies/)
