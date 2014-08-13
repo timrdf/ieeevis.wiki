@@ -373,6 +373,12 @@ The above evidence indicates that [Alphanzo](http://ieeevis.tw.rpi.edu/source/hc
 [# (cur) (last) 19:20, 8 October 2006 BakBOT (Talk | contribs) (99,477 bytes) (Reverting possible vandalism by Special:Contributions/128.125.81.x. If this is a mistake, report it. Thanks, BakBOT. (8279) (Bot))](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/412)
 
 
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select distinct ?s where {?s rdfs:comment ?desc filter(regex(?desc,'.*GUNNED DOWN SIX.*'))} LIMIT 100
+```
+
 #### Sentiment rating of all words
 
 [NEVAC](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pennsylvania%20State%20University%20-%20NEVAC/) assign a -1 to 1 rating for all words used.
