@@ -323,6 +323,28 @@ order by ?X_year ?X_month ?X_day ?Y_hour ?Y_minute ?Y_second
 
 <img src="http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/VRVis%20Research%20Center%20-%20ComVis/images/size_change.bmp"/>
 
+### Participants' Novel Analyses
+
+[Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) looked at ratio of support and opposition reverts.
+
+#### Acceptance of edits
+
+[CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) looked at the percentage of posts which were removed by another user.
+
+[Oculus](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/)
+* "their views ... are viewed as unreasonable by the wikipedia community"
+* "although they speak against Paraiso their criticism seems to be accepted"
+
+#### Classifying bots, moderators, and spammers
+
+[INRIA](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/INRIA%20Bordeaux%20-%20VizWhiz/) provides a toplogical pattern to find bots and moderators, and distinguish between spammers-general and drastic spammers.
+
+#### Polarity displacement
+
+[Oculus](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Oculus%20Info%20Inc/)
+* used an ill-defined pro/con metric and displaced users into 2 dimensions over time. They provide an almost-concrete example.
+* claims "Users who delete the record seem to only do so once and are corrected by BackBot only once'
+
 
 ### Page Section Edits
 
