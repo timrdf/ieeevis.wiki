@@ -241,7 +241,7 @@ where {
 order by ?time
 ```
 
-#### Wiki Community Norms and Procedures
+#### Community Norms and Procedures
 
 [PNNL CORE](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Pacific%20Northwest%20National%20Laboratory%20-%20CORE/) "leading to freezing of the page and violations of the three revert rule." But, "Freeze" was only mentioned in [one comment](http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc2/version/2008-Mar-15/commit/949):
 
