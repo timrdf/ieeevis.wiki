@@ -121,3 +121,7 @@ Audience Q3: Is the code available?
 * VSR - Visual Strategies for RDF / Visual Strategies in RDF. https://github.com/timrdf/vsr/wiki
 * XSLT - XSL Transformations http://www.w3.org/TR/xslt
 * YAGO - A huge semantic knowledge base. http://www.mpi-inf.mpg.de/yago-naga/yago/
+
+### Subsequent work
+
+* [Linked Data Auger](https://github.com/timrdf/vsr/wiki/Linked-Data-Auger) helps address some future work that we described in this paper.
