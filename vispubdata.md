@@ -34,4 +34,6 @@ Tobias Isenberg
 John Stasko
 ```
 
+Set up retrieval triggers at https://github.com/timrdf/ieeevis/tree/master/data/source/vispubdata-org/vispubdata
+
 https://github.com/timrdf/snoozl/wiki
