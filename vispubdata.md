@@ -34,6 +34,8 @@ Tobias Isenberg
 John Stasko
 ```
 
-Set up retrieval triggers at https://github.com/timrdf/ieeevis/tree/master/data/source/vispubdata-org/vispubdata
+17 Jun 2015 
+* Set up retrieval triggers at https://github.com/timrdf/ieeevis/tree/master/data/source/vispubdata-org/vispubdata
+* Also crawled the (11MB of) infovis mailing list https://github.com/timrdf/ieeevis/blob/master/data/source/infovis-org/pipermail-infovis/version/wget/retrieve.sh
 
-https://github.com/timrdf/snoozl/wiki
+More materials at https://github.com/timrdf/snoozl/wiki
