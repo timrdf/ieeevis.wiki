@@ -68,7 +68,7 @@ order by ?user
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) **did not** discuss the frequency distribution of editors' edits.
 
 [CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) 
-    * "The second graph, Figure 2, shows the number of edits each editor made. The 
+* "The second graph, Figure 2, shows the number of edits each editor made. The 
 graph shows a few very active editors (large circles) and many editors which only made one or 
 two edits (tiny dots). Additionally we can see from the colors that the majority of edits made by 
 the active editors were good edits since these editors appear as green. Conversely infrequent 
@@ -155,12 +155,12 @@ where {
 ```
 
 [CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) "We used hand coded heristics to identify edits that reverted a previous edit and visualized this data to find the social networks amungst the wiki editors."
-    * "we chose to begin our exploration by looking at the relations between editors based on their 
+* "we chose to begin our exploration by looking at the relations between editors based on their 
 removal of each other’s posts. We wrote several interpreters which used several heuristics to 
 determine which editor had removed the post of what other editor producing a list of pairs of 
 editors and removed editors. We also did an analysis of word frequency and identified common 
 words used to indicate post reverts due to spelling, grammar and typos. "
-    * " The first is graph of all the removers and 
+* " The first is graph of all the removers and 
 removed editor pairs can be seen in Figure 1. The graph shows a set of highly connected editors 
 in the center which are interconnected and responsible for removing quite a few other people's 
 posts. It also shows a large number of editors around the border which are connected in groups 
