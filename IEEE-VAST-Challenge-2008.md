@@ -68,7 +68,6 @@ order by ?user
 [Beijing University](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Beijing%20University%20-%20GeoTemporalNet/) **did not** discuss the frequency distribution of editors' edits.
 
 [CMU](http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202008/challenges/MC1%20-%20Wiki%20Editors/entries/Carnegie%20Mellon/WikiEdits-1.pdf) 
-
     * "The second graph, Figure 2, shows the number of edits each editor made. The 
 graph shows a few very active editors (large circles) and many editors which only made one or 
 two edits (tiny dots). Additionally we can see from the colors that the majority of edits made by 
