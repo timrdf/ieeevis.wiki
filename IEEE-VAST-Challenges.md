@@ -1,5 +1,7 @@
 Most IEEE VAST challenges are part of the [[Visual Analytics Benchmark Repository]].
 
+http://vacommunity.org/ieeevpg/viscontest/2016/
+
 
 ### Query dump
 
